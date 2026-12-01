@@ -1100,8 +1100,8 @@
   "pending": [
     {
       "keys": [
-        "f13888c85ab415d2d1776afabfa229693012316bf05d9499bc0e03a6211e8262",
-        "709abce10eaab5e6e63b87176ccb423271490b8d75f9227a339b56b8ed6348d0"
+        "709abce10eaab5e6e63b87176ccb423271490b8d75f9227a339b56b8ed6348d0",
+        "f13888c85ab415d2d1776afabfa229693012316bf05d9499bc0e03a6211e8262"
       ],
       "title": "Є інформація про можливий удар вранці по Києву та інших містах, - Зеленський",
       "url": "https://www.rbc.ua/rus/news/e-informatsiya-mozhliviy-udar-vrantsi-kievu-1796107627.html",
@@ -7853,5 +7853,5 @@
       }
     }
   ],
-  "last_checked": "2026-12-01T06:51:51.664317+00:00"
+  "last_checked": "2026-12-01T06:53:45.193516+00:00"
 }
