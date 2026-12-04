@@ -1217,8 +1217,8 @@
   "pending": [
     {
       "keys": [
-        "cf4942a1a5950803d25b6224eb5156c9547f7284a2ff99aa392ee2ecda0e2e2a",
-        "08acbc7c451c6fff21aa285e14b5f3fd1ccadbd03a8e41a781fbc1612415cdbc"
+        "08acbc7c451c6fff21aa285e14b5f3fd1ccadbd03a8e41a781fbc1612415cdbc",
+        "cf4942a1a5950803d25b6224eb5156c9547f7284a2ff99aa392ee2ecda0e2e2a"
       ],
       "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
       "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
@@ -1243,8 +1243,21 @@
     },
     {
       "keys": [
-        "e3eccbe80189add75c6095d42522733d26aca2363eba6990487185b1a423a30e",
-        "8f0f8562fda1fe58cb115fd7f957f70a6480d712648543c87fdbf57e0e6da057"
+        "ed8def1bc33fb477dcf63dc7813860a2c484d40de90138465396aec0be343f17",
+        "44312246c63f241d760f9b14ef8924d724928b0e7ea64de0d4450fea386a938a"
+      ],
+      "title": "Trump Administration Vows to Save John Wayne’s Name in Airport Standoff",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
+      "source": "New York Times",
+      "published": "2026-12-04T22:40:33+00:00",
+      "discovered": "2026-12-04T23:11:25.105048+00:00",
+      "excerpt": "A statue of the movie star John Wayne inside John Wayne Airport in Orange County, Calif.",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-wayne-fmkg/04dc-wayne-fmkg-mediumSquareAt3X.jpg"
+    },
+    {
+      "keys": [
+        "8f0f8562fda1fe58cb115fd7f957f70a6480d712648543c87fdbf57e0e6da057",
+        "e3eccbe80189add75c6095d42522733d26aca2363eba6990487185b1a423a30e"
       ],
       "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
       "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
@@ -1282,8 +1295,8 @@
     },
     {
       "keys": [
-        "ea6f7aa7ccc824d28f703165326adbfe2ca819c453483d11a2320b9e235afe5c",
-        "5f50cc9557aa4b2a2f21e719c4d4ed2d7101fdfa6f8b5078b2520700654feef4"
+        "5f50cc9557aa4b2a2f21e719c4d4ed2d7101fdfa6f8b5078b2520700654feef4",
+        "ea6f7aa7ccc824d28f703165326adbfe2ca819c453483d11a2320b9e235afe5c"
       ],
       "title": "Трамп відреагував на вирок ексраднику Болтону, назвавши його \"справжнім негідником\"",
       "url": "https://www.pravda.com.ua/news/2026/12/04/8066143/",
@@ -1308,8 +1321,8 @@
     },
     {
       "keys": [
-        "fd06c990e8001029a9b2646fc3d2188bb2a7aec3dcdda4e86de58386e54c9b42",
-        "7847971121681f2c841ee32575fa20426ea89f502321da5a80f77f0d6b67726f"
+        "7847971121681f2c841ee32575fa20426ea89f502321da5a80f77f0d6b67726f",
+        "fd06c990e8001029a9b2646fc3d2188bb2a7aec3dcdda4e86de58386e54c9b42"
       ],
       "title": "Taiwan Chip Giant’s U.S. Factory In the Spotlight Amid Global A.I. Contest",
       "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
@@ -1334,8 +1347,8 @@
     },
     {
       "keys": [
-        "ee8fa1f6f4be7e81c4501b65e841105b27387bc76da5ea16c9fed7fc6cd2f949",
-        "9bffd2fb9ea53cc6c8bc8aa91b87a2ffe3ab2f2e468927230c9b97182905f453"
+        "9bffd2fb9ea53cc6c8bc8aa91b87a2ffe3ab2f2e468927230c9b97182905f453",
+        "ee8fa1f6f4be7e81c4501b65e841105b27387bc76da5ea16c9fed7fc6cd2f949"
       ],
       "title": "Federal court allows Kennedy Center's main building to close for renovations",
       "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
@@ -1347,8 +1360,8 @@
     },
     {
       "keys": [
-        "5fa8f2a6e3ea66097cd36ec40dfeec1703a1da45064c622f1331598c0a6691dd",
-        "32bb1d52180a79544b6396c31a21004680e0a50eb40d8627f01e0f0ee8aae3b7"
+        "32bb1d52180a79544b6396c31a21004680e0a50eb40d8627f01e0f0ee8aae3b7",
+        "5fa8f2a6e3ea66097cd36ec40dfeec1703a1da45064c622f1331598c0a6691dd"
       ],
       "title": "NASA contractor offers great deal on stolen rover wheel",
       "url": "https://boingboing.net/2026/12/04/stolen-nasa-viper-rover-wheel-facebook-marketplace.html",
@@ -1386,8 +1399,8 @@
     },
     {
       "keys": [
-        "d16006d7704c7aa36f92f6ffc24117bc86268a3b6b2e9c11acc08498fd37fec5",
-        "602ef9e37d0e0c52a757009200e5fd75821d51ae3d68ce15cb549bf53789d6fc"
+        "602ef9e37d0e0c52a757009200e5fd75821d51ae3d68ce15cb549bf53789d6fc",
+        "d16006d7704c7aa36f92f6ffc24117bc86268a3b6b2e9c11acc08498fd37fec5"
       ],
       "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
       "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
@@ -1412,8 +1425,8 @@
     },
     {
       "keys": [
-        "24f2e5dad4fcc48ab05f6f3428c06155144fd679102320d2373ee2db15e22bbc",
-        "0d98e2eef39c736beb61d6128f56336a813778558529b5f543dcc756df1996bb"
+        "0d98e2eef39c736beb61d6128f56336a813778558529b5f543dcc756df1996bb",
+        "24f2e5dad4fcc48ab05f6f3428c06155144fd679102320d2373ee2db15e22bbc"
       ],
       "title": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
       "url": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html",
@@ -1425,8 +1438,8 @@
     },
     {
       "keys": [
-        "8abd9f813c131f1e72591bee05cf3bad3964d92bc697e89db58dda5b63a34201",
-        "49a6c82111e60e78871e6b56bacfa70a36dc1bbf4f3a5a2edfb9954607f0726f"
+        "49a6c82111e60e78871e6b56bacfa70a36dc1bbf4f3a5a2edfb9954607f0726f",
+        "8abd9f813c131f1e72591bee05cf3bad3964d92bc697e89db58dda5b63a34201"
       ],
       "title": "Від початку доби на фронті зафіксували 178 бойових зіткнень – Генштаб",
       "url": "https://www.pravda.com.ua/news/2026/12/04/8066140/",
@@ -1489,8 +1502,8 @@
     },
     {
       "keys": [
-        "dd9afcdf8cc93594aa6d99e3cab75e3d88361a752a3293ba9fb2253c41dcdd5e",
-        "28bda7dc44e5a95e1e2f7ba80c8540a0b84f4ff5748a9d65242fb25fd862b315"
+        "28bda7dc44e5a95e1e2f7ba80c8540a0b84f4ff5748a9d65242fb25fd862b315",
+        "dd9afcdf8cc93594aa6d99e3cab75e3d88361a752a3293ba9fb2253c41dcdd5e"
       ],
       "title": "Ars Live: How to make sure AI benefits society",
       "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
@@ -1502,8 +1515,8 @@
     },
     {
       "keys": [
-        "48725b7370ba9e156555774f8e2e927328fdb5a5cc3b0f21d1a7711e9ef0090a",
-        "2d7860c0969b605abb9905cfbccbb9708a2f6bd87adf31ca3585427a2c0babe9"
+        "2d7860c0969b605abb9905cfbccbb9708a2f6bd87adf31ca3585427a2c0babe9",
+        "48725b7370ba9e156555774f8e2e927328fdb5a5cc3b0f21d1a7711e9ef0090a"
       ],
       "title": "Атака Росії пошкодила будівлю Суспільного мовника в Києві",
       "url": "https://www.radiosvoboda.org/a/news-ataka-rosii-budivlia-suspilnoho-movnyka/33913573.html",
@@ -1528,8 +1541,8 @@
     },
     {
       "keys": [
-        "ab3415dd4a03da3a6157fb7a2e31e0377160fe372b84503f4d0e31cba7acd137",
-        "24de2cf22fc2a7de2748233109047ce2fd0397f6645e6a13431f7e5e4de2b0dd"
+        "24de2cf22fc2a7de2748233109047ce2fd0397f6645e6a13431f7e5e4de2b0dd",
+        "ab3415dd4a03da3a6157fb7a2e31e0377160fe372b84503f4d0e31cba7acd137"
       ],
       "title": "Jeffries creates a kitchen Cabinet of close allies",
       "url": "https://www.axios.com/2026/12/04/jeffries-house-democrats-delbene-horsford-dccc",
@@ -1580,8 +1593,8 @@
     },
     {
       "keys": [
-        "fa7a7e312dc4ba5f133dcff39eaf3f53b23ee6102e17a425fb2c89dff116e47e",
-        "94f3e74cceccf78c5b1802d133c1f9bfc6004924817fc40a739ac40b79918341"
+        "94f3e74cceccf78c5b1802d133c1f9bfc6004924817fc40a739ac40b79918341",
+        "fa7a7e312dc4ba5f133dcff39eaf3f53b23ee6102e17a425fb2c89dff116e47e"
       ],
       "title": "Merz to tell Holocaust survivors he is \"deeply ashamed\" of rising antisemitism in Germany",
       "url": "https://www.axios.com/2026/12/04/friedrich-merz-ashamed-antisemitism-germany",
@@ -1593,8 +1606,8 @@
     },
     {
       "keys": [
-        "e4476748d9eadbb5bbfc3626bc615f4bc2a45d33492e38ac537290d0eb25ca6d",
-        "cea44ff63c7c7bdc0c5d90ee423fef5e975ef47d7d71b08cc80b363b50d0e4be"
+        "cea44ff63c7c7bdc0c5d90ee423fef5e975ef47d7d71b08cc80b363b50d0e4be",
+        "e4476748d9eadbb5bbfc3626bc615f4bc2a45d33492e38ac537290d0eb25ca6d"
       ],
       "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
       "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
@@ -1606,8 +1619,8 @@
     },
     {
       "keys": [
-        "e8be514ae0752f3729b38b6272796ba43b662e89c9317f57b303c86f5d34a6a0",
-        "501fae9cccf1d212c614f1779a70b07a54358bb5a15a5d95d5872e707384f8d1"
+        "501fae9cccf1d212c614f1779a70b07a54358bb5a15a5d95d5872e707384f8d1",
+        "e8be514ae0752f3729b38b6272796ba43b662e89c9317f57b303c86f5d34a6a0"
       ],
       "title": "Board games should teach new players the way video games do",
       "url": "https://boingboing.net/2026/12/04/learn-boardgames.html",
@@ -1632,8 +1645,8 @@
     },
     {
       "keys": [
-        "c1f58c606febe2eb8ec72549aaf22b16cf1eab7d359095810b01328926692eae",
-        "6b5ac787f3a1ab07479e4ff7b03b130893066d34206296d4118b8184e360d549"
+        "6b5ac787f3a1ab07479e4ff7b03b130893066d34206296d4118b8184e360d549",
+        "c1f58c606febe2eb8ec72549aaf22b16cf1eab7d359095810b01328926692eae"
       ],
       "title": "Ukraine war latest: Operation Whale 'eliminates' 16,000 Russian troops, Ukraine says",
       "url": "https://kyivindependent.com/ukraine-war-latest-operation-whale-eliminates-16-000-russian-troops-ukraine-says/",
@@ -1658,8 +1671,8 @@
     },
     {
       "keys": [
-        "fcd85fa86fe5494272526c4d2e302a16e7824f0f0f1c3fb5cb78a6f6cc22b577",
-        "972a613c0b1fbe15fab8e8764661285c3551e1b031908ee3626b1ed326edd959"
+        "972a613c0b1fbe15fab8e8764661285c3551e1b031908ee3626b1ed326edd959",
+        "fcd85fa86fe5494272526c4d2e302a16e7824f0f0f1c3fb5cb78a6f6cc22b577"
       ],
       "title": "Російські дрони атакували Київ, серед постраждалих є підліток",
       "url": "https://www.radiosvoboda.org/a/news-rosiiski-drony-ataka-na-kyiv-sered-postrazhdalyh-pidlitok/33913570.html",
@@ -1710,8 +1723,8 @@
     },
     {
       "keys": [
-        "ed3380f3d86b42f692c5da7ceb2b23b35ff837192142c2e8513721cdc267971e",
-        "4b953077cb4f1a8d0bbd0b24cd34a5fb41b33e81db232e8a9e31ee7e3510600c"
+        "4b953077cb4f1a8d0bbd0b24cd34a5fb41b33e81db232e8a9e31ee7e3510600c",
+        "ed3380f3d86b42f692c5da7ceb2b23b35ff837192142c2e8513721cdc267971e"
       ],
       "title": "Exclusive: Dan Holler, Rubio's \"indispensable\" adviser, leaving State Dept.",
       "url": "https://www.axios.com/2026/12/04/marco-rubio-state-department-dan-holler",
@@ -1736,8 +1749,8 @@
     },
     {
       "keys": [
-        "eba696446e372621f6296b0e3a6652e7b9b1c8e16b012cbeed9356b10f288a5e",
-        "b679f9ab41f01437389ad06c34a2fbc115eca1460a915a3b93fbe247aed91c7b"
+        "b679f9ab41f01437389ad06c34a2fbc115eca1460a915a3b93fbe247aed91c7b",
+        "eba696446e372621f6296b0e3a6652e7b9b1c8e16b012cbeed9356b10f288a5e"
       ],
       "title": "Зеленський: З 1 січня військові повинні отримувати не менше 40 тис. грн. на місяць",
       "url": "https://www.pravda.com.ua/news/2026/12/04/8066135/",
@@ -1801,8 +1814,8 @@
     },
     {
       "keys": [
-        "6d77158294ca7c0895e2bd74f137c9fd4bc2c3bcb529854a8d9e3e286ac55448",
-        "156bbb60119cc45e98c305aca64e4cc971793af1887335009138f2cd823cf680"
+        "156bbb60119cc45e98c305aca64e4cc971793af1887335009138f2cd823cf680",
+        "6d77158294ca7c0895e2bd74f137c9fd4bc2c3bcb529854a8d9e3e286ac55448"
       ],
       "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
       "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
@@ -1814,8 +1827,8 @@
     },
     {
       "keys": [
-        "d74033cced5735c75986a9aafe2bf77007a5b2327112f5068633f998a09f3796",
-        "d07fa94bab446e3850e6d1016064b0294a74bd5ff8b4eb8773642de7c462ba28"
+        "d07fa94bab446e3850e6d1016064b0294a74bd5ff8b4eb8773642de7c462ba28",
+        "d74033cced5735c75986a9aafe2bf77007a5b2327112f5068633f998a09f3796"
       ],
       "title": "Russian drone hits central Kyiv, injuring 4",
       "url": "https://kyivindependent.com/russian-drone-hits-central-kyiv-casualties-reported/",
@@ -1827,8 +1840,8 @@
     },
     {
       "keys": [
-        "8d78c7bcddb279c9b6755118d4226342b2c8d1009790874fc90c148d55c6dd78",
-        "062b4efac73b9cad78125cffa5d94e6960379512bd478e31294812c4c771ab63"
+        "062b4efac73b9cad78125cffa5d94e6960379512bd478e31294812c4c771ab63",
+        "8d78c7bcddb279c9b6755118d4226342b2c8d1009790874fc90c148d55c6dd78"
       ],
       "title": "Ukraine's book stores report falling sales as economic uncertainty weighs on readers",
       "url": "https://kyivindependent.com/ukraines-book-stores-report-falling-sales-as-economic-uncertainty-weighs-on-readers/",
@@ -1840,8 +1853,8 @@
     },
     {
       "keys": [
-        "bcbff59b1521e3bf30658a07871efa1a495fd3a5a90239e899299bbc556dce8f",
-        "14095fb713327da98173977f65abc5d0470dd1f1e07bb1c26046f281817f752f"
+        "14095fb713327da98173977f65abc5d0470dd1f1e07bb1c26046f281817f752f",
+        "bcbff59b1521e3bf30658a07871efa1a495fd3a5a90239e899299bbc556dce8f"
       ],
       "title": "У Зеленського не виключають, що Росія може звинуватити Україну в інциденті в ядерному центрі",
       "url": "https://www.radiosvoboda.org/a/news-u-zelenskoho-ne-vyklichaiut-shcho-rosiia-mozhe-zvynuvatyty-ukrainu-incydent-u-iadernomu-centri/33913555.html",
@@ -1866,8 +1879,8 @@
     },
     {
       "keys": [
-        "ae1acc5584b545627d4b749c63acb57c6a35f908df39dde763fb40eb40c46f7e",
-        "9eacf189aed96d40044a4569686e437866712270ff8e73d6364555a3042a3a38"
+        "9eacf189aed96d40044a4569686e437866712270ff8e73d6364555a3042a3a38",
+        "ae1acc5584b545627d4b749c63acb57c6a35f908df39dde763fb40eb40c46f7e"
       ],
       "title": "На Прикарпатті до архіву передали книгу з реєстрацією смертей за 1784–1849 роки",
       "url": "https://if.informator.ua/2026/12/04/na-prykarpatti-do-arhivu-peredaly-knygu-z-reyestracziyeyu-smertej-za-1784-1849-roky/",
@@ -1879,8 +1892,8 @@
     },
     {
       "keys": [
-        "fc30c326ed35eb38ecde1a17dba28ca42f2313b0e286c546c546e71fbb73b00d",
-        "401de8711e88afcdf48c821d53bb5ceb47c0f4221ce6ce6353cbfb57efbeb82c"
+        "401de8711e88afcdf48c821d53bb5ceb47c0f4221ce6ce6353cbfb57efbeb82c",
+        "fc30c326ed35eb38ecde1a17dba28ca42f2313b0e286c546c546e71fbb73b00d"
       ],
       "title": "Steve McQueen's Gulf racing suit fetches more than most race cars",
       "url": "https://boingboing.net/2026/12/04/steve-mcqueen-le-mans-racing-suit-auction.html",
@@ -1904,8 +1917,8 @@
     },
     {
       "keys": [
-        "35e4343ad0a770817b03c5cc56c2d4434e7f33fd3a602bfce00236a1605d7e01",
-        "2fd7855350f326210d084ae235119362cbd12c0645d877a16d0edfced464c029"
+        "2fd7855350f326210d084ae235119362cbd12c0645d877a16d0edfced464c029",
+        "35e4343ad0a770817b03c5cc56c2d4434e7f33fd3a602bfce00236a1605d7e01"
       ],
       "title": "\"Шахтар\" втратив очки у матчі з \"Кривбасом\": чим завершилося протистояння лідера УПЛ",
       "url": "https://sport.rbc.ua/rus/football/shahtar-vtrativ-ochki-matchi-krivbasom-chim-1796408616.html",
@@ -1930,8 +1943,8 @@
     },
     {
       "keys": [
-        "bcd2e444d931cfce76616c56d766ceccccb9f504a74050c6d7afe9d81303cf52",
-        "7964f24dc799f8f70478aec80a17620fab40b702d32f3393931ea50917ad83d3"
+        "7964f24dc799f8f70478aec80a17620fab40b702d32f3393931ea50917ad83d3",
+        "bcd2e444d931cfce76616c56d766ceccccb9f504a74050c6d7afe9d81303cf52"
       ],
       "title": "РФ може звинуватити Україну у причетності до вибуху в ядерному центрі, щоб виправдати ескалацію – ОП",
       "url": "https://www.pravda.com.ua/news/2026/12/04/8066125/",
@@ -1943,8 +1956,8 @@
     },
     {
       "keys": [
-        "3c62965bc6a4c64cdc027c839cb3c0b19e8d1e0685886f1acc2d2e3b13405863",
-        "2607604ffd9476bb5b1fd202044e001728898a6c5ef0b63dae0ba6a2a6a4e78e"
+        "2607604ffd9476bb5b1fd202044e001728898a6c5ef0b63dae0ba6a2a6a4e78e",
+        "3c62965bc6a4c64cdc027c839cb3c0b19e8d1e0685886f1acc2d2e3b13405863"
       ],
       "title": "TikTok’s Stocking the Capitol Rates Candidates on Super PAC and Corporate Cash Ties",
       "url": "https://www.nytimes.com/2026/12/04/us/politics/tiktok-candidates-corporate-pac-money.html",
@@ -1956,8 +1969,8 @@
     },
     {
       "keys": [
-        "b3cd5f2d92def863b4d015087b9d8a89a9700d7f3e0ca706e2103af49bae17bb",
-        "2481dce445aa79d84bbcee1dbbb04cea297c7f001b42f5d96f93ab0431a7e391"
+        "2481dce445aa79d84bbcee1dbbb04cea297c7f001b42f5d96f93ab0431a7e391",
+        "b3cd5f2d92def863b4d015087b9d8a89a9700d7f3e0ca706e2103af49bae17bb"
       ],
       "title": "Увечері РФ завдала удару по центру Києва: є постраждалі, пошкоджений офіс \"Суспільного\"",
       "url": "https://www.pravda.com.ua/news/2026/12/04/8066124/",
@@ -1969,8 +1982,8 @@
     },
     {
       "keys": [
-        "b7466e398faa06ef86180e847c7e93379051f126f5fabc6b4f73cc23184e56fe",
-        "6a678890ab7320812f7d71c851cba0b64c2e536870e46683165385dc0c923fe3"
+        "6a678890ab7320812f7d71c851cba0b64c2e536870e46683165385dc0c923fe3",
+        "b7466e398faa06ef86180e847c7e93379051f126f5fabc6b4f73cc23184e56fe"
       ],
       "title": "Лондон і Париж розкрили справжню мету вкиду щодо \"розмови\" Бернема та Макрона",
       "url": "https://www.rbc.ua/rus/news/london-i-parizh-vidkinuli-zayavi-rf-rozmovu-1796406718.html",
@@ -2007,8 +2020,8 @@
     },
     {
       "keys": [
-        "e6e4efeed5a9c874e9d805a87aca1e854e0b74556d8b29609799c0d3276b79cc",
-        "4dfbb87fd6767bf4346c78caad46f6b65e160737c918c968848f35384b0dd2ca"
+        "4dfbb87fd6767bf4346c78caad46f6b65e160737c918c968848f35384b0dd2ca",
+        "e6e4efeed5a9c874e9d805a87aca1e854e0b74556d8b29609799c0d3276b79cc"
       ],
       "title": "Maximilian Krah: AfD-Politiker wechselt von Sachsen nach Bayern",
       "url": "https://www.spiegel.de/politik/deutschland/maximilian-krah-afd-politiker-wechselt-von-sachsen-nach-bayern-a-8008e6ee-f2b5-4bde-b2e9-0d1a8fd2b30a",
@@ -2020,8 +2033,8 @@
     },
     {
       "keys": [
-        "dfc801b540ae07e350ee0d53fb24a7a1876a4aba51eea79a5477891bf3db40f9",
-        "d59e1de90eab8bb81ea64df7bcd4ab3c9df88a26193681f986e8000f55fcd971"
+        "d59e1de90eab8bb81ea64df7bcd4ab3c9df88a26193681f986e8000f55fcd971",
+        "dfc801b540ae07e350ee0d53fb24a7a1876a4aba51eea79a5477891bf3db40f9"
       ],
       "title": "У Лаврова цинічно звинуватили НАТО у підготовці до війни з РФ",
       "url": "https://www.rbc.ua/rus/news/lavrova-tsinichno-zvinuvatili-nato-pidgotovtsi-1796407373.html",
@@ -2085,8 +2098,8 @@
     },
     {
       "keys": [
-        "a0222944dc0ed14a09e9ce4aa95bf4d8699769ef189228f05cda7b3fe7da3856",
-        "14cfc0d75f43da0bfc4e29505ed5a834a88d26285951fa4bf61c0652217008d9"
+        "14cfc0d75f43da0bfc4e29505ed5a834a88d26285951fa4bf61c0652217008d9",
+        "a0222944dc0ed14a09e9ce4aa95bf4d8699769ef189228f05cda7b3fe7da3856"
       ],
       "title": "Planes drop leaflets over Havana calling for free Cuban elections",
       "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
@@ -2098,8 +2111,8 @@
     },
     {
       "keys": [
-        "f67412f333c7f491fd48467007ab4c1ce74fd2e2085b3e99c001edbd4ffe468f",
-        "d1114e2f14c055c33c0e2e3f5a25142e9c842430e1d3d1160012abbba6796227"
+        "d1114e2f14c055c33c0e2e3f5a25142e9c842430e1d3d1160012abbba6796227",
+        "f67412f333c7f491fd48467007ab4c1ce74fd2e2085b3e99c001edbd4ffe468f"
       ],
       "title": "FBI interviews former USAID officials about documents newly posted on agency website",
       "url": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
@@ -2111,8 +2124,8 @@
     },
     {
       "keys": [
-        "9326eb3d5fba3d3660af5c1cad252ca92e3e5848f5f28f00b441ad53c4f5c7a9",
-        "60c8f2245b06f4896fcf9e93ecdf0539fb915cc5514cea2c65e901190f75aad2"
+        "60c8f2245b06f4896fcf9e93ecdf0539fb915cc5514cea2c65e901190f75aad2",
+        "9326eb3d5fba3d3660af5c1cad252ca92e3e5848f5f28f00b441ad53c4f5c7a9"
       ],
       "title": "Sachsen-Anhalt: Sozialministerin Grimm-Benne tritt gegen Ulrich Siegmund an",
       "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-sozialministerin-grimm-benne-tritt-gegen-afd-mann-siegmund-an-a-0235764e-68f1-4e65-ae9a-d25aae42e3e8",
@@ -2137,8 +2150,8 @@
     },
     {
       "keys": [
-        "ea9785d8be4959942ec2063b3481f99ce67c4bb32e4b9008ebc0b2c50ae5bb32",
-        "cfcb6ee8f79ea09e9b8646a06b2c588aeb32ef11ab8f6b2c5b1b47f988be8548"
+        "cfcb6ee8f79ea09e9b8646a06b2c588aeb32ef11ab8f6b2c5b1b47f988be8548",
+        "ea9785d8be4959942ec2063b3481f99ce67c4bb32e4b9008ebc0b2c50ae5bb32"
       ],
       "title": "Fake-Telefonat von Macron und Burnham: Welchen Zweck verfolgt Moskau",
       "url": "https://www.dw.com/de/fake-telefonat-von-macron-und-burnham-welchen-zweck-verfolgt-moskau/a-80143879?maca=de-rss-de-top-1016-xml-atom",
@@ -2163,8 +2176,8 @@
     },
     {
       "keys": [
-        "d70c76ccb7fedc07829e9c9bd5d86421c773b77a235cd72e0cfb2e059a1a87bd",
-        "a9a830a81e6d775dadbcf024db1bf6243bfe9a47b1cae898b08afae1a10df750"
+        "a9a830a81e6d775dadbcf024db1bf6243bfe9a47b1cae898b08afae1a10df750",
+        "d70c76ccb7fedc07829e9c9bd5d86421c773b77a235cd72e0cfb2e059a1a87bd"
       ],
       "title": "Посол США при НАТО назвав \"нонсенсом\" заяви Росії про загрози для Калінінградської області",
       "url": "https://www.pravda.com.ua/news/2026/12/04/8066117/",
@@ -2201,8 +2214,8 @@
     },
     {
       "keys": [
-        "e4e5316123e91fab660027721a7d2a384de0d77ce95fe11011dfd93a5b0eb3f2",
-        "e361e30d156e302147086cb3d23303c8852d7e8c3fac661596f7421e87910e99"
+        "e361e30d156e302147086cb3d23303c8852d7e8c3fac661596f7421e87910e99",
+        "e4e5316123e91fab660027721a7d2a384de0d77ce95fe11011dfd93a5b0eb3f2"
       ],
       "title": "Ukraine offers fivefold reward points to military units for downing jet drones",
       "url": "https://kyivindependent.com/ukraine-offers-fivefold-reward-points-to-military-units-for-downing-jet-drones/",
@@ -2227,8 +2240,8 @@
     },
     {
       "keys": [
-        "b378cd1683bdf3a2088ad513409b57e001aeae485b4be90f42d3f155072a283a",
-        "aed83e4548ef635a65b1f503fc4226d8125702816ed42cc9e7294e3ecc209cac"
+        "aed83e4548ef635a65b1f503fc4226d8125702816ed42cc9e7294e3ecc209cac",
+        "b378cd1683bdf3a2088ad513409b57e001aeae485b4be90f42d3f155072a283a"
       ],
       "title": "She turned half her bed into a guinea pig hangout",
       "url": "https://boingboing.net/2026/12/04/popkin-guinea-pig-bed-habitat.html",
@@ -2240,8 +2253,8 @@
     },
     {
       "keys": [
-        "bb5933b50859640affdac9866e202e70db5f412993f5c98db54614aefd911d74",
-        "8522208223eacfed58a40171d24ff50756811bb087d6761f38866164f0f45e7d"
+        "8522208223eacfed58a40171d24ff50756811bb087d6761f38866164f0f45e7d",
+        "bb5933b50859640affdac9866e202e70db5f412993f5c98db54614aefd911d74"
       ],
       "title": "Photos of Dairy Queens across America, shared to honor Warren Buffett",
       "url": "https://boingboing.net/2026/12/04/popkin-dairy-queen-locations-buffett.html",
@@ -2253,8 +2266,8 @@
     },
     {
       "keys": [
-        "6d551972d64fb9dbab01610b5e7818c50cd4fd8c638cd713109683171128182d",
-        "5b7c7b4f9a60e40f0e172417c80d7293ba2b531f455a5c49ee4c19d2c959dace"
+        "5b7c7b4f9a60e40f0e172417c80d7293ba2b531f455a5c49ee4c19d2c959dace",
+        "6d551972d64fb9dbab01610b5e7818c50cd4fd8c638cd713109683171128182d"
       ],
       "title": "Зеленський подякував голові Єврокомісії за черговий транш позики на 1,8 мільярда євро",
       "url": "https://www.radiosvoboda.org/a/news-zelensky-holova-evrokomisii-transh-na-1-8-mlrd-ievro/33913534.html",
@@ -2266,8 +2279,8 @@
     },
     {
       "keys": [
-        "560ec9e14c104cc3d0ac1a7915dea33eb24fa699e97e9f6230657ead9aac4749",
-        "34568e688ea02857635c4e51d71433b06402e5a0d78cfbb03e312fa146b03c50"
+        "34568e688ea02857635c4e51d71433b06402e5a0d78cfbb03e312fa146b03c50",
+        "560ec9e14c104cc3d0ac1a7915dea33eb24fa699e97e9f6230657ead9aac4749"
       ],
       "title": "Iron Man video game finally revealed",
       "url": "https://boingboing.net/2026/12/04/iron-man-video-game-finally-revealed.html",
@@ -2383,8 +2396,8 @@
     },
     {
       "keys": [
-        "b8de2fda9fc35301974c6ade2cabb9c5bf63474936cef97acaafbbb2d68690dd",
-        "748a74a91a5245743fc99405bf2a2a77173bf4423cc5697ad5b00009542de0bf"
+        "748a74a91a5245743fc99405bf2a2a77173bf4423cc5697ad5b00009542de0bf",
+        "b8de2fda9fc35301974c6ade2cabb9c5bf63474936cef97acaafbbb2d68690dd"
       ],
       "title": "Custom Bionicle creations keep the coolest LEGOs ever alive",
       "url": "https://boingboing.net/2026/12/04/custom-bionicle-creations-keep-the-coolest-legos-ever-alive.html",
@@ -2435,8 +2448,8 @@
     },
     {
       "keys": [
-        "cdfbe65d3099926011d07278cf385edb493031df693e5451969b2b89dcc1a47c",
-        "963753e842490ee9f26b1a5dfa76f4ef6c099ff26ed129cbb702e508e52f9d84"
+        "963753e842490ee9f26b1a5dfa76f4ef6c099ff26ed129cbb702e508e52f9d84",
+        "cdfbe65d3099926011d07278cf385edb493031df693e5451969b2b89dcc1a47c"
       ],
       "title": "Обшуки у власниці інформагентства УНН проводились в межах операції \"Карфаген\" – НАБУ",
       "url": "https://www.pravda.com.ua/news/2026/12/04/8066112/",
@@ -2461,8 +2474,8 @@
     },
     {
       "keys": [
-        "e1bfafb6caa75c05bf5df8a2c25200297eed6f55a292f4d40459f413e1d648a2",
-        "c9b230297ea44072b4caec50c0416dff14064417827a212930c49bff9b4c5282"
+        "c9b230297ea44072b4caec50c0416dff14064417827a212930c49bff9b4c5282",
+        "e1bfafb6caa75c05bf5df8a2c25200297eed6f55a292f4d40459f413e1d648a2"
       ],
       "title": "News des Tages: Unfall Atomfabrik in Russland, Sachsen-Anhalt, Grünen-Parteitag",
       "url": "https://www.spiegel.de/politik/deutschland/news-des-tages-unfall-in-atomfabrik-ministerpraesidentenwahl-in-sachsen-anhalt-gruenen-parteitag-a-78321936-3d87-4264-9bf5-c48e35aed977",
@@ -2474,8 +2487,8 @@
     },
     {
       "keys": [
-        "b945089de2ce008fdd38da4fb73bfc2eb3cd2fa93a2924855ff626d33a55f8d8",
-        "8a6751bd76af46369491eb7584712cab0be5c5a3b550a8d2a5b2d5fddeb9d94c"
+        "8a6751bd76af46369491eb7584712cab0be5c5a3b550a8d2a5b2d5fddeb9d94c",
+        "b945089de2ce008fdd38da4fb73bfc2eb3cd2fa93a2924855ff626d33a55f8d8"
       ],
       "title": "Judge pulls the brakes on Washington's voter-approved trans sports ban hours after it took effect",
       "url": "https://boingboing.net/2026/12/04/wa-judge-blocks-trans-sports-ban.html",
@@ -2552,8 +2565,8 @@
     },
     {
       "keys": [
-        "f8a9947f8c9efb493cc22af9406d7567f3005af925538e8e1e5a53d49f99adad",
-        "08f5a4c0cabe4144e541c9c068fb98c0dacac87c5ed2b875e9e0012de37cca09"
+        "08f5a4c0cabe4144e541c9c068fb98c0dacac87c5ed2b875e9e0012de37cca09",
+        "f8a9947f8c9efb493cc22af9406d7567f3005af925538e8e1e5a53d49f99adad"
       ],
       "title": "Фон дер Ляєн запевнила Зеленського у підтримці експорту українського зерна",
       "url": "https://www.pravda.com.ua/news/2026/12/04/8066109/",
@@ -2565,8 +2578,8 @@
     },
     {
       "keys": [
-        "54d7cb2aaae5f098e7b029a1c2fc29b594687c0dbe71ec97efd0784df4e4a46f",
-        "0a502c3ddf80337cd35bc11d41633b2ff2b06b2731472152b62df1425b27a65e"
+        "0a502c3ddf80337cd35bc11d41633b2ff2b06b2731472152b62df1425b27a65e",
+        "54d7cb2aaae5f098e7b029a1c2fc29b594687c0dbe71ec97efd0784df4e4a46f"
       ],
       "title": "На Вічевому майдані у Франківську встановили «Ялинку Перемоги» з дитячими малюнками",
       "url": "https://if.informator.ua/2026/12/04/na-vichevomu-majdani-u-frankivsku-vstanovyly-yalynku-peremogy-z-dytyachymy-malyunkamy/",
@@ -2591,8 +2604,8 @@
     },
     {
       "keys": [
-        "be61708aabcfa2f825302917f37f3b7a06b6c6e236464e9fdc210fd8179eb3d1",
-        "1c0462ec88b90ef8ba4b48ed65ceda4ce5de7f37dfe3d45a4d058ef108f967da"
+        "1c0462ec88b90ef8ba4b48ed65ceda4ce5de7f37dfe3d45a4d058ef108f967da",
+        "be61708aabcfa2f825302917f37f3b7a06b6c6e236464e9fdc210fd8179eb3d1"
       ],
       "title": "Туск попередив про \"певні процеси\" за східним кордоном Польщі, що викликають занепокоєння",
       "url": "https://www.pravda.com.ua/news/2026/12/04/8066106/",
@@ -2604,8 +2617,8 @@
     },
     {
       "keys": [
-        "46346fd1ca64e0a4f80a93c266eaf648b7a2e9c0326ac5fe0f5f3d9f04d59217",
-        "0e6f51449dcfa1ca24c58217e6b40d6cc78f137ba54b5713b0942e50f7f786b8"
+        "0e6f51449dcfa1ca24c58217e6b40d6cc78f137ba54b5713b0942e50f7f786b8",
+        "46346fd1ca64e0a4f80a93c266eaf648b7a2e9c0326ac5fe0f5f3d9f04d59217"
       ],
       "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
       "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
@@ -2617,8 +2630,8 @@
     },
     {
       "keys": [
-        "5cd64e015dfd822e7a920499da5ce088446e34fbd7cac6407ce31b3f651af8a6",
-        "3e1ff201c1bd2a4159e37cfac2386a028537e7626595db6626b9c4965fb4b4ca"
+        "3e1ff201c1bd2a4159e37cfac2386a028537e7626595db6626b9c4965fb4b4ca",
+        "5cd64e015dfd822e7a920499da5ce088446e34fbd7cac6407ce31b3f651af8a6"
       ],
       "title": "Майор KRAKEN пояснив, які ризики створює цифровізація української армії",
       "url": "https://www.pravda.com.ua/news/2026/12/04/8066052/",
@@ -2630,8 +2643,8 @@
     },
     {
       "keys": [
-        "70dc04572d9f9296b4352096a477d97ae520a38d384fc9b8e32bb9be8362692a",
-        "20189f5a25853133ee38538ef22a78cc3b1a871b233a585bb4eb135ac59595da"
+        "20189f5a25853133ee38538ef22a78cc3b1a871b233a585bb4eb135ac59595da",
+        "70dc04572d9f9296b4352096a477d97ae520a38d384fc9b8e32bb9be8362692a"
       ],
       "title": "Російське Міноборони планує збільшити виплати контрактникам на 50%",
       "url": "https://www.pravda.com.ua/news/2026/12/04/8066102/",
@@ -2643,8 +2656,8 @@
     },
     {
       "keys": [
-        "e2ac9a4dbf5a629c4527c2fc2ba33b096e0ac18b6527d96545195c9a011c2a37",
-        "701f8bf8f797baabc76703c823a71b0342f40d80ef8008b275e91bcfb2249b3f"
+        "701f8bf8f797baabc76703c823a71b0342f40d80ef8008b275e91bcfb2249b3f",
+        "e2ac9a4dbf5a629c4527c2fc2ba33b096e0ac18b6527d96545195c9a011c2a37"
       ],
       "title": "Трамп заявив, що не очікує присутності Путіна на саміті G20",
       "url": "https://www.radiosvoboda.org/a/news-trump-ne-ochikuie-prysutnosti-putina-na-g20/33913505.html",
@@ -2669,8 +2682,8 @@
     },
     {
       "keys": [
-        "73417097c6f86e1b27af745f9562ee9cb674ca11c58f79f12cff8b35b7052a42",
-        "64ed28b45738a1dc4e81f32e0edebac1cadc5fb38a1c3609fc390bd7e36d4b07"
+        "64ed28b45738a1dc4e81f32e0edebac1cadc5fb38a1c3609fc390bd7e36d4b07",
+        "73417097c6f86e1b27af745f9562ee9cb674ca11c58f79f12cff8b35b7052a42"
       ],
       "title": "Бійці ГУР уразили патрульний катер та інші об’єкти в російському порту \"Темрюк\"",
       "url": "https://www.pravda.com.ua/news/2026/12/04/8066100/",
@@ -2682,8 +2695,8 @@
     },
     {
       "keys": [
-        "b8971adab814de3719e7f274c6f12d0321360b606e8bfad80970a21e46eae30b",
-        "28357340a945a2fa5f8923a67e58b44ba1929872b84d7f4b1202d4b020ff2267"
+        "28357340a945a2fa5f8923a67e58b44ba1929872b84d7f4b1202d4b020ff2267",
+        "b8971adab814de3719e7f274c6f12d0321360b606e8bfad80970a21e46eae30b"
       ],
       "title": "Трамп заявив, що не очікує на приїзд Путіна на саміт G20",
       "url": "https://www.pravda.com.ua/news/2026/12/04/8066098/",
@@ -2721,8 +2734,8 @@
     },
     {
       "keys": [
-        "79eb286deac0ba57708fc774801a3d0fc5b2522dec5d847d51bf92aeb77ffe7e",
-        "0b35b4314b5488e4dc13e63a867d7ec2c80bb5aafe21c65f72b4470383dacfb2"
+        "0b35b4314b5488e4dc13e63a867d7ec2c80bb5aafe21c65f72b4470383dacfb2",
+        "79eb286deac0ba57708fc774801a3d0fc5b2522dec5d847d51bf92aeb77ffe7e"
       ],
       "title": "Нічні морози до -18 змінить відлига: детальний прогноз на тиждень від Укргідрометцентру",
       "url": "https://www.rbc.ua/rus/news/nichni-morozi-18-zminit-vidliga-detalniy-1796395906.html",
@@ -2734,8 +2747,8 @@
     },
     {
       "keys": [
-        "7f9ec0a31b95b87810a87252eb4803d5eee1248827c68fb742651a977725ac3d",
-        "515a3abdd623a788cad8f6f3c8abe7e68ee036a49de91d68a4a074d3f65c7323"
+        "515a3abdd623a788cad8f6f3c8abe7e68ee036a49de91d68a4a074d3f65c7323",
+        "7f9ec0a31b95b87810a87252eb4803d5eee1248827c68fb742651a977725ac3d"
       ],
       "title": "SPIEGEL Debatte: Drei Jahre Streitkultur",
       "url": "https://www.spiegel.de/politik/spiegel-debatte-drei-jahre-streitkultur-a-3004bb9c-7237-4623-bedf-c77e533de181",
@@ -2747,8 +2760,8 @@
     },
     {
       "keys": [
-        "c6f1f19d4fd724c7fbb715e49b9fcff0185c40e318b919193c22563b5b9ba38e",
-        "a20ad9a0929be65cc46a96a8b93d60d996ce13abfebed2b701ac77b844b953d6"
+        "a20ad9a0929be65cc46a96a8b93d60d996ce13abfebed2b701ac77b844b953d6",
+        "c6f1f19d4fd724c7fbb715e49b9fcff0185c40e318b919193c22563b5b9ba38e"
       ],
       "title": "Remembering Oscar-winning actor Michael Caine",
       "url": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
@@ -2773,8 +2786,8 @@
     },
     {
       "keys": [
-        "9f6daff9c130d4aadc9bbbed0d243d86c743e854bfa65fb4a8530d119481acb2",
-        "0f8113ada3b510e237411e526b66f263b58632fa735c0e279f602d0c2867558f"
+        "0f8113ada3b510e237411e526b66f263b58632fa735c0e279f602d0c2867558f",
+        "9f6daff9c130d4aadc9bbbed0d243d86c743e854bfa65fb4a8530d119481acb2"
       ],
       "title": "'We pushed them back' — Operation Whale 'eliminates' 16,000 Russian troops, Ukraine's Air Assault Forces announce",
       "url": "https://kyivindependent.com/ukraines-air-assault-forces-commander-reveals-details-of-operation-whale-which-liberated-37-settlements/",
@@ -2786,8 +2799,8 @@
     },
     {
       "keys": [
-        "e13891380d8b9ed456dae5c153b5d960f600c812e6ff9b65084f752b55ed4f43",
-        "63020240cb2426e4c6a29c7adafa63980eaf262fb2041b3ecda1de18e2e25333"
+        "63020240cb2426e4c6a29c7adafa63980eaf262fb2041b3ecda1de18e2e25333",
+        "e13891380d8b9ed456dae5c153b5d960f600c812e6ff9b65084f752b55ed4f43"
       ],
       "title": "Військового з Прикарпаття Андрія Голоднюка посмертно нагородили орденом «За мужність»",
       "url": "https://if.informator.ua/2026/12/04/vijskovogo-z-prykarpattya-andriya-golodnyuka-posmertno-nagorodyly-ordenom-za-muzhnist/",
@@ -2812,8 +2825,8 @@
     },
     {
       "keys": [
-        "ebf80e5539f8c3e022f50446bdcc4d0079d3eeab1006eda5c6f3d802253ba67f",
-        "032dcc7a4f35d08c2d6eba59550e825261b7b7869b0842218cb8d410a46429b9"
+        "032dcc7a4f35d08c2d6eba59550e825261b7b7869b0842218cb8d410a46429b9",
+        "ebf80e5539f8c3e022f50446bdcc4d0079d3eeab1006eda5c6f3d802253ba67f"
       ],
       "title": "Дрон РФ влучив по дорозі у Кременчуці, є загиблі та постраждалі",
       "url": "https://www.rbc.ua/rus/news/dron-rf-vluchiv-dorozi-kremenchutsi-e-zagibliy-1796397699.html",
@@ -2825,8 +2838,8 @@
     },
     {
       "keys": [
-        "8c8bc0347cd2a868a20f5b8e557b937aa04731d1c6eaf523349d9e18fa66f5a7",
-        "4e826665ac73c2fba3b19dee4cd4d11979ac57df78200e474959d6192216c1c4"
+        "4e826665ac73c2fba3b19dee4cd4d11979ac57df78200e474959d6192216c1c4",
+        "8c8bc0347cd2a868a20f5b8e557b937aa04731d1c6eaf523349d9e18fa66f5a7"
       ],
       "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
       "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
@@ -2851,8 +2864,8 @@
     },
     {
       "keys": [
-        "806aaa3a7de67c3fc17475eba7700e07271441fc24714941bb0c4f996d70cf7a",
-        "11eccd90474ce86f011f58ee0ea04cb95afb950d77360d700f3fdc2d01d1b164"
+        "11eccd90474ce86f011f58ee0ea04cb95afb950d77360d700f3fdc2d01d1b164",
+        "806aaa3a7de67c3fc17475eba7700e07271441fc24714941bb0c4f996d70cf7a"
       ],
       "title": "\"Мені не треба нічого доводити\": Олексій Нагрудний про Рубіжне, роботу на заводі, соцмережі та шлях до спокою",
       "url": "https://wave.rbc.ua/rus/insider/meni-treba-nichogo-dovoditi-oleksiy-nagrudniy-1796377042.html",
@@ -2864,8 +2877,8 @@
     },
     {
       "keys": [
-        "f53b154e5cc4f7394ab57ad0aa66bb73de9125d9256e5e79de513f096c0f55cf",
-        "e9e7682d139aeb48961a7d91080c8e1f9c39f388ebd34ab7015d7f6aebd709db"
+        "e9e7682d139aeb48961a7d91080c8e1f9c39f388ebd34ab7015d7f6aebd709db",
+        "f53b154e5cc4f7394ab57ad0aa66bb73de9125d9256e5e79de513f096c0f55cf"
       ],
       "title": "An unprecedented El Niño is making a bad climate situation worse",
       "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
@@ -2941,8 +2954,8 @@
     },
     {
       "keys": [
-        "d3b636f2328a6d245d9031ea72fe6504654a22cda379223ac75ac1a6b1e18286",
-        "c522f845a948263e73373ac0a9ba5d960adf20f2db940aeb45990ac70d227e90"
+        "c522f845a948263e73373ac0a9ba5d960adf20f2db940aeb45990ac70d227e90",
+        "d3b636f2328a6d245d9031ea72fe6504654a22cda379223ac75ac1a6b1e18286"
       ],
       "title": "Російський перевізник продовжив обмеження руху поїздів «Таврія» в окупованому Криму до 14 грудня",
       "url": "https://www.radiosvoboda.org/a/news-rosiiskyi-pereviznyk-obmezhennia-ruhu-poizdiv-tavriia/33913433.html",
@@ -3031,8 +3044,8 @@
     },
     {
       "keys": [
-        "92f8fcca187f4fc1494a5af953a2a81b9a4a60f3b742b8be43612bf510a36fa7",
-        "71efea0b72a18bab36f22c3a28a1bcf37e722f2775307ca15359aa56eaede816"
+        "71efea0b72a18bab36f22c3a28a1bcf37e722f2775307ca15359aa56eaede816",
+        "92f8fcca187f4fc1494a5af953a2a81b9a4a60f3b742b8be43612bf510a36fa7"
       ],
       "title": "«Натиснути, де болить»: 40 країн домовилися обмежити постачання РФ бензину й посилити тиск на тіньовий флот",
       "url": "https://www.radiosvoboda.org/a/news-40-krain-obmezhennia-postachannia-benzynu-rf-benzynu-tysk-na-tiniovyi-flot/33913413.html",
@@ -3057,8 +3070,8 @@
     },
     {
       "keys": [
-        "8a510e0de230158cf5e277174da5fdf26da3f4144f1c7ffe9c3833eaea93c235",
-        "036182a169786418acff6d0a1c0d0dd7cc6560055e138e3b64fe3c0c42c272c2"
+        "036182a169786418acff6d0a1c0d0dd7cc6560055e138e3b64fe3c0c42c272c2",
+        "8a510e0de230158cf5e277174da5fdf26da3f4144f1c7ffe9c3833eaea93c235"
       ],
       "title": "До Польщі екстрадували з Німеччини двох підозрюваних у підпалі Starlink",
       "url": "https://www.radiosvoboda.org/a/news-polshcha-ekstradytsia-pidozriuvani-pidpal-starlink/33913384.html",
@@ -3083,8 +3096,8 @@
     },
     {
       "keys": [
-        "f66576eee0ffa75ebe021935fe521531d4b21c84c146a061cf3d1c8d4d0f86a6",
-        "96bf38e8d30ce82f62626a58485d81d2bf5f48cdfb07f2d0fa39ee43d8315389"
+        "96bf38e8d30ce82f62626a58485d81d2bf5f48cdfb07f2d0fa39ee43d8315389",
+        "f66576eee0ffa75ebe021935fe521531d4b21c84c146a061cf3d1c8d4d0f86a6"
       ],
       "title": "Хокейний клуб \"Сянок Сокіл\" зі скандалом вигнали з чемпіонату Польщі",
       "url": "https://sport.rbc.ua/rus/winter/hokeyniy-klub-syanok-sokil-zi-skandalom-vignali-1796390952.html",
@@ -3148,8 +3161,8 @@
     },
     {
       "keys": [
-        "c3b94a98b0f92266f192c38a2c018637b00bb64416c16d77250a87675edf15a6",
-        "565afbd569067515300beff36ef830b1fcf78d179adbeafb8c0ea4990a9a9425"
+        "565afbd569067515300beff36ef830b1fcf78d179adbeafb8c0ea4990a9a9425",
+        "c3b94a98b0f92266f192c38a2c018637b00bb64416c16d77250a87675edf15a6"
       ],
       "title": "Зеленський погодив призначення Сухаревського командувачем морської піхоти ЗСУ",
       "url": "https://www.radiosvoboda.org/a/news-sukharevskyi-morska-pikhota/33913335.html",
@@ -3161,8 +3174,8 @@
     },
     {
       "keys": [
-        "e8c73434e6774fccdaaee56c795d716d8bacf9844d45ac0bf99e6fbf62c3790f",
-        "3b90c71ae07804ea442313f5f9f747c549a69496885e90a9d7dca65dcfc20359"
+        "3b90c71ae07804ea442313f5f9f747c549a69496885e90a9d7dca65dcfc20359",
+        "e8c73434e6774fccdaaee56c795d716d8bacf9844d45ac0bf99e6fbf62c3790f"
       ],
       "title": "Окупанти намагаються просунутися у бік Козачої Лопані, - Трегубов",
       "url": "https://www.rbc.ua/rus/news/okupanti-namagayutsya-prosunutisya-bik-kozachoyi-1796387467.html",
@@ -3174,8 +3187,8 @@
     },
     {
       "keys": [
-        "68ed65f31b6ba28a46cacb7e68df48ffbc7a69e73e3b3316cd1ca701c158664f",
-        "42275c69fa2a5d610ddf1f8a8f5ca7cefadf1c7a45a6d42da55962d05469c8c3"
+        "42275c69fa2a5d610ddf1f8a8f5ca7cefadf1c7a45a6d42da55962d05469c8c3",
+        "68ed65f31b6ba28a46cacb7e68df48ffbc7a69e73e3b3316cd1ca701c158664f"
       ],
       "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
       "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
@@ -3187,8 +3200,8 @@
     },
     {
       "keys": [
-        "d268d4692b9e16017a922fe82ed2b0083c8c32b529ed5b5917e0e96bed3149f7",
-        "39c3c69789fc2fd3e3e0bbf8dc9b1d81ac8565f4787b7dce57b6ff051b95ddc0"
+        "39c3c69789fc2fd3e3e0bbf8dc9b1d81ac8565f4787b7dce57b6ff051b95ddc0",
+        "d268d4692b9e16017a922fe82ed2b0083c8c32b529ed5b5917e0e96bed3149f7"
       ],
       "title": "How confidence hurts you (in sports betting)",
       "url": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
@@ -3200,8 +3213,8 @@
     },
     {
       "keys": [
-        "f4a5aae7ac6b7db31231641f6596834d81d8fcd83bf98e5a1a310664e1f0119e",
-        "0b50f78c5239393615b9215e52fb0d6e80637808afca155344c018cf975286a1"
+        "0b50f78c5239393615b9215e52fb0d6e80637808afca155344c018cf975286a1",
+        "f4a5aae7ac6b7db31231641f6596834d81d8fcd83bf98e5a1a310664e1f0119e"
       ],
       "title": "Звільнена територія «за площею більша, ніж Севастополь» – ДШВ про операцію «Кит»",
       "url": "https://www.radiosvoboda.org/a/news-dshv-operatsia-kyt/33913313.html",
@@ -3239,8 +3252,8 @@
     },
     {
       "keys": [
-        "d88e622ce02be6733a106d8aa72b838eef042da5b34829a28bc1eee324e5f1cc",
-        "9e93be9d6dba67f478d7e70528e01d9ee5dd47e4dcc3b38c2d0d9fc69b2af79d"
+        "9e93be9d6dba67f478d7e70528e01d9ee5dd47e4dcc3b38c2d0d9fc69b2af79d",
+        "d88e622ce02be6733a106d8aa72b838eef042da5b34829a28bc1eee324e5f1cc"
       ],
       "title": "У ЗСУ заявили про ураження в Росії заводу з виробництва вибухівки, порту й центру військової розвідки",
       "url": "https://www.radiosvoboda.org/a/news-zsu-ataky-v-rf/33913295.html",
@@ -3252,8 +3265,8 @@
     },
     {
       "keys": [
-        "5fde3eb03c0eb23cfb10627b5028ce7aef7972a9c288ea0c768ad5f918afd644",
-        "4f366af58d74c89a2583f00e6e2ee070fde7d867109ef8646872d8ba2cde87c9"
+        "4f366af58d74c89a2583f00e6e2ee070fde7d867109ef8646872d8ba2cde87c9",
+        "5fde3eb03c0eb23cfb10627b5028ce7aef7972a9c288ea0c768ad5f918afd644"
       ],
       "title": "Україна отримала від ЄС ще 1,8 млрд євро на оборону",
       "url": "https://www.rbc.ua/rus/news/ukrayina-otrimala-vid-es-shche-1-8-mlrd-evro-1796382285.html",
@@ -3304,8 +3317,8 @@
     },
     {
       "keys": [
-        "b0fea8bcd80ed4c8205a3be1dd1d0c7ca9052a1d5f4cede8da93d54ab9e4746b",
-        "7dc7d1fc51482acb2eb811a79113894e0f44f50d2b1eed2ca19d9047c984ba19"
+        "7dc7d1fc51482acb2eb811a79113894e0f44f50d2b1eed2ca19d9047c984ba19",
+        "b0fea8bcd80ed4c8205a3be1dd1d0c7ca9052a1d5f4cede8da93d54ab9e4746b"
       ],
       "title": "Facharzt-Termine: Carsten Linnemann will Sieben-Tage-Garantie testen",
       "url": "https://www.spiegel.de/politik/facharzt-termine-carsten-linnemann-will-sieben-tage-garantie-testen-a-3b1718e4-a1b5-463e-b031-37ac4a27a7fa",
@@ -3317,8 +3330,8 @@
     },
     {
       "keys": [
-        "953385d4d65f8cd38a9540d6fe7126ad1092f28fefcc93c72796a92dd37da105",
-        "5bb28e18358729fea4cf27815a6c47fcf0c42db57212e86cc73b6c582388539f"
+        "5bb28e18358729fea4cf27815a6c47fcf0c42db57212e86cc73b6c582388539f",
+        "953385d4d65f8cd38a9540d6fe7126ad1092f28fefcc93c72796a92dd37da105"
       ],
       "title": "Pflege-Reform: Union und SPD einigen sich bei Gesetz",
       "url": "https://www.spiegel.de/politik/deutschland/pflegereform-union-und-spd-einigen-sich-bei-gesetz-a-9a12f197-3377-423e-b510-7fbdb8ce2e93",
@@ -3343,8 +3356,8 @@
     },
     {
       "keys": [
-        "f75f37213e5f0e86df7f536bc35651b2b93ce2ccabfb96be5e4e71dab0ecae94",
-        "f4d767da286f517ef52cee6fa6f8157f0d2cb7b4e3bcac8906c6e5799e96a7a6"
+        "f4d767da286f517ef52cee6fa6f8157f0d2cb7b4e3bcac8906c6e5799e96a7a6",
+        "f75f37213e5f0e86df7f536bc35651b2b93ce2ccabfb96be5e4e71dab0ecae94"
       ],
       "title": "The Tragic Last Stop in a Bus Driver’s Joyful Life",
       "url": "https://www.nytimes.com/2026/12/04/us/bus-driver-shot-culver-city-los-angeles.html",
@@ -3382,8 +3395,8 @@
     },
     {
       "keys": [
-        "8fb82cec9d2506a1edd2e5b003909d2105b962ae7a4a036edb03192b32c138e8",
-        "85ed936155426cd9b74ca7ec4cd3321e09ab3e9106878bd393457ea6b6c3ec49"
+        "85ed936155426cd9b74ca7ec4cd3321e09ab3e9106878bd393457ea6b6c3ec49",
+        "8fb82cec9d2506a1edd2e5b003909d2105b962ae7a4a036edb03192b32c138e8"
       ],
       "title": "Жеребкування на \"особливих умовах\": Україна отримала суперників на ЧС-2027 з волейболу",
       "url": "https://sport.rbc.ua/rus/othersport/zherebkuvannya-osoblivih-umovah-ukrayina-1796376730.html",
@@ -3395,8 +3408,8 @@
     },
     {
       "keys": [
-        "8145e2332fa6c46b798572c86f4e72c729ce2d309f5fb4757cdff6570514a3c6",
-        "71fd88095e902edd1bec03c7d5d09d59abd39d203384a7a9d03eaaa23cc69eaf"
+        "71fd88095e902edd1bec03c7d5d09d59abd39d203384a7a9d03eaaa23cc69eaf",
+        "8145e2332fa6c46b798572c86f4e72c729ce2d309f5fb4757cdff6570514a3c6"
       ],
       "title": "Zukunft des Schachsports: schneller Denken statt Dauergrübeln",
       "url": "https://www.dw.com/de/zukunft-des-schachsports-schneller-denken-statt-dauergrübeln/a-80104612?maca=de-rss-de-top-1016-xml-atom",
@@ -3408,8 +3421,8 @@
     },
     {
       "keys": [
-        "d4212ed25a7db5f6293c58c5aaefd9d17e19c19dbdc719a93a210d73ef420254",
-        "442769cebfe1db3d5b05a1755259f1333b6c4265c03e28573047fc85d6070b93"
+        "442769cebfe1db3d5b05a1755259f1333b6c4265c03e28573047fc85d6070b93",
+        "d4212ed25a7db5f6293c58c5aaefd9d17e19c19dbdc719a93a210d73ef420254"
       ],
       "title": "Number of youth mobility scheme places in UK for each EU country revealed",
       "url": "https://www.theguardian.com/politics/2026/dec/04/uk-eu-youth-mobility-scheme-france-germany-bulgaria",
@@ -3421,8 +3434,8 @@
     },
     {
       "keys": [
-        "ecded4fed3b9b78b5b4dc0433ab606f5ba15bea4d7dd5ce2fd0088629c0be867",
-        "a8e70279c56edfecfd915c0bea317d971f4024a8d0bf8df084e9d9c39edc2df8"
+        "a8e70279c56edfecfd915c0bea317d971f4024a8d0bf8df084e9d9c39edc2df8",
+        "ecded4fed3b9b78b5b4dc0433ab606f5ba15bea4d7dd5ce2fd0088629c0be867"
       ],
       "title": "'Serious' incident at Russian nuclear research facility kills 5, authorities say",
       "url": "https://kyivindependent.com/breaking-5-dead-after-serious-incident-at-russian-nuclear-research-facility/",
@@ -3434,8 +3447,8 @@
     },
     {
       "keys": [
-        "a186380b8b70a38e874377c5477e06c27c091c4ba5b5fef1aa6a5719f29c496d",
-        "53253c80240629264759815d3c2c076427f290a76ad2fa2f46e4bcca4ae39043"
+        "53253c80240629264759815d3c2c076427f290a76ad2fa2f46e4bcca4ae39043",
+        "a186380b8b70a38e874377c5477e06c27c091c4ba5b5fef1aa6a5719f29c496d"
       ],
       "title": "Trump rückt in Spionage-Affäre von Nvidia-Chef Huang ab",
       "url": "https://www.dw.com/de/trump-rückt-in-spionage-affäre-von-nvidia-chef-huang-ab/a-80138043?maca=de-rss-de-top-1016-xml-atom",
@@ -3460,8 +3473,8 @@
     },
     {
       "keys": [
-        "40516dabfaecfa92e30f97fd1a13388cfc6dd775bd46b50a3a98eb65d3ede6dc",
-        "2cd5048c48d0e9b9f511df8c4bf55b3ba6c3c5d665c2cfe296ff0de34a3d8eeb"
+        "2cd5048c48d0e9b9f511df8c4bf55b3ba6c3c5d665c2cfe296ff0de34a3d8eeb",
+        "40516dabfaecfa92e30f97fd1a13388cfc6dd775bd46b50a3a98eb65d3ede6dc"
       ],
       "title": "Операція \"Кит\": ДШВ звільнили 37 населених пунктів на Олександрівському напрямку",
       "url": "https://www.rbc.ua/rus/news/operatsiya-kit-dshv-zvilnili-37-naselenih-1796372739.html",
@@ -3486,8 +3499,8 @@
     },
     {
       "keys": [
-        "710e511615ee1f4164671e6153eb53cd93d88712a6b46201f8100d2b694a80cb",
-        "2006161576d61e9776cbd73c3f111945a8275e1db81f9a95d5e4d60b5ddd33ae"
+        "2006161576d61e9776cbd73c3f111945a8275e1db81f9a95d5e4d60b5ddd33ae",
+        "710e511615ee1f4164671e6153eb53cd93d88712a6b46201f8100d2b694a80cb"
       ],
       "title": "Ist Tränengas für Frauen besonders gefährlich?",
       "url": "https://www.dw.com/de/ist-tränengas-für-frauen-besonders-gefährlich/a-80128617?maca=de-rss-de-top-1016-xml-atom",
@@ -3512,8 +3525,8 @@
     },
     {
       "keys": [
-        "6c02f72940cc6e6e442d5ee3e96415b290d8a472f3e280994efc0943defb1126",
-        "63ce966bc35e04e57dae9b8a6093596c51a5f4c20d93e0a748db6fd6c3d9721c"
+        "63ce966bc35e04e57dae9b8a6093596c51a5f4c20d93e0a748db6fd6c3d9721c",
+        "6c02f72940cc6e6e442d5ee3e96415b290d8a472f3e280994efc0943defb1126"
       ],
       "title": "У ядерному центрі РФ сталася \"нештатна ситуація\", наслідки - важкі",
       "url": "https://www.rbc.ua/rus/news/dernomu-tsentri-rf-stalasya-neshtatna-situatsiya-1796369096.html",
@@ -3538,8 +3551,8 @@
     },
     {
       "keys": [
-        "90526b5842fb2f564a82f6993747b1ceae9dc871e4490335704caa9e8ae18ba4",
-        "58fc0830caf164bf77685865422932348f0da2327d5c76b776b3846a2ef12e58"
+        "58fc0830caf164bf77685865422932348f0da2327d5c76b776b3846a2ef12e58",
+        "90526b5842fb2f564a82f6993747b1ceae9dc871e4490335704caa9e8ae18ba4"
       ],
       "title": "РФ атакувала Україну дронами з трьох напрямків: як відбилась ППО",
       "url": "https://www.rbc.ua/rus/news/rf-atakuvala-ukrayinu-dronami-troh-napryamkiv-1796365188.html",
@@ -3551,8 +3564,8 @@
     },
     {
       "keys": [
-        "8b5c464bfa35fc7222fc959da52a5a25dd54ed0a8614725882ddfb6aa391ac91",
-        "03e4d527c171e86018823fa1c27752edc48ce386eea95c44339d56e2dbbb15a2"
+        "03e4d527c171e86018823fa1c27752edc48ce386eea95c44339d56e2dbbb15a2",
+        "8b5c464bfa35fc7222fc959da52a5a25dd54ed0a8614725882ddfb6aa391ac91"
       ],
       "title": "Sachsen-Anhalt: Verhelfen BSW- und CDU-Politiker der AfD zur Macht?",
       "url": "https://www.dw.com/de/sachsen-anhalt-verhelfen-bsw-und-cdu-politiker-der-afd-zur-macht/a-80072605?maca=de-rss-de-top-1016-xml-atom",
@@ -3564,8 +3577,8 @@
     },
     {
       "keys": [
-        "c77c0fb90a43897475d3b47684ad9951f09454ea0b366e11f9a5cedb2c99166a",
-        "890d5d3d6f3b4d9cd1b6e38e20d226edf9f1845b85fe9d8a2ef511b64ddbd329"
+        "890d5d3d6f3b4d9cd1b6e38e20d226edf9f1845b85fe9d8a2ef511b64ddbd329",
+        "c77c0fb90a43897475d3b47684ad9951f09454ea0b366e11f9a5cedb2c99166a"
       ],
       "title": "News: Katherina Reiche gegen EEG-Kompromiss, Bitcoin stürzt ab, Jensen Huang räumt Chip-Abfluss ein",
       "url": "https://www.spiegel.de/politik/deutschland/news-katherina-reiche-gegen-eeg-kompromiss-bitcoin-stuerzt-ab-jensen-huang-raeumt-chip-abfluss-ein-a-249b212f-61c9-4e00-a6b8-81174db0474f",
@@ -3590,8 +3603,8 @@
     },
     {
       "keys": [
-        "f23218d6d84df0fb79b2a2db15944d8913e2fb69e7859d2d0ee5e60a51de3d7c",
-        "661f9b4662249c1e8b0de1c3db55bd983e6c520ddab6f1d0b485f6a742cab403"
+        "661f9b4662249c1e8b0de1c3db55bd983e6c520ddab6f1d0b485f6a742cab403",
+        "f23218d6d84df0fb79b2a2db15944d8913e2fb69e7859d2d0ee5e60a51de3d7c"
       ],
       "title": "Capitol Hill fights coming for post-Netanyahu Israel",
       "url": "https://www.axios.com/2026/12/04/democrats-netanyahu-israel-eisenkot-congress",
@@ -3616,8 +3629,8 @@
     },
     {
       "keys": [
-        "96eb4e80efac6e2e6a73a44f813e6462ab8fc50b6becd3e8ed612a4e672c49aa",
-        "4edff0782e3f3a339fba57b7111b56893bae2efca1ab1a6bb82859b3908e1373"
+        "4edff0782e3f3a339fba57b7111b56893bae2efca1ab1a6bb82859b3908e1373",
+        "96eb4e80efac6e2e6a73a44f813e6462ab8fc50b6becd3e8ed612a4e672c49aa"
       ],
       "title": "РФ атакували дрони: під ударом завод, який виробляє вибухівку та боєприпаси",
       "url": "https://www.rbc.ua/rus/news/rf-atakuvali-droni-pid-udarom-zavod-kiy-viroblyae-1796349298.html",
@@ -8793,5 +8806,5 @@
       }
     }
   ],
-  "last_checked": "2026-12-04T23:08:47.177388+00:00"
+  "last_checked": "2026-12-04T23:11:25.105048+00:00"
 }
