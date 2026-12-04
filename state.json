@@ -1243,6 +1243,19 @@
     },
     {
       "keys": [
+        "b4cc0dcabdd4026b1d3a77cf8df7d6b46d0656d3274770e539cf3e5adc5870cf",
+        "8db94c77f5795061ff2b8f0086f894e7b832d593b2751bf46238180f63ebfeb7"
+      ],
+      "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
+      "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+      "source": "New York Times",
+      "published": "2026-12-04T22:41:13+00:00",
+      "discovered": "2026-12-04T23:15:54.503274+00:00",
+      "excerpt": "A local resident reading a leaflet calling for the “independence” of the Cuban people. It was dropped on Friday over Havana by a small aircraft.",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-cuba-leaflets-ctkb/04int-cuba-leaflets-ctkb-mediumSquareAt3X.jpg"
+    },
+    {
+      "keys": [
         "44312246c63f241d760f9b14ef8924d724928b0e7ea64de0d4450fea386a938a",
         "ed8def1bc33fb477dcf63dc7813860a2c484d40de90138465396aec0be343f17"
       ],
@@ -8806,5 +8819,5 @@
       }
     }
   ],
-  "last_checked": "2026-12-04T23:15:08.325370+00:00"
+  "last_checked": "2026-12-04T23:15:54.503274+00:00"
 }
