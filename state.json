@@ -1230,8 +1230,8 @@
     },
     {
       "keys": [
-        "65c14274bfdeed5049dd7ab8eaea2ae4dfe26e9624ef9607c7972c4622d58ebd",
-        "4960b3280852b1be93f34373bce50ed82615811f545e5e80a01ccd5ceda7db39"
+        "4960b3280852b1be93f34373bce50ed82615811f545e5e80a01ccd5ceda7db39",
+        "65c14274bfdeed5049dd7ab8eaea2ae4dfe26e9624ef9607c7972c4622d58ebd"
       ],
       "title": "Military’s Firing Squad Follows a Contentious Period of Executions in U.S.",
       "url": "https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-christa-pike.html",
@@ -8250,5 +8250,5 @@
       }
     }
   ],
-  "last_checked": "2026-12-05T22:42:12.997481+00:00"
+  "last_checked": "2026-12-05T22:42:47.314166+00:00"
 }
