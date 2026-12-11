@@ -1390,8 +1390,8 @@
     },
     {
       "keys": [
-        "be8f803b0fdbab8f5c54b8d91142b7192420748f25921e5075a0e14b327042b0",
-        "158ea264a918984c122d0369e6b9a7b331fed00fe4832403e10e82ddb3b9d9dc"
+        "158ea264a918984c122d0369e6b9a7b331fed00fe4832403e10e82ddb3b9d9dc",
+        "be8f803b0fdbab8f5c54b8d91142b7192420748f25921e5075a0e14b327042b0"
       ],
       "title": "У Польщі хочуть продовжити арешт українця у справі про підпали об’єктів Starlink",
       "url": "https://www.pravda.com.ua/news/2026/12/11/8067248/",
@@ -1403,8 +1403,8 @@
     },
     {
       "keys": [
-        "e76514fb6348e781461df771aba167550590f66065daeaa0aa5ac55b1be04c06",
-        "27f3b8f629c1493bfe502c7f4d56313f4b4444ab7cf81a7682908321d015353e"
+        "27f3b8f629c1493bfe502c7f4d56313f4b4444ab7cf81a7682908321d015353e",
+        "e76514fb6348e781461df771aba167550590f66065daeaa0aa5ac55b1be04c06"
       ],
       "title": "У Ковелі реактивний \"Шахед\" поцілив по \"Епіцентру\": виникла пожежа, є руйнування",
       "url": "https://www.pravda.com.ua/news/2026/12/11/8067247/",
@@ -1429,8 +1429,8 @@
     },
     {
       "keys": [
-        "4ff97c0cd3deb1e4f3c7fa8d023667bae83ada056110db12f8cf743bb0c1c1a2",
-        "44e783966d6b120f77e2ec82266fb684772822635a5bc02eb5e71cfc19c4a2b3"
+        "44e783966d6b120f77e2ec82266fb684772822635a5bc02eb5e71cfc19c4a2b3",
+        "4ff97c0cd3deb1e4f3c7fa8d023667bae83ada056110db12f8cf743bb0c1c1a2"
       ],
       "title": "У Росії атакований порт Усть-Луга, в Новгородській області горить завод «Акрон»",
       "url": "https://www.radiosvoboda.org/a/news-rosia-ust-luha-ataka-droniv/33917662.html",
@@ -3779,19 +3779,6 @@
       "discovered": "2026-12-11T08:00:14.737632+00:00",
       "excerpt": "Вашингтон звернувся до Києва з проханням не завдавати ударів по російській столиці. Про це повідомляє РБК-Україна з посиланням на Axios. За словами одного з джерел видання, Сполучені Штати попросили Україну утриматися від ударів по Москві під час візиту директора ФБР Кеша Пателя. За словами одного з чотирьох джерел видання, Сполучені Штати попросили Україну не завдавати ударів по Москві під час візиту директора ФБР Кеша Пателя. Джерела залишилися анонімними, бо не мали права обговорювати поїздку. В адміністрації президента США Дональда Трампа її вважали дуже конфіденційною. Що відомо про візит Патель прилетів до Москви в неділю урядовим літаком США й зустрівся з російськими посадовцями. У вівторок він вилетів назад. Мета поїздки невідома. Це перша поїздка директора ФБР до Москви після візиту Роберта Мюллера у 2013 році. Нагадаємо, 9 грудня Центр спецоперацій \"Альфа\" Служби безпеки України уразив нафтобазу \"Дінська\" на Кубані. Там сталася серія вибухів і спалахнула масштабна пожежа. Як повідомляло РБК-Україна, ракети й дрони атакували Таганрог у Ростовській області Росії. Є загиблі та поранені, а під удар міг потрапити завод \"Атлант-Аеро\", де виробляють безпілотники.",
       "image": "https://www.rbc.ua/static/img/_/f/_facebook_com_generalstaff_ua__f5ae81a6ce0347bc543364cb084ad38d_1300x820.jpg"
-    },
-    {
-      "keys": [
-        "907c055aa94f4f2f475a566c587ca229792296685ef7855343b15ec8b1475bc4",
-        "df61923d267e815ea1f81777545c3fb7f8eda545a094fb17c930ecdc10bef6de"
-      ],
-      "title": "Sachsen-Anhalt: »Das erste Opfer des Rechtspopulismus sind immer die Konservativen« - Talk",
-      "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-das-erste-opfer-des-rechtspopulismus-sind-immer-die-konservativen-spiegel-talk-a-c78ecad1-4617-459c-8648-a714a5fb6266",
-      "source": "DER SPIEGEL - Politik",
-      "published": "2026-12-10T08:05:00+00:00",
-      "discovered": "2026-12-11T08:00:14.737632+00:00",
-      "excerpt": "Wer verhalf Ulrich Siegmund zur Macht? Hier streiten BSW-Gründerin Sahra Wagenknecht, CDU-Politiker Alexander Throm und Schriftsteller Lukas Rietzschel über Überläufer, Brandmauer und düstere Prognosen für die CDU.",
-      "image": "https://cdn.prod.www.spiegel.de/images/e0a561cf-4947-4a41-ada9-1eb9e329e77f_w520_r2.08_fpx50_fpy50.png"
     }
   ],
   "history": [
@@ -9798,5 +9785,5 @@
       }
     }
   ],
-  "last_checked": "2026-12-11T08:04:26.320320+00:00"
+  "last_checked": "2026-12-11T08:05:06.722976+00:00"
 }
