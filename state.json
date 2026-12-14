@@ -1497,6 +1497,19 @@
   "pending": [
     {
       "keys": [
+        "f3661c6c9eaf8e381ac8e84263c0600407914b3fabf6c199965a9be7d57ed7e9",
+        "552082ff9bfd949ae3c1501e0627830235065abfe6e220a9b1d882d2a0e5dd91"
+      ],
+      "title": "У Кам’янському невідомий обстріляв відділок поліції та застрелив двох правоохоронців",
+      "url": "https://www.rbc.ua/rus/news/kam-yanskomu-nevidomiy-obstrilyav-viddilok-1797229411.html",
+      "source": "РБК-Украина",
+      "published": "2026-12-14T06:23:31+00:00",
+      "discovered": "2026-12-14T06:25:36.651328+00:00",
+      "excerpt": "На Дніпропетровщині триває розшук озброєного чоловіка, який уночі відкрив вогонь по поліцейських. Двоє правоохоронців загинули, ще один дістав поранення. Про це повідомляє РБК-Україна з посиланням на Національну поліцію. 13 грудня в Кам’янському Дніпропетровської області вбили чоловіка. Поліцейські почали шукати особу, яку вважають причетною до цього злочину, і під час розшуку зазнали збройного нападу. Що сталося вночі 14 грудня У Кам’янському районі невідомий відкрив вогонь з автоматичної зброї по правоохоронцях. Вони відпрацьовували оперативну інформацію. Один поліцейський загинув, ще один дістав поранення. Також зловмисник обстріляв адміністративну будівлю відділення поліції Кам’янського РУП та автомобілі правоохоронців. Поблизу будівлі знайшли тіло ще одного поліцейського з вогнепальними пораненнями. За цими фактами поліція розпочала спеціальну операцію. Особу підозрюваного вже встановили. За наявною інформацією, чоловік має автоматичну зброю і може мати спільників. Розшук і затримання тривають. До операції залучили всі необхідні підрозділи поліції Дніпропетровської та інших областей. Нагадаємо, що 6 грудня у Хмельницькому чоловік кинув гранату в поліцейських під час спецоперації. Від вибуху травмувалися двоє бійців спецпідрозділу КОРД і цивільний, а 31-річний нападник загинув від пострілів спецпризначенців. Також ми писали, що 13 грудня на Одещині чоловік застрелив військового ТЦК під час заходів оповіщення. Після цього 41-річний місцевий житель зачинився в приватному будинку й застрелився.",
+      "image": "https://www.rbc.ua/static/img/_/s/_shvidka_dopomoga_gettyimages_657977400_8f53638cc4471075522c68d87495d1b0_1300x820.jpg"
+    },
+    {
+      "keys": [
         "9d4a78362e762e3ff2b5140bb7bd1d786958d04325b69fe36a7381110c1a3331",
         "f7899c1ad2cc5d428c3845d4cd1b91b260b0a3cd2c96b7c86bd249647ea0423c"
       ],
@@ -1510,8 +1523,8 @@
     },
     {
       "keys": [
-        "ad28f3858cc3bc59997426555d0f3b817b7b25e6fe4ad31915ee881d59259d07",
-        "1cd890cc7ffeef059a4e0eb6078cf6bea240ac3ded001a53057cb7f9b56fea07"
+        "1cd890cc7ffeef059a4e0eb6078cf6bea240ac3ded001a53057cb7f9b56fea07",
+        "ad28f3858cc3bc59997426555d0f3b817b7b25e6fe4ad31915ee881d59259d07"
       ],
       "title": "На Дніпропетровщині розшукують підозрюваного у вбивстві двох поліцейських і цивільного",
       "url": "https://www.radiosvoboda.org/a/news-dnipropetrovshchyna-rozhuk-pidozriuvanyi-u-vbyvstvi/33919277.html",
@@ -1536,8 +1549,8 @@
     },
     {
       "keys": [
-        "e9e7a95fc48ea9f7637f1bd623cf945912282bd4a0f1a5ee02e8080268fef121",
-        "84a7a2ae90fe28982278ed288324d682db2bff6c9a28550ee5916754e23a36ea"
+        "84a7a2ae90fe28982278ed288324d682db2bff6c9a28550ee5916754e23a36ea",
+        "e9e7a95fc48ea9f7637f1bd623cf945912282bd4a0f1a5ee02e8080268fef121"
       ],
       "title": "Донька Трампа відповіла на пропозицію батька призначити її посолкою США в ООН",
       "url": "https://www.pravda.com.ua/news/2026/12/14/8067618/",
@@ -1549,8 +1562,8 @@
     },
     {
       "keys": [
-        "c90e53ecf1d75caf35b87a469bab8d5497ca3102b2353508ced4f8ff1de691ec",
-        "c372a5890d1420900f7a8e10691b08941e4d4bbd4f79d30c6309eec0fff75bdc"
+        "c372a5890d1420900f7a8e10691b08941e4d4bbd4f79d30c6309eec0fff75bdc",
+        "c90e53ecf1d75caf35b87a469bab8d5497ca3102b2353508ced4f8ff1de691ec"
       ],
       "title": "SPD und CDU uneins über Umgang mit V-Leuten in der AfD",
       "url": "https://www.spiegel.de/politik/deutschland/spd-und-cdu-uneins-ueber-umgang-mit-v-leuten-in-der-afd-a-a09231a2-aa8c-4764-822d-b12158ec2e06",
@@ -1588,8 +1601,8 @@
     },
     {
       "keys": [
-        "a28d57fb0dc3bad8b1fcc46fb3e889f0b29c1a953562e862706baa13212e2093",
-        "598ade7932e21b2668d59bde47bdd036156a2557468d06e86e4ebcce2f863aa3"
+        "598ade7932e21b2668d59bde47bdd036156a2557468d06e86e4ebcce2f863aa3",
+        "a28d57fb0dc3bad8b1fcc46fb3e889f0b29c1a953562e862706baa13212e2093"
       ],
       "title": "G20: Wie viel kann der Gipfel bewirken?",
       "url": "https://www.dw.com/de/g20-wie-viel-kann-der-gipfel-bewirken/a-80200878?maca=de-rss-de-top-1016-xml-atom",
@@ -1601,8 +1614,8 @@
     },
     {
       "keys": [
-        "d133ee64f3a85f6963feeb0be761b09a13af6f9c3ea44a600616946ad01772be",
-        "36613a2021de8f7e32a0d50005c848c1cf19001e227abd573c020e26181b1cd2"
+        "36613a2021de8f7e32a0d50005c848c1cf19001e227abd573c020e26181b1cd2",
+        "d133ee64f3a85f6963feeb0be761b09a13af6f9c3ea44a600616946ad01772be"
       ],
       "title": "\"Нам на чотирьох уже 150 років\": Станіслав Тимофеєнко про спад \"Дніпра\", четверте чемпіонство та конкуренцію в Суперлізі",
       "url": "https://sport.rbc.ua/rus/basketball/nam-chotiroh-150-rokiv-stanislav-timofeenko-1797199034.html",
@@ -1627,8 +1640,8 @@
     },
     {
       "keys": [
-        "bf6f26dca93cc46aebaaa1699edaf7c82f3bae60bb09e1bb7ca0cfabfde0400e",
-        "a6649558e0c540c9855bb03f86efbeb4ecb03e999da6a329e39a9c38d2b8287e"
+        "a6649558e0c540c9855bb03f86efbeb4ecb03e999da6a329e39a9c38d2b8287e",
+        "bf6f26dca93cc46aebaaa1699edaf7c82f3bae60bb09e1bb7ca0cfabfde0400e"
       ],
       "title": "Російський Таганрог атакували дрони: пожежа в районі авіабудівного підприємства \"Ростеху\"",
       "url": "https://www.pravda.com.ua/news/2026/12/14/8067610/",
@@ -1640,8 +1653,8 @@
     },
     {
       "keys": [
-        "730a4f6ec70ccb2caeb754ea03408a9ed9c166f6dec4d7717064b7b59868dc9b",
-        "72dec17570a1678701ab834524d1c949edf221fb7a0391d59f09b0d7670081be"
+        "72dec17570a1678701ab834524d1c949edf221fb7a0391d59f09b0d7670081be",
+        "730a4f6ec70ccb2caeb754ea03408a9ed9c166f6dec4d7717064b7b59868dc9b"
       ],
       "title": "120 \"Цирконів\" і на 42% більше балістики: Британія чекає нової ескалації від Росії у 2027 році",
       "url": "https://www.rbc.ua/rus/news/120-tsirkoniv-i-42-bilshe-balistiki-britaniya-1797222806.html",
@@ -1653,8 +1666,8 @@
     },
     {
       "keys": [
-        "92943181840617d0d45e0006b5969ebbc26a100a41b01d019dfb8411b749cc94",
-        "21352a61eaabdab239b6376afe90986d67a940b13e46956200f59f808af7b73f"
+        "21352a61eaabdab239b6376afe90986d67a940b13e46956200f59f808af7b73f",
+        "92943181840617d0d45e0006b5969ebbc26a100a41b01d019dfb8411b749cc94"
       ],
       "title": "Azealia Banks’s Show Is Canceled After Her Racist Posts About Liang",
       "url": "https://www.nytimes.com/2026/12/13/nyregion/azealia-banks-liang-canceled.html",
@@ -1692,8 +1705,8 @@
     },
     {
       "keys": [
-        "aad8bcb692923ae32e4b3e5d31f149e118986a704c31b4e6c4dc6502deedc580",
-        "13cc853d8c08b13d4970dcd960e03db4910002591e41fb0feaf1fa45b4e8bfe2"
+        "13cc853d8c08b13d4970dcd960e03db4910002591e41fb0feaf1fa45b4e8bfe2",
+        "aad8bcb692923ae32e4b3e5d31f149e118986a704c31b4e6c4dc6502deedc580"
       ],
       "title": "Вибух з рикошетом по Україні: чому знищення заводу в Сербії стає проблемою для ЗСУ",
       "url": "https://www.pravda.com.ua/articles/2026/12/14/8067595/",
@@ -1705,8 +1718,8 @@
     },
     {
       "keys": [
-        "d0fd81191e0a489723b05c3dcac4b20d1c490c125fbe13385ec0bf572c606926",
-        "77429f1d1234da62dae17d6d7d898f2b182dbab41396d0956e9019530349dbac"
+        "77429f1d1234da62dae17d6d7d898f2b182dbab41396d0956e9019530349dbac",
+        "d0fd81191e0a489723b05c3dcac4b20d1c490c125fbe13385ec0bf572c606926"
       ],
       "title": "Торгівля, війна і мир: Трамп назвав головні теми саміту G20 у Маямі",
       "url": "https://www.rbc.ua/rus/news/torgivlya-viyna-i-mir-tramp-nazvav-golovni-1797217976.html",
@@ -1731,8 +1744,8 @@
     },
     {
       "keys": [
-        "ec27da31be1b4efd3c7201e1437eb6145596d51e947329a6824db8ff87cbc99e",
-        "1fd2f29e0a271847fbc7115ff158df7d63b8cdae5f1e0be4f9d65cf5a64878ad"
+        "1fd2f29e0a271847fbc7115ff158df7d63b8cdae5f1e0be4f9d65cf5a64878ad",
+        "ec27da31be1b4efd3c7201e1437eb6145596d51e947329a6824db8ff87cbc99e"
       ],
       "title": "Serbia begins 3 days of mourning as more victims reported killed in massive blast",
       "url": "https://kyivindependent.com/serbia-begins-3-days-of-mourning-as-more-victims-reported-killed-in-massive-blast/",
@@ -1770,8 +1783,8 @@
     },
     {
       "keys": [
-        "6d6b3f343ab628b11ab02f0c160fece0b6d5be021933fadc6fc5581a4d2291d2",
-        "324baaec74dd8adc19198bb2a24f130e4503e4052c9aa9f730cda45e38feab92"
+        "324baaec74dd8adc19198bb2a24f130e4503e4052c9aa9f730cda45e38feab92",
+        "6d6b3f343ab628b11ab02f0c160fece0b6d5be021933fadc6fc5581a4d2291d2"
       ],
       "title": "When Lee Majors’s ‘Six Million Dollar Man’ Battled Bigfoot",
       "url": "https://www.nytimes.com/2026/12/13/arts/television/lee-majors-six-million-dollar-man-bigfoot.html",
@@ -1835,8 +1848,8 @@
     },
     {
       "keys": [
-        "b05c88630cf5e92cd166c246272b6abd2e74d13329c4a936c12d80cb6742e71a",
-        "453df61eaac22d39433703cd611d02d35fe658cf734e372a6d16287ff3ec8c40"
+        "453df61eaac22d39433703cd611d02d35fe658cf734e372a6d16287ff3ec8c40",
+        "b05c88630cf5e92cd166c246272b6abd2e74d13329c4a936c12d80cb6742e71a"
       ],
       "title": "Прем'єр Британії розповів, що скаже Путіну на G20, якщо той підключиться до саміту",
       "url": "https://www.rbc.ua/rus/news/prem-er-britaniyi-gotoviy-zasuditi-putina-1797205137.html",
@@ -1848,8 +1861,8 @@
     },
     {
       "keys": [
-        "bd912d2f538a325ace646ffb819e13c11eb068615cd8e59a361e41356a921c13",
-        "4c4598e90582d82575c53b6e013ebf4991b9a2730252eef7f087c0492d8e7640"
+        "4c4598e90582d82575c53b6e013ebf4991b9a2730252eef7f087c0492d8e7640",
+        "bd912d2f538a325ace646ffb819e13c11eb068615cd8e59a361e41356a921c13"
       ],
       "title": "Media investigation identifies nearly 292,000 Russian soldiers killed in Ukraine",
       "url": "https://kyivindependent.com/media-investigation-identifies-nearly-292-000-russian-soldiers-killed-in-ukraine/",
@@ -1874,8 +1887,8 @@
     },
     {
       "keys": [
-        "bfaca2ed69d8d4c190d7c036bb12890fb73d2743b3019f4e01990ceec6ef3982",
-        "655d9222d96f3c98c71c04178a36e7f71d1a9168a3aff0983527525e3047c384"
+        "655d9222d96f3c98c71c04178a36e7f71d1a9168a3aff0983527525e3047c384",
+        "bfaca2ed69d8d4c190d7c036bb12890fb73d2743b3019f4e01990ceec6ef3982"
       ],
       "title": "Ле Пен заявила, що оскаржить багаторічний бюджет ЄС, якщо Макрон підпише його",
       "url": "https://www.pravda.com.ua/news/2026/12/14/8067597/",
@@ -1913,8 +1926,8 @@
     },
     {
       "keys": [
-        "ab2c67162f0ea92794d7e44e3a5e75907cbc92b6ccabfecad07cb71fbe1a7ece",
-        "84f80edc069426a4444e801fbfe6e329f04deb8bf469fcecfe898987ca048884"
+        "84f80edc069426a4444e801fbfe6e329f04deb8bf469fcecfe898987ca048884",
+        "ab2c67162f0ea92794d7e44e3a5e75907cbc92b6ccabfecad07cb71fbe1a7ece"
       ],
       "title": "Scoop: Beshear starts hiring for expected '28 campaign",
       "url": "https://www.axios.com/2026/12/13/beshear-hiring-staff-2028-campaign",
@@ -1939,8 +1952,8 @@
     },
     {
       "keys": [
-        "ae66f9d24f814198557048f26c852fe3b2e859e07e5fe6dda0571406cc3f5b4c",
-        "134fe17166a644c50339006ff21d071edde92dfe36030c06d2da1f8bf327937f"
+        "134fe17166a644c50339006ff21d071edde92dfe36030c06d2da1f8bf327937f",
+        "ae66f9d24f814198557048f26c852fe3b2e859e07e5fe6dda0571406cc3f5b4c"
       ],
       "title": "Росіяни обстріляли Вінницю: пошкоджені житлові будинки",
       "url": "https://www.pravda.com.ua/news/2026/12/14/8067596/",
@@ -1952,8 +1965,8 @@
     },
     {
       "keys": [
-        "94a2080bffee33d98a4b08ec64e1239905fd621ed72e4fe65fde02fe2b4a8678",
-        "5017b5c7eb861d969dd84652e9dce955c8517972404b9fe51f00259b4d992d76"
+        "5017b5c7eb861d969dd84652e9dce955c8517972404b9fe51f00259b4d992d76",
+        "94a2080bffee33d98a4b08ec64e1239905fd621ed72e4fe65fde02fe2b4a8678"
       ],
       "title": "White House Settles Spat Among Aides, Dismissing Alina Habba Mildon’s Graft Claims",
       "url": "https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html",
@@ -1978,8 +1991,8 @@
     },
     {
       "keys": [
-        "59b84645606be942ac390b4da2454ca1568384c3997444b4b6c64c9f6cd6982f",
-        "58c4db64c56c9c9150742136725d77de71dedb0f885cfa7e0f6ce79a22db0a4e"
+        "58c4db64c56c9c9150742136725d77de71dedb0f885cfa7e0f6ce79a22db0a4e",
+        "59b84645606be942ac390b4da2454ca1568384c3997444b4b6c64c9f6cd6982f"
       ],
       "title": "Stop renting your office software with this $30 Microsoft Office Professional 2021 deal",
       "url": "https://boingboing.net/2026/12/13/stop-renting-your-office-software-with-this-30-microsoft-office-professional-2021-deal.html",
@@ -2004,8 +2017,8 @@
     },
     {
       "keys": [
-        "d134e097a568e3f0f59f2c2829808e812fbd0de5faec2c4975ddf71b0ff952ac",
-        "3bb64a909a8c7888c60c68c8f6638184cd20beb5fc6e00397537df168e1646e3"
+        "3bb64a909a8c7888c60c68c8f6638184cd20beb5fc6e00397537df168e1646e3",
+        "d134e097a568e3f0f59f2c2829808e812fbd0de5faec2c4975ddf71b0ff952ac"
       ],
       "title": "Russia's Lavrov arrives in Miami ahead of G20 summit",
       "url": "https://kyivindependent.com/russias-lavrov-arrives-in-miami-ahead-of-g20-summit/",
@@ -2017,8 +2030,8 @@
     },
     {
       "keys": [
-        "89c7b5450bd11911e358de60da395c248ba4b20374571c3f33145b0a6360257f",
-        "45fda4d7b83a3b4e1df997da187bb32ad98def1536be4a9a8b07563b60c56088"
+        "45fda4d7b83a3b4e1df997da187bb32ad98def1536be4a9a8b07563b60c56088",
+        "89c7b5450bd11911e358de60da395c248ba4b20374571c3f33145b0a6360257f"
       ],
       "title": "Дрони вдарили по воронезькому заводу, який виробляє продукцію для Міноборони РФ",
       "url": "https://www.rbc.ua/rus/news/droni-vdarili-voronezkomu-zavodu-kiy-viroblyae-1797198087.html",
@@ -2043,8 +2056,8 @@
     },
     {
       "keys": [
-        "bf3d6f59d5f7952458012db1dfb10ad783e0359df511d007c462f9c0ec16b9d7",
-        "56b7a6b6db7aefd101908f1d001f14f5fd6fd8e6b2e693c905222602708d90fa"
+        "56b7a6b6db7aefd101908f1d001f14f5fd6fd8e6b2e693c905222602708d90fa",
+        "bf3d6f59d5f7952458012db1dfb10ad783e0359df511d007c462f9c0ec16b9d7"
       ],
       "title": "Ганжа: сили РФ атакували офіс логістичної компанії в передмісті Дніпра",
       "url": "https://www.radiosvoboda.org/a/news-dnipro-obstril-rosiya-lohistyka/33919029.html",
@@ -2069,8 +2082,8 @@
     },
     {
       "keys": [
-        "e870c5c9ff1ed1712c386d2440f8eb92a399a47b095e7d9871806391b396c503",
-        "5373c83bfade81b8047a0edb68be984b4766aab1f78db4be8c1e073243ed264e"
+        "5373c83bfade81b8047a0edb68be984b4766aab1f78db4be8c1e073243ed264e",
+        "e870c5c9ff1ed1712c386d2440f8eb92a399a47b095e7d9871806391b396c503"
       ],
       "title": "У Мадриді сотні тисяч протестувальників вимагали кращих умов в освіті",
       "url": "https://www.pravda.com.ua/news/2026/12/13/8067590/",
@@ -2082,8 +2095,8 @@
     },
     {
       "keys": [
-        "ee2397a1c4924d17ab74501da5882438b1526b3b37e1e6d3e57147daed0b4e94",
-        "95af0024e9446a544c4eb059cc0d3f6b7e4d4a00973560ad3ed76888f7df95ac"
+        "95af0024e9446a544c4eb059cc0d3f6b7e4d4a00973560ad3ed76888f7df95ac",
+        "ee2397a1c4924d17ab74501da5882438b1526b3b37e1e6d3e57147daed0b4e94"
       ],
       "title": "Україна має виявляти «надзвичайну обережність» під час операцій у Фінській затоці – прем’єр Фінляндії",
       "url": "https://www.radiosvoboda.org/a/news-finska-zatoka-orpo-ukrayina/33919001.html",
@@ -2121,8 +2134,8 @@
     },
     {
       "keys": [
-        "f2f80bf07b96f85b677380446b087678c856de310379f256565fe78368f44e78",
-        "314ed2e4f6d3bc33d68cb6038d5ceb7851a0093eefebe53ac1e4d948ca8a35b6"
+        "314ed2e4f6d3bc33d68cb6038d5ceb7851a0093eefebe53ac1e4d948ca8a35b6",
+        "f2f80bf07b96f85b677380446b087678c856de310379f256565fe78368f44e78"
       ],
       "title": "У російському Воронежі після атаки БпЛА горить завод \"Воронежсинтезкаучук\" – соцмережі",
       "url": "https://www.pravda.com.ua/news/2026/12/13/8067589/",
@@ -2147,8 +2160,8 @@
     },
     {
       "keys": [
-        "91776025d163a839f709624075ef1a5927ee0e75bbdfe9177b435107ac582ed6",
-        "321cd644b80f200adbab68a01f7a54345de3baef18440496034975c092d6ea03"
+        "321cd644b80f200adbab68a01f7a54345de3baef18440496034975c092d6ea03",
+        "91776025d163a839f709624075ef1a5927ee0e75bbdfe9177b435107ac582ed6"
       ],
       "title": "ЗМІ: На саміті G20 Бернем планує обговорити підтримку України і регулювання ШІ",
       "url": "https://www.pravda.com.ua/news/2026/12/13/8067588/",
@@ -2225,8 +2238,8 @@
     },
     {
       "keys": [
-        "fb59b820e70f6ae6eed21ca42f18c2ed11aeea9908215a2f13ef7bdc5ba8e9b4",
-        "0871fbdaaeb1c422bf01d663abbbb189089d817a36d2e0cf6e0747460556a399"
+        "0871fbdaaeb1c422bf01d663abbbb189089d817a36d2e0cf6e0747460556a399",
+        "fb59b820e70f6ae6eed21ca42f18c2ed11aeea9908215a2f13ef7bdc5ba8e9b4"
       ],
       "title": "Україна має найсильніші позиції на фронті за останні кілька років, - Reuters",
       "url": "https://www.rbc.ua/rus/news/ukrayina-mae-naysilnishi-pozitsiyi-fronti-1797188005.html",
@@ -2303,8 +2316,8 @@
     },
     {
       "keys": [
-        "7b4d81991d38cbabb41583181f6903e782858c802a25693d3aea23ce2d06611e",
-        "294e5eec1d3473b4607d7872556dbf989c41084aed4053eddcadfa48cc7405fe"
+        "294e5eec1d3473b4607d7872556dbf989c41084aed4053eddcadfa48cc7405fe",
+        "7b4d81991d38cbabb41583181f6903e782858c802a25693d3aea23ce2d06611e"
       ],
       "title": "Трамп планує зробити Україну однією з головних тем на G20, - The Telegraph",
       "url": "https://www.rbc.ua/rus/news/tramp-planue-zrobiti-ukrayinu-odnieyu-golovnih-1797186212.html",
@@ -2342,8 +2355,8 @@
     },
     {
       "keys": [
-        "89431f494e2cce7afe40df2ca3fd4143eb85c8c4968d7b2de19b8a43c9835e34",
-        "268ef1c9edc0094a85e2ae62fa8c049c2a4e756f00db7730f9865628f72a8d10"
+        "268ef1c9edc0094a85e2ae62fa8c049c2a4e756f00db7730f9865628f72a8d10",
+        "89431f494e2cce7afe40df2ca3fd4143eb85c8c4968d7b2de19b8a43c9835e34"
       ],
       "title": "У Німеччині перекинувся автобус із громадянами Німеччини, Польщі і України: двоє загиблих, 20 постраждалих",
       "url": "https://www.radiosvoboda.org/a/news-nimechchyna-dtp-zhertvy-politsiya/33918990.html",
@@ -2355,8 +2368,8 @@
     },
     {
       "keys": [
-        "12784e0ad402e852c85dad55126f14db825914284b44167b9a7eeafbea742b54",
-        "04ad14c544c81fc3d91129840df33896be2c81556275e5c37dac725a359d4723"
+        "04ad14c544c81fc3d91129840df33896be2c81556275e5c37dac725a359d4723",
+        "12784e0ad402e852c85dad55126f14db825914284b44167b9a7eeafbea742b54"
       ],
       "title": "Congress poised to abandon hundreds of civil rights cold cases",
       "url": "https://www.axios.com/2026/12/13/civil-rights-cold-cases-shutdown-congress",
@@ -2381,8 +2394,8 @@
     },
     {
       "keys": [
-        "d3676f39e76b73d0693884dccb0b7b87c17cad26a3c653d4ca1d6e03a3017784",
-        "31dffd0d5feb793688b73a88350a96a00252c36f92c133d33c1195bac91b2f65"
+        "31dffd0d5feb793688b73a88350a96a00252c36f92c133d33c1195bac91b2f65",
+        "d3676f39e76b73d0693884dccb0b7b87c17cad26a3c653d4ca1d6e03a3017784"
       ],
       "title": "Світла буде менше: які графіки відключень застосують 14 грудня",
       "url": "https://www.rbc.ua/rus/news/svitla-bude-menshe-ki-grafiki-vidklyuchen-1797183821.html",
@@ -2407,8 +2420,8 @@
     },
     {
       "keys": [
-        "eb87f8ee1041df24f31a7e6da91978c51b7d2f0921f021b66cd718152b8f8992",
-        "66be74375dd96ed514d2c276bdd077393caa7cd535e57fb62220e4e929771c71"
+        "66be74375dd96ed514d2c276bdd077393caa7cd535e57fb62220e4e929771c71",
+        "eb87f8ee1041df24f31a7e6da91978c51b7d2f0921f021b66cd718152b8f8992"
       ],
       "title": "У Франківську до Дня ЗСУ відбувся благодійний турнір стрільби з лука",
       "url": "https://if.informator.ua/2026/12/13/u-frankivsku-do-dnya-zsu-vidbuvsya-blagodijnyj-turnir-strilby-z-luka/",
@@ -2472,8 +2485,8 @@
     },
     {
       "keys": [
-        "8b189305d080e8edf1674f9c7dc699cf60f7093bb8855e3ca5026314fb05a4ff",
-        "3f9c9587712940e259e67420c6d1f5e0b752ebb765fa6b482e61e2c5998d7378"
+        "3f9c9587712940e259e67420c6d1f5e0b752ebb765fa6b482e61e2c5998d7378",
+        "8b189305d080e8edf1674f9c7dc699cf60f7093bb8855e3ca5026314fb05a4ff"
       ],
       "title": "Генштаб: за тиждень Сили оборони вдарили по трьох «опорах» російської війни",
       "url": "https://www.radiosvoboda.org/a/news-henshtab-zsu-obstril-rosiya/33918987.html",
@@ -2511,8 +2524,8 @@
     },
     {
       "keys": [
-        "de2fce95dc0ee6a7d3ba6e7672dd95cbdbc48db6168492b74a4a48028b1a694e",
-        "6ea9c277decd5f14375f46d00a71b0c36b41bc499da9266c5ab9728cff7c1265"
+        "6ea9c277decd5f14375f46d00a71b0c36b41bc499da9266c5ab9728cff7c1265",
+        "de2fce95dc0ee6a7d3ba6e7672dd95cbdbc48db6168492b74a4a48028b1a694e"
       ],
       "title": "«Був &#8220;очима&#8221; побратимів»: історія військового «Мітяя» із Прикарпаття",
       "url": "https://if.informator.ua/2026/12/13/try-bojovi-hresty-za-muzhnist-istoriya-vijskovogo-mityaya-iz-prykarpattya/",
@@ -2524,8 +2537,8 @@
     },
     {
       "keys": [
-        "5bd4b41c1563f437f3d2df42fbde6896946fa05a85bd0cc92e736b4b9de643c8",
-        "36b4fd8a62b44e4dd06d02196fcc154dfe1b38ca596224041b99968a1c270fe4"
+        "36b4fd8a62b44e4dd06d02196fcc154dfe1b38ca596224041b99968a1c270fe4",
+        "5bd4b41c1563f437f3d2df42fbde6896946fa05a85bd0cc92e736b4b9de643c8"
       ],
       "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
       "url": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
@@ -2550,8 +2563,8 @@
     },
     {
       "keys": [
-        "3e77e3bec38b09c6d505f7bcb4e156e249c581bc60fc35aa9dde279ab76e2d17",
-        "255eaceff3158998ec68efaee100858331f32e342d165717a52a434f7785b3f8"
+        "255eaceff3158998ec68efaee100858331f32e342d165717a52a434f7785b3f8",
+        "3e77e3bec38b09c6d505f7bcb4e156e249c581bc60fc35aa9dde279ab76e2d17"
       ],
       "title": "Put custom AI-built menu bar widgets on your Black Friday Mac with Wishbar for $40",
       "url": "https://boingboing.net/2026/12/13/put-custom-ai-built-menu-bar-widgets-on-your-black-friday-mac-with-wishbar-for-40.html",
@@ -2576,8 +2589,8 @@
     },
     {
       "keys": [
-        "ac88679ee5f3deee614cbb56f4589c154ad60786c3b1866a8eab4cfdfbbf363c",
-        "9f12c1f46ca64f3db97def6f1b13f22e0360606eb1db51238a1ef349b68ad9ed"
+        "9f12c1f46ca64f3db97def6f1b13f22e0360606eb1db51238a1ef349b68ad9ed",
+        "ac88679ee5f3deee614cbb56f4589c154ad60786c3b1866a8eab4cfdfbbf363c"
       ],
       "title": "У Греції на узбережжі острова Мінос знайшли уламок, який нагадує крило дрона",
       "url": "https://www.radiosvoboda.org/a/news-hretsiya-dron-ulamok/33918976.html",
@@ -2641,8 +2654,8 @@
     },
     {
       "keys": [
-        "c5cb8dbd28805e5cc04773cfa8f784177eb243f2724b9d7e93fe5850c907447b",
-        "68241985e10e449bbc64a9d275dd132881683be91117454d8a82e7e78fe8da19"
+        "68241985e10e449bbc64a9d275dd132881683be91117454d8a82e7e78fe8da19",
+        "c5cb8dbd28805e5cc04773cfa8f784177eb243f2724b9d7e93fe5850c907447b"
       ],
       "title": "How Operation Whale sank Russia's territorial ambitions in Ukraine's south",
       "url": "https://kyivindependent.com/how-operation-whale-sank-russias-territorial-ambitions-in-ukraines-south/",
@@ -2667,8 +2680,8 @@
     },
     {
       "keys": [
-        "55bf7b176612360061f9a93a4662eceb8577387c55bfaac041d9777e48b8e03c",
-        "145313719d1c0f9d034cc06a0d8fccbda7e3eb806842429a6d94dc187062b0c9"
+        "145313719d1c0f9d034cc06a0d8fccbda7e3eb806842429a6d94dc187062b0c9",
+        "55bf7b176612360061f9a93a4662eceb8577387c55bfaac041d9777e48b8e03c"
       ],
       "title": "ППО повітряного командування «Захід» знищили 15 ворожих БпЛА — низку з них на Франківщині",
       "url": "https://if.informator.ua/2026/12/13/ppo-povitryanogo-komanduvannya-zahid-znyshhyly-15-vorozhyh-bpla-nyzku-z-nyh-na-frankivshhyni/",
@@ -2680,8 +2693,8 @@
     },
     {
       "keys": [
-        "f4af296dac34340d24b7a04602e810cb4a18d02cbd4fd5ca9720eef9223e1a83",
-        "701842fcd18d34509db0f26694e53c6acfa1604ce306b19189c70632ece67a2e"
+        "701842fcd18d34509db0f26694e53c6acfa1604ce306b19189c70632ece67a2e",
+        "f4af296dac34340d24b7a04602e810cb4a18d02cbd4fd5ca9720eef9223e1a83"
       ],
       "title": "Європейський кубок націй з хокею: Україна не втрималася 47 секунд і пережила шок в овертаймі",
       "url": "https://sport.rbc.ua/rus/winter/evropeyskiy-kubok-natsiy-hokeyu-ukrayina-1797171112.html",
@@ -2693,8 +2706,8 @@
     },
     {
       "keys": [
-        "82854a6619633f13bf12572e31166107a24ef19a91d6e3795e4b0b0070b570a0",
-        "46c81cf1d10673076b656f8a9369528b07e5d7593427e829c7f1d10af43490c9"
+        "46c81cf1d10673076b656f8a9369528b07e5d7593427e829c7f1d10af43490c9",
+        "82854a6619633f13bf12572e31166107a24ef19a91d6e3795e4b0b0070b570a0"
       ],
       "title": "Зеленський домовився з прем’єром Норвегії, щоб позиція України прозвучала на G20",
       "url": "https://www.radiosvoboda.org/a/news-zelensky-norvegija-ukrajina-g20/33918952.html",
@@ -2758,8 +2771,8 @@
     },
     {
       "keys": [
-        "d1369f3f324397eaf74e3ad1dda1474a7cbb102674dcfb0fc5ceb4467763c69f",
-        "242e051616d07a38c85ea0e9fcfa7bf0de7e43e13c61eba0d667884c81b4912b"
+        "242e051616d07a38c85ea0e9fcfa7bf0de7e43e13c61eba0d667884c81b4912b",
+        "d1369f3f324397eaf74e3ad1dda1474a7cbb102674dcfb0fc5ceb4467763c69f"
       ],
       "title": "Russia's 'most powerful' missile Sarmat enters active service, Putin claims",
       "url": "https://kyivindependent.com/russias-most-powerful-missile-sarmat-enters-active-service-putin-claims/",
@@ -2836,8 +2849,8 @@
     },
     {
       "keys": [
-        "6570b630c86411b729267e044088c27184a2c091cb8d16584980d453d5262ddd",
-        "0e08fa7476bfdea7c9f66d77de6011ae6e1b85ba974631ee97cac57da6739e13"
+        "0e08fa7476bfdea7c9f66d77de6011ae6e1b85ba974631ee97cac57da6739e13",
+        "6570b630c86411b729267e044088c27184a2c091cb8d16584980d453d5262ddd"
       ],
       "title": "Me, Svalbard and the World’s Last Seeds",
       "url": "https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html",
@@ -2927,8 +2940,8 @@
     },
     {
       "keys": [
-        "67e2cdf8c6fc0a9ceddb1c93e30022e875a903d75f628c01c14bcf571d7eff10",
-        "29fb45895621d89f9d41a4039fb4178eab614f470783c29bcb035c206632060e"
+        "29fb45895621d89f9d41a4039fb4178eab614f470783c29bcb035c206632060e",
+        "67e2cdf8c6fc0a9ceddb1c93e30022e875a903d75f628c01c14bcf571d7eff10"
       ],
       "title": "Explosionsunglück in Serbien: Weitere Leichen geborgen",
       "url": "https://www.dw.com/de/explosionsunglück-in-serbien-weitere-leichen-geborgen/a-80212104?maca=de-rss-de-top-1016-xml-atom",
@@ -2966,8 +2979,8 @@
     },
     {
       "keys": [
-        "dd3d140780733d79f235cbd6ed9ae4c7345562da7a5a53af846237bd86c0b66e",
-        "8c266bba2f2435d59fae6f4e70d2bb3a726a668856d467cf7f13c05cf96bded1"
+        "8c266bba2f2435d59fae6f4e70d2bb3a726a668856d467cf7f13c05cf96bded1",
+        "dd3d140780733d79f235cbd6ed9ae4c7345562da7a5a53af846237bd86c0b66e"
       ],
       "title": "Zelensky takes aim at Trump for welcoming Russia to G20 while it attacks Ukraine",
       "url": "https://kyivindependent.com/zelensky-takes-aim-at-trump-for-welcoming-russia-to-g20-while-it-attacks-ukraine/",
@@ -3018,8 +3031,8 @@
     },
     {
       "keys": [
-        "70e72072ecb140dd809a5da910d5e31a57e093812828aaddb6d384b78d617b39",
-        "0ba8d5d5584f983335328683386bd96d61808f9282e22902cc1036aac233da2d"
+        "0ba8d5d5584f983335328683386bd96d61808f9282e22902cc1036aac233da2d",
+        "70e72072ecb140dd809a5da910d5e31a57e093812828aaddb6d384b78d617b39"
       ],
       "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
       "url": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
@@ -3031,8 +3044,8 @@
     },
     {
       "keys": [
-        "79496bd0b22fa4d4fad79f5023089db2e5768041eca96ad4c7c0837a1992b007",
-        "4ea1c76c0bb3df0e43ab78e9e1e65cc62dcb322c733b1c4a0d8e177f9b45f5ee"
+        "4ea1c76c0bb3df0e43ab78e9e1e65cc62dcb322c733b1c4a0d8e177f9b45f5ee",
+        "79496bd0b22fa4d4fad79f5023089db2e5768041eca96ad4c7c0837a1992b007"
       ],
       "title": "A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me'",
       "url": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
@@ -3044,8 +3057,8 @@
     },
     {
       "keys": [
-        "a0a655c08348bac68fd9495e721638a4a180306f02f1270b3fe595f416f93061",
-        "6b777fd8ad62f45a10ded582f0d48bf536271d5c29443898d710f5a72230b2e1"
+        "6b777fd8ad62f45a10ded582f0d48bf536271d5c29443898d710f5a72230b2e1",
+        "a0a655c08348bac68fd9495e721638a4a180306f02f1270b3fe595f416f93061"
       ],
       "title": "Belgiens Regierung bricht wegen Haushaltsstreit auseinander",
       "url": "https://www.dw.com/de/belgiens-regierung-bricht-wegen-haushaltsstreit-auseinander/a-80211531?maca=de-rss-de-top-1016-xml-atom",
@@ -3057,8 +3070,8 @@
     },
     {
       "keys": [
-        "a195b1720cd1fbb0e165be6f554f1922bb3d92f44b3f1f4587b6f19c13000404",
-        "3af234c69bf25e65ea759fa41d9e0e1959faa4b16327386311f1e1fd71fd691b"
+        "3af234c69bf25e65ea759fa41d9e0e1959faa4b16327386311f1e1fd71fd691b",
+        "a195b1720cd1fbb0e165be6f554f1922bb3d92f44b3f1f4587b6f19c13000404"
       ],
       "title": "Ukraine faces widespread power outages as Russia continues targeting energy infrastructure",
       "url": "https://kyivindependent.com/ukraine-faces-widespread-power-outages-as-russia-continues-targeting-energy-infrastructure/",
@@ -3070,8 +3083,8 @@
     },
     {
       "keys": [
-        "d695e825d25e7121255774eb160a113c8597568c2bd9896a30244a600c73c69c",
-        "279a85b96fbcc64e2d502c748278cd4820a4ecac8af1cd96f15b13d121d4d819"
+        "279a85b96fbcc64e2d502c748278cd4820a4ecac8af1cd96f15b13d121d4d819",
+        "d695e825d25e7121255774eb160a113c8597568c2bd9896a30244a600c73c69c"
       ],
       "title": "Несподіваний фінал для Забарного: з ким та коли ПСЖ побореться за Міжконтинентальний кубок",
       "url": "https://sport.rbc.ua/rus/football/nespodivaniy-final-zabarnogo-kim-ta-koli-1797152898.html",
@@ -3122,8 +3135,8 @@
     },
     {
       "keys": [
-        "75068552a198f855a119630efd6652c760967547bee48faf7209414de3797450",
-        "034a7980158a2db230a1f45421435c7c690ae66b3574dd6c5ff12e23505c649f"
+        "034a7980158a2db230a1f45421435c7c690ae66b3574dd6c5ff12e23505c649f",
+        "75068552a198f855a119630efd6652c760967547bee48faf7209414de3797450"
       ],
       "title": "В \"Дії\" з’явиться переказ грошей з-за кордону: у Мінцифри розкрили деталі",
       "url": "https://www.rbc.ua/rus/news/diyi-z-yavitsya-perekaz-groshey-z-za-kordonu-1797147572.html",
@@ -3135,8 +3148,8 @@
     },
     {
       "keys": [
-        "4461a0b508ce1d6c4f3a3c9a2f768d5f8fff203d11ed2b60b5f3493c6ac591e9",
-        "0fd9be45460d38c088e71b802daec7f055006c4baf1b06b54525d86c9a0220b2"
+        "0fd9be45460d38c088e71b802daec7f055006c4baf1b06b54525d86c9a0220b2",
+        "4461a0b508ce1d6c4f3a3c9a2f768d5f8fff203d11ed2b60b5f3493c6ac591e9"
       ],
       "title": "Майже всі дрони реактивні: чим РФ атакувала Україну вночі і як відпрацювала ППО",
       "url": "https://www.rbc.ua/rus/news/mayzhe-vsi-droni-reaktivni-chim-rf-atakuvala-1797143235.html",
@@ -9805,5 +9818,5 @@
       }
     }
   ],
-  "last_checked": "2026-12-14T06:22:55.117260+00:00"
+  "last_checked": "2026-12-14T06:25:36.651328+00:00"
 }
