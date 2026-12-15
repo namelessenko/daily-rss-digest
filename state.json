@@ -1589,6 +1589,19 @@
     },
     {
       "keys": [
+        "4de3e7df9ac4a7a76fbef50c5a9f8daa590986ffd127063684f2dec35eebc86b",
+        "f135b817cc808ee5c512665e5d1334e0f06676cc114a59fc21a8ceafe03bd174"
+      ],
+      "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+      "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+      "source": "News : NPR",
+      "published": "2026-12-15T12:31:01+00:00",
+      "discovered": "2026-12-15T12:39:58.455106+00:00",
+      "excerpt": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai. (Image credit: Ludovic Marin)",
+      "image": "https://www.npr.org/2026/12/15/g-s1-159259/undefined"
+    },
+    {
+      "keys": [
         "9c67360d55fb80b51c84162948a5456e5df4341f1be4590ce8c77986ee039ec3",
         "fc117233c45b6a182e61b9f4273c44c3cc6cba55f09015a9d32374da25a926f0"
       ],
@@ -1719,8 +1732,8 @@
     },
     {
       "keys": [
-        "feabbed165dcddd6c9e5ba37f535efe1f839ffd364fe11dc418a119d1f2d3e89",
-        "f6673fd225b4f571633f78e0fde0bc53f201d0c58d2eb520be17d9c426befb95"
+        "f6673fd225b4f571633f78e0fde0bc53f201d0c58d2eb520be17d9c426befb95",
+        "feabbed165dcddd6c9e5ba37f535efe1f839ffd364fe11dc418a119d1f2d3e89"
       ],
       "title": "Безкоштовний проїзд в Україні з 15 грудня: де і як працюватиме програма",
       "url": "https://www.rbc.ua/rus/news/bezkoshtovniy-proyizd-ukrayini-15-grudnya-1797332989.html",
@@ -10732,5 +10745,5 @@
       }
     }
   ],
-  "last_checked": "2026-12-15T12:37:55.214889+00:00"
+  "last_checked": "2026-12-15T12:39:58.455106+00:00"
 }
