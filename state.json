@@ -11,6 +11,7 @@
     "00b97fd23fa4868abd7022703a9619dce0dce1f178134cc44fe5e7b771ce3dac",
     "00c1219bc2ad0de7393010961fdc78da207e0ff50fee9c4928b147356e33c179",
     "00d5f799e4cb8254d775ba818109e7a3f43909ddc3f7019a9c884abea750d878",
+    "00edaa0cb9e5f4e1dd3f944bbedf88b5d5eeaf02c3a8e2fa089c5f6214948f64",
     "00f0b3e5f7d6f45c82d7b867d9d95df6a62798197b2bbf1d076d7a20848ca3d1",
     "010499cd68957133b57c9329a1aead5244c70e1221932b054598330db2bc3e82",
     "012c07f820b658c0b44d7dee524553fb849ecfb747df19b5b33cc09e03c3acc8",
@@ -23,6 +24,7 @@
     "0207bf2a364dd4ffe1febf45b1f6c61578241c01e0c2bd2e6a67e4877d21153a",
     "02388864a70cc2f2c0cc4fb8c46e4a11a4505bca363310107d72e077a6c9dc97",
     "02459a6f2710159eefe8cb03d0448f30b702cddf510918b29cf326370d0b274c",
+    "026dfd338838adfedce3b0bb39fe2dfb543399211d72ebeb309fa3a30027a9a9",
     "02b7ab41135b04ca98a4d3a6397e48eb382c93a4885d7932493bfa1598e29d14",
     "0304df759353835593bb4c08f1a0ccf6c21bd7ec2f28ed9b22069cdef7846c38",
     "032baf19ba66f4785579f1abf1c53fe11c5237111c4170c38e46cbc533680989",
@@ -69,7 +71,9 @@
     "0ad84a03c38fa1930e3efee2ee72ca27f43b980e04b76d3e9f903e4f0234ffb2",
     "0af83d9898dc744ac1195cad2365db24991d05ec12405d7c019fe0f0b499a7a8",
     "0b09d2f8f3c965986776faf02129f415125d5653ff97c4dd77a7c71cd0c83775",
+    "0b0aa1aa2911168193da63c6f7603180763b0b9b145d5596d51396063a1b20f4",
     "0b595202ff46b9f276de89ba519bb13b8a42a4ce0a0541a10ff51c65a4dc5a4f",
+    "0ba1e58671b5b0ad5304a103e48c8910e76fc918e08e8b9a80c9043c3cbe833b",
     "0ba4af84fe40fb188aa901139445c6b856b31ea1eb994fc1c3fa6dbe59453e44",
     "0bb7ece6e78a018332626c1e370af3f8814b812be1666d153b38edeb39c40fa0",
     "0bcb67707d1ae6cf649be4d030368632ef68bdb288cf54ab9a28a21fa37dd5f3",
@@ -102,6 +106,7 @@
     "102b7d406d49c50968d6b24c6e5186d61840b6aa0c122acdda672acda111fb4b",
     "1056089e566b9349a8366f39a2747b9d1e6a0e67aa2dd719feb7da8bc4cbf38d",
     "10915c7849528a9aa9f6cc2c87c28ee5ea2defe035ac3b0e8fbd5bcb2e4ed17f",
+    "10b4ffd23d680f1dad714ebba42eeeac6960315b5c094f2592f4ff36110bba57",
     "10bff8f4f30117d3ed91e5a834d08baf666a4809a4ce88d17517c7e6dedcf14d",
     "1112f788ffe30fc83531fbb9312b924f297b1ec9ea9cd4aae8280ff9867dd40e",
     "1146343ee86d1f16fc16b785d1e8632fd04718ad9b37ddad2f68639709010165",
@@ -185,8 +190,10 @@
     "1ec0e528b5e5a69ff05bccee8728392fd27240f40bb5530410df5c0642cc0bad",
     "1ec540ef900a2141cff0aa97d35d3a0d7125f31ba519db52b44bf2d95161fe9e",
     "1ecb42a3f3e14c44f193d116378382d76eb01dcdfb0cc8b9397b7d60e917ffa9",
+    "1ed9d3b2deefc0dae2b25270a0867aa75cf903bf68f730847d8af49cf26d5ef8",
     "1ef574a7dd181603d79a3869463fe0508a0264af74ef9036335facc91f7d9e6d",
     "1f1af73b39b2b57a71b2986e94e38efa8b6eae3a1152afaaad4f11da561ef96f",
+    "1f593ee29d8c94a68e36a50449a6af7a73a52a23270e2b5c5df9fd0d6016f905",
     "1f701a1bafc62bdfa91bce22a118a7f1eec97c43066ead3add53d104d35bb573",
     "1f8034b8a121bec872f9ab21375aeb3a203e77c0a4b349190f67a20a690582d5",
     "1f87bd5ebb26c4f936bba3d3e8be63e4ffe5c01635d78c491b2a201ecf0d0af1",
@@ -195,6 +202,7 @@
     "1fe323f33dae7aac372976ceca2ce9d2e3b69badd0f32f717c2cba421df01122",
     "2013d9b8da24c69fe74e13afb9ee59e13c9182346dd18b38c5035ae7516d810c",
     "2057ebe3bee9bad5a1215f7c1630cc6fc8f323b542e1c30fe289eb7dbf527fad",
+    "20a14412dd29555d48192e85c1ecf372352b240c9a83a1e411943cfe218f981b",
     "212c2db186738bbabaaac234f6dc6a2bb89a540c7e81640157c042b556738dcf",
     "213ac88bb9f2f9c15944873168b4eb840735c28f0e23d35db6129ebe838bd0b3",
     "21468dbd631c37816aa6b87726d8a92ab37ffef73bcea42f1f524aa389177580",
@@ -209,6 +217,7 @@
     "22e495b5d21bd2719c0ad3e8150a23193fa3b7ef1bc294e223d17cd8797b4713",
     "231c14231163bed3ed561f85cf8d4346f6d25c47c34a26f6e662766b06a0efa6",
     "232bd68ed3de4e5e84c96b64ca43aed29438ceba87bb51e3afe8e89c051c65de",
+    "233c8e11a18eb138d99dae5cd4a8c0e323869c7ffea3e68605d22b16abf2b1d2",
     "23422329900ef7858d65ea48c6fa14754e683bd8d0043aa7d7374a29e96028ac",
     "2367d15afc14508e17210894799275eb7e0e42950332a49707d879d995f59532",
     "237e325327b548cceb57761d6199eabe39f00cc434c188ac9ed67fc65a5ed339",
@@ -262,8 +271,10 @@
     "2b4c4924f3ae00d93fd31eb6962d42a4f1ff406ebbeb1c48f3da3189e3fc8ad9",
     "2bbd30f2821c9135d8b0fdb775f8ef01fd20b380ef356e93fd07381843113834",
     "2bbed5cad208850705383802865a0f9624824e36ea2f0aaf307f3e683527e717",
+    "2bee41666ddac5b29ee9d47c837f8ae06c0c709ef138b0bc2d3f767675362c40",
     "2bf0c7cb546ad60aa00d6b496b8f0d2700f24cefe31f53fa6cf10f56d5ea1a57",
     "2bf13e49d2d10844e234ddf34b2b6dafcb5b07d8b6bc2386600d3b66647e232c",
+    "2c07b3e20b401003840de5ad26fb627eee62ade46b3499491ef4ca9ff508b0c7",
     "2c095ea2469034797ae149e04f0f90d6a0197bf38e0314c7d2bff4bcab37d9c4",
     "2c0dca33a80e48590770ef647c64ea5e63b238d57b2492cd4ea584534daee26d",
     "2c2ca6794f460b66822ec381f18542837e26ffb238754ec9ed5c755721071a8e",
@@ -292,6 +303,7 @@
     "308aa16ec22fb316bfa69100eabc31d0e90189ff4513fe3dfd6e0e40afbb04e2",
     "308d5af94ebbed75fdee9009cb5420c716f988c39ffc78e381cb1be1358d9a15",
     "308d5bdb3e977339756899a5e3aa6614ff80847a2fa24f42e17c071c2728bbe3",
+    "30a0d85749cc33a2dbb82abe944930b41d8adaf1353cdbc4ca2c06505dfe18ec",
     "30aaa8e2b0c506d8025013428107dcfd568eb3a584a3d750adce25eebcf2615d",
     "30ae886dcb14033a1a515e8c13a2ffc3830cba03e90f44ccb0a7cf33762f5272",
     "30b31f779b6fcabdb5e7dcb8a3a5bf8f182533108ced2952420a55cf73aaf37f",
@@ -321,6 +333,7 @@
     "34b98118d4d5e2b2b31c51e2b39fab345bd93bff341f78ac2cf5a86a8d9ac962",
     "34cb7d75fcb3dad6671e3a05aacbf21f482cf1b5dbf6e52fd60b4590e19c114d",
     "35648399b0808c23f0a3df76ac1dd4d143e9d44d0ceb1ab9884126b122336867",
+    "356921ef977d215a375ff1e6dd2f05c845cf75a1596fe0ea1616548516feef13",
     "359d54ba2c7e93382a6295a5b7c481184b99944d12a08f9998e7f6188480506d",
     "35c1cd77fce3578d298c93e1e18334925b86afad9c2846b37204416e6ef04a0f",
     "35d04f6102e57d930100e14a502d7bd0ae0ba704488798a7e1fcb179e8e0d5b0",
@@ -331,6 +344,7 @@
     "366400873968651b8eb643ca83c141d9055c393b819b3d2982bb992439715129",
     "369c3ecf46e1838c3e8c45e7a9cfb9ac1a593553d4ad906b2b71992da7d04e42",
     "371703c29e4399103eecd53db0d22f70af21615a9b6a83ecc59b7cd2a596fea8",
+    "374523c016342f2f1fdf32902adfc140233e94b879a521dc3948496c6d14baf1",
     "37a30a456a3fd6d5123911eb9b7c1600bf41ffe64afeaef9dacfacf88d9c0b58",
     "380d2a74f8fe6a5f610be3d6f46b2a4036873fd8777204a1d0db9f0d554ee00e",
     "381e5e8c7afaafb0e611c7cd777c51ab15c5c3daf94e7b26c3861d3e86952ccc",
@@ -392,6 +406,7 @@
     "408adecd7b735a086bd6ddcd913ca92211a763016e7a9205e1e799008c94d8d4",
     "40a8e4cc776167c46caca04ce8e5218ba3b44d7ddec0d012e0c7dba6be40a87c",
     "411f84b77aa450ed168c1183e2f54736c2975826ede7c24e25465fd2d70a0306",
+    "41389a99999d809019870b7b38948337cd1af5cc8e71e421f1a9ef4babe4be00",
     "414ee3f0ff2a1c87883ee560ea852822e73c49bae497a203e53911accb5a35cd",
     "41935306355523eccb6a5e3fab63a86e6515090e0dacbfd0a6e05ca5b216487f",
     "41d08b0ef4055b38db7e27bdce4bbc6f4659479be8292114ebe1d5b6339d1b81",
@@ -411,6 +426,7 @@
     "44b32a527983af0a48a9613b5e1a7f309473b313fa649cec03c0ded2dbcd4eb9",
     "450905d6ee92b49ea3fc66ff359b2672cb5d733beb2c9a97c642ebb87442f4fc",
     "4518caaa87737d207bdf37593954fd258c5a3752cf3cf923a05256c28d5caebb",
+    "457d8cc04ae2d09406e57b40a06dedd5c0d7a70dd9cb7eed38dc95cab2fbef4c",
     "45b517659e6e0c237fc5830ca194c80e75796a7fcfcbefa1caf13d51fdc4bcbb",
     "45fdab012e6a25b77ee5eddb5b1c03de1421087de851c03692eb72a862c267dd",
     "460dfa792bd7e6876c714d86eda9bef5085a80cbfe1c5af6fe8168c5406f31be",
@@ -428,6 +444,7 @@
     "476beb4b5babdd2031bb745d62cb2e00ebc4d05f98549c6ba3273749c128c694",
     "4787a51bfcb3d8bdf0fb9e2a54bc1001e16fdc1f1ce24b803d2aa07c42ffe586",
     "47d71fb9b686c775ff9840989fd9b2e17ebfd375f993df4e1b3a509d066fb2cc",
+    "47e224fc0b94bd7f5bd30995cddaf9efbb3c2e634498a865e11718fd4773b771",
     "47e4d0e263773b8001a827c0dce0c58189a74d40244108b5aa4609b0e4aa68a4",
     "48a6e5f06060bead0b0d3ff2b9a19812900efc93227f3dba07744d93f4365012",
     "48deab756b4c8ab27dfd024399a0f03083ba0360b4f3d7cac9e7b74b62eb5e7d",
@@ -531,6 +548,7 @@
     "58eecd61540f6c584b164e0f964ecce14114cf9a7f84c6fd8d740bc533b15b66",
     "5900e65c83e098554e544a22b0ed88046456d418544d6248655ee59101b5bc41",
     "59044376060b807b07272d95c83e98c7b08fca1350d40e2b289a68c8c89abbd4",
+    "5975c3668fb1703204de4b3d5a70fa4a2ca0cc72e0e039fa0f507bfc3893e34e",
     "599814f677cd4bd71802194800b4cbbd469af9fa71b6ca12ced72171ee438c90",
     "59a07b34d7ad5fe36441a790393055add4ee86beb2e70728b8bd840a86be3c74",
     "59a5d1cc010dd86f8be0fa60081240b8b2074c490f4772728203a64ef3f49a18",
@@ -538,6 +556,7 @@
     "5ac0643719f49a9bbc1576e31a50087152d048a246664e8b20b0dc630fb82dd0",
     "5ac497a04b0fa22077f495616ee1095619dbf4cc75667d5c8288526bdb66b71d",
     "5ac86ffb42eec2c2599848849f214ce32078e273a9b8fcac89202a50f2110f88",
+    "5ad5e734d124e04d7799f13736472e857f938d7d82ed39fa2fe194f5d8845ae6",
     "5aeb5b33246d215d51c226632fed44a191759be3e72725549c0c157905c1b815",
     "5aef62f6ece9825b97cf44eb7af1e3afbf72ca94448bcdfcd2537bdc0cfed809",
     "5af55a6e6bec42705441f7d78317be3d70322cf914be64771de2a6a01c04c012",
@@ -589,6 +608,7 @@
     "625b6110393bb7d0e54fa84c5b5348ca4b0515caeec5e8c251fa60818d7e6afb",
     "627f60fe64c573a4a415ab0bf1a185937fad2c70106ac13b4cdb6d461b1e5cd2",
     "634146fa2d9de072977eac2da8c5b6191125ebf44f62358dcecc9796e9cc43fe",
+    "634f250de15e349eae7d06b902107d892e86f2bebe2b1281841c2177fa862c67",
     "636bf584ceeb79cf802b46b282b3dbc3b43628599a10f29852bd7032bb4eb400",
     "63971736fbd2886f669ce759a913a9752330d7d20c2d5d62dabdb96320c44cf2",
     "640fac99b5feb674c1950f5d5a0ec5723a9778f8d26ab6e1e0e5bba8bc6096a3",
@@ -625,6 +645,8 @@
     "6a0a95caeb150e1de8a4b83c3bfabe67288035d699f32766d018da8b1cf9d1fd",
     "6a5900f00f613b997e34af4372bdec4ae56bd8668a04bf43bd64f295eaf514db",
     "6a5bedb0c786714a2c4196046f7f1b0fe95f66da04cc8bc39a5bad3887e01b49",
+    "6a5d2614be17290f3775a97dec978a7f148aa70b8105188b7ed6f6de8aa34727",
+    "6a6c18ee9109a187a3915ed658adb949ddc03999ac03656f5d7650a9c03aa4fe",
     "6a81d720651177253f3fc1c72435bcc6bbb230a42ea9a85582a5b05cf48140d0",
     "6b0fd42b68be6611a47a481d7922621f8a7092a3c110d24cbbcd365a3bffa01e",
     "6b22964d0dd13e1b1ca25ceb4158b0e5f3b86f7fad654dbe4784ae0f404f0d9e",
@@ -713,6 +735,7 @@
     "7876bd0bbcfdbbf50df82bb753ff77142917e7e2f74a381101fbfa964fa65f94",
     "78e1b7e68e36eab97bd880b13004f3a5ac18f3494b665807f868d7464ee62ca4",
     "78fdb9be9f8a7954f8a314cc0eb2ecc18c9d0512e1dbb42d49db0213063508f7",
+    "7927d9e4823536033a46784aba6cb6776f27bc652bc8a3204ddd5664e9fd1a68",
     "794a992c33bff858900c1fe7851de147e7c606963ea519fba810d7d58f5930dd",
     "79518681189b246ea721fc413876200173797610aa00663df84ae3f55ca03510",
     "79965992d35d231a9436fe58b90d17043e495d2acb4ee030f2ed881c2c119ed3",
@@ -792,6 +815,7 @@
     "83884e2ae9c5bc3c3c2659c2512b6ea549a13de67dda78f68a385e22efcfbedc",
     "83a6d59477923556645873c507b87fca91d0b548610001ea37cfeee1ebeb4c30",
     "83e7286c94f56ec0e8ce6c63a22eeb2a3f96ff62232c7defe22984e4868505a7",
+    "83e908af018c4ee112715b61d8458a63f4b9bd9218447b14be66a323d201cb90",
     "8400622fabba532d0c94411995e745b4b5648be5b1b6fcd8a171ba7462c95204",
     "840d505066e0a3b652970cc62f2c3054d90804b8966d73e22a26ad628cd397a6",
     "841181284ccc051c1098296ce8dd96886dc444237b9bda81e6b9f6f2f757b9a2",
@@ -904,6 +928,7 @@
     "973eeacb96a4acceaf0cbf506e22b3b9f90c604e4892b4a352df6a5f6de657e9",
     "974a447a921368c729dcd8226947134de235942fe5fd738e3ae63db4c4ec3925",
     "97647c46ade8faa0d7ecef40d2abc08cd18f267846a1d331647d301f1eb04d15",
+    "976a725f8873f659c7a36defad351f0b381d11d9984fa6a354c1b01e28d00ab1",
     "97c3a0b1ea1b25a60227cfd8c0cb5095542a2957349709b0d25808fb5fa8bd6f",
     "9815afeb7ac87049d7e071e72bddcb5c7c4e51509b8182588abbeaa225d71e8c",
     "981851afbbeba4800d75c9e603a18a96296430bbabff6716a7cae0d536ad47b8",
@@ -1033,6 +1058,7 @@
     "aaae47b563b33fb17c143f196520667b259f3bf5c5f053c398213c6b8e32e61b",
     "aac77aa5019786752b82e6896227ab5bbd9b1748538dd469de29ea45b4835885",
     "aad1414d56cbb4181c8bbab3c3054a538091a7687e3ee9deac2744c3d93a4caf",
+    "ab258ed9b110eaeaf2d49a27f818b74e110160d449d14002fe8f8eb246e58cca",
     "ab4102c2cfe767e8e96cb9f8e05207a49c869ae41e466a2e57efd7162683fce6",
     "ab57fd3af1d52be3482447ae0abb60c134f386f7791f908adc74e7533b7f0997",
     "ab91d4a79c10b8aa0b972845c883daf7a7ec6795896dd5517e910a1bc3108303",
@@ -1046,6 +1072,7 @@
     "accf8f063fd117af62e1b22bbff35a8a017ad54374e7117fa9d6263f2fa5955f",
     "acde0ef2ce75c071723ab1a1cb3d3c8594cfb5d5b4ee5cf4c8a478f2f396f674",
     "acdf5e0feb5307196eb54da25b0fd775ab947fbd6320edf09db3e1c184243d28",
+    "acefbc20ff262c79ee204e8a0ca99532a945e82583e21370d9489476f6ba3aeb",
     "acf7cfb1bc1a8e47b7d0d0d528b8bae05eb58a565aa93aa3c1ee52dc55f986e0",
     "ad60d7617108e60d5d0ac4e896f7c1bc704526792d53217a30ebd06228092031",
     "ad614ae18f3ff6d36f28be882ecb6b86daf7d54c3fa6ba7a526ea100080fd518",
@@ -1095,6 +1122,7 @@
     "b44bb411701e9df9018d33ea8e1bcd840e5d6b6bd1b9fe64c3f43a8aad41afd0",
     "b4538b718ec75d2eee129b19db7d7edc06e8b9d1974e52d6cc254c5faf2446af",
     "b457bcca66e9566b9b3373c76d2854bc351a7835a2afe26c2910b9c2730455ba",
+    "b45c2d1bd2079a7e37830a1f1cdde443ab824882863c2979860f4684c38b4b1f",
     "b48630860df5d01086148ada738852a29759f5168c9853a5c3b0aea960c041af",
     "b4953132844e39055f5ed96ba7fb18675725599a68fabfce7a1d2cfd792b7b6b",
     "b4b16f36cc2454f0986e323a3aa09391eb252e0798ded4d542f8b52c23ccb21b",
@@ -1126,6 +1154,7 @@
     "b95b4c8dbf8b16f5264cae17da98f42de9ed8a1340ec27549388e5363dae33bc",
     "b9c463518b6b1672170eabdca24568ddf7bb245a0967fa3c36f672526eba51c9",
     "b9ec02ec153d6f1374bb5d01944e5f6df7356eb77c4bc0dcc3f52982542d0d35",
+    "b9fb07d54bc7d4b304ffd97604a85350f3caf4fb679ee558db9d6e5442a6d774",
     "ba2fddc09e34655c4a676178c02ce7d2085753e7c5bd2e82cd4a19eaff2ae65a",
     "ba4ccb8cc8b108200e4378819766e670692c913a8f5653e9f45419a59fed589b",
     "ba8024f365910c7765a3542dfc31055d8c71f6b2e0b3ba9496eb873264009162",
@@ -1170,6 +1199,7 @@
     "c10fa551326bf91c649c4fcc101bc30de4fa37bfdcf38440f7591673e1da47aa",
     "c149546bb94d2f67d407ac0ad6fd32cbb8a1cc5e2c7311a88efda1f7ef6414d4",
     "c153ecc5d9978260c953c4f8c645a13831ea21e4ab78cc314584916c66af6ead",
+    "c156867641cd904ead8590f0c41c1fd4516ac59469c4e95d6c4522e60fa0c7f2",
     "c1700d7cd6839f6f0000213ad6d6f42b93b62f3a0b43a5303755590867c25940",
     "c1992734aa89d0fee9a3fe90e6db08369bda53ffffc73d39c389c233d1d00720",
     "c1a6515c2f872fa2eab16773d9e54f1de198ad326691244ea667a5dfe7d22688",
@@ -1224,7 +1254,9 @@
     "c70ec936c97eb52f20967ef100a496746df6754b2757460f90efc7aaea91f379",
     "c7158892a916e7b696e72271b0867214cbc033262823a2a76b162f821f2fdbc3",
     "c719b85b4283dbfce86c84549e55c6fe1a9f573fdce9d92ea1e95f17987dc749",
+    "c759b36bd8264958681e48d393e88419d024478ff4c8c09824f68ef24cb0761f",
     "c79b68caa827d2019e4a3f7f70b4365aaa3d479a5fc52ee8bcafda3a1ec7b8a3",
+    "c7cb9d9206a6161eddb0f260828e7c5c4ad39e0fa361a9003890893e0ebb6bb6",
     "c81bf9c8803bb934249f8bcb128b799ce949dd981aa2c41485771aac79d0da29",
     "c8316c13e41474fab4b06f044afc1a564b6c3a7a849229b418268c618a3d99f2",
     "c85289d4d54fd5f759f3c0d5e066064407b7a818bea51f3ea1c794448a1c25aa",
@@ -1249,6 +1281,7 @@
     "cb785b3b678e80ae130e454eb0e5b2e89e289ecffdbe2fe34f88b72d34c16c94",
     "cb878a833d3602621522c7e6202ff3fe4b3133fc20f4f4ad5dfa68b659f28dfd",
     "cb9470192900820563cf33d7b06ab3302f57c08932239b49804fd0727f73400b",
+    "cbc94c860e8e1568fb28f7114ef864bee7b3a83ce6659e354512605706044071",
     "cbdcf30c702beeb2af3779848b04d13845df449a9779fbe03a39d0e5b66dfc8a",
     "cbfe7bac11af2cfed67b62fbf7010a9d4b622f7c26bee5a70f430a38e8c2b845",
     "cc3c652711c82154a641359edf49c47c57bf55eb896cfeb6ddc75053356cfc7f",
@@ -1260,6 +1293,7 @@
     "cd1cace08c3d0a6cf2cfa3664c56a26459ed3b1eecd476b91081d5679f2427d5",
     "cd878332a02f5aeef992d65d743642c890b6fc064969ec4e4b1df26202be0993",
     "cda630801e0eaef3bfcfff686c3427b1f3cf1e8cf92b2c6ecfb18e6e9335cc22",
+    "ce445add65f01ed782feb77a6ba2c562cf2058b75fb380ecf4bb1e20f83394c7",
     "ce4ba7840ea496a94d9283b339a9af2e01910478a208dc96639ac51569b083ed",
     "ce4e65b75558b74d4c20e69cb508061a989e93059fc71e36d3408fd36f2e7562",
     "ceb5d9b6e2d7554e66d7a7bb1a1f0f40649697a753e426c11f1a9eff3b9e1262",
@@ -1301,6 +1335,7 @@
     "d3560baa81a96fe97e43b27873b7c9ef49ce7678249f737ce30e29d2b2363f57",
     "d35bcd737e02bdbe9f788280e48e916b9b4e741dd7f48377d92f0ad847df7a18",
     "d363d4311f6d6ec33c9dd761ac3f7fd003eacdf31fb78a65f741bb8dfef40647",
+    "d37ae5f2d5c6bf6095fb628fca8444b2554fa110ab600c774e999978550b9633",
     "d38c845b5b66b67a94d8cf3e4760e25c47fc4052a2f05d81f77bc0714eed644f",
     "d391dda6f4a95cf18a0b480be883882503e70155e0d768e434436d71f7bfe32e",
     "d39f3d0566df20f1afd3010a84432b470d15645e9a3fb9a1872e0fa9549f4180",
@@ -1326,6 +1361,7 @@
     "d6b4efb4b93796a62dc9e4a6a62a5268d4cc533499689ddd01d7dd9f75fead18",
     "d6c43bbb3be254ebc11197615a185117c79d6d78a1bf872d3ab33c18fe7179b6",
     "d6e227012e57dc30d587d1ed9f85b2b520fc46079cb044861a817d408d86a5ab",
+    "d6faf1308459560b9f0fe1e9e91e6182a2c7daf80a53871764cbb23d00245b25",
     "d706803d7f828fe8c9d376655bf74f3c6c763cd7edd7da81b43d88bc399a1c8a",
     "d70bdf4aaa7b9fef92880f0821c33863b05f46d4de917acb58d3ff1bade2dbc1",
     "d7283c6b056b3a7fe6984d3db3f207078e7fdd81dd047d09265cfc25ffb616ab",
@@ -1456,6 +1492,7 @@
     "eb6ca951e10befec48ccc2293d1c71f4265dababce7bdc273558f53a5beec902",
     "eb94632cfd345d0a4c7fccfade73606ca1b3a77560ccecadb39076fb982639dd",
     "ebc5e3d768b35b4ce0f8f53d29b81f12b8f5f6b73da141f7712ba4e8a1e4922d",
+    "ebd7771e3c42c8a372c40b92a901e04f2a575078fcb46a275bdbdf442c45a769",
     "ebfe789276fd09e413ca90f69229b123fb6878583686fc4a93a9bbbb4531bf3e",
     "ec1d9ebdb0d5ec5a12c31f5960a750a938f53ed240ec7ec1cfde5819e4edcb06",
     "ec765a44d9f7df5fbbf6b37c3b6d75d0701a11093209761588086e7af7bf137b",
@@ -1471,6 +1508,7 @@
     "ed9d57c107887731b3a0250ef24e16b5e6945f7b66c25186e7b22db2879c4e71",
     "ee374dc03cf127b7fc67a981fb8cbda43f5b7f50dc0c60f0c8251eb0ee7e1ae8",
     "ee7edb2ff1c503a97f78fdac26c6387791bd6e998681e054e5085f3b86bf6c61",
+    "ee7f4a2c73327dd34fae287eca4881344316c3618fc955acd44c6717abed7692",
     "ee93574a84ea864b57711547b4c8dee690e8f116391410e5fa807c7fed3d0242",
     "eec6bdd11b995d0fdaae76f92fef6aebf01ba68918e2e66ac8c3f838b2ffa2a9",
     "ef0d1b70b241862be2401b98bd9f2fdbb0c10a7ef70ae83b8b91eeae4637633b",
@@ -1559,6 +1597,7 @@
     "fd55604b2d5b98422db66b2b9ce84a7d67020af72a590b289f25b0f7be25ccff",
     "fdab3922d34a116248ab8530a57977a4d81f9bf12d106a9c419d0405448580ff",
     "fdd2c69b113c27684815894e983bd3ae6297f1507a65308f20638a2fae4bace7",
+    "fdd70437057105b00b312f7e8aab33dc40c27162cdc6ccb584a1948db973634f",
     "fdeaa291bd08a677f2ba333c23fb84951f1122ea54d33c673cc702e9d787bc17",
     "fdf417d89651e496e661bc9240c832c8ad75c795618b2f4ea58a0dcc8142ccfd",
     "fe00a88da23e27b4b888dca48c7feb85fbc9222f5a4ecf6680f3a1571b365927",
@@ -1571,27 +1610,28 @@
     "feb86d030e8ba6e1517dacb5144093ca8facd66de3dc434ec7248960f75cdd8a",
     "fef5a8b0c2aad0370003e7dd2d5af04dd84c7f5d82857635d4b45c4b5bd37247",
     "ff470198bd13944882a6e92bb393ae4d1bc7c8042a53d9a45d2e0955bd4c2536",
+    "ff65ead5bab9277933d7478bcae1f84af10ed12f21a4870bd6edfd8fedeec652",
     "ff869bc62d9c7388464886a1c40c3b31bfc2118799f5f47e5582b59a1fa197f5",
     "fffee0bde0cecaa7d38dbf3a368c885bfab6adf651f3803bdd0696b9414d209c"
   ],
   "pending": [
     {
       "keys": [
-        "7927d9e4823536033a46784aba6cb6776f27bc652bc8a3204ddd5664e9fd1a68",
-        "5ad5e734d124e04d7799f13736472e857f938d7d82ed39fa2fe194f5d8845ae6"
+        "0c4527cc9fb152ef97faea2afc43186b4f1701af1453958b7218bd5f5fe82746",
+        "f48a2861f1b11b4a0e75005ab61adf806d304f7a85266c3eb0aef7e8f8d631ac"
       ],
-      "title": "'They treat us like dogs': Ukrainian POWs recount Russian captivity after historic prisoner exchange",
-      "url": "https://kyivindependent.com/they-treat-us-like-dogs-ukrainian-pows-recount-russian-captivity-after-historic-prisoner-exchange/",
-      "source": "The Kyiv Independent",
-      "published": "2026-12-16T22:53:09+00:00",
-      "discovered": "2026-12-16T22:59:55.458623+00:00",
-      "excerpt": "CHERNIHIV OBLAST — Hundreds of Ukrainian prisoners of war began stepping off the buses at an abandoned parking lot near the country’s border with Belarus, still in disbelief that they had finally returned home. \"I can't believe it at all,\" said Volodymyr Shevchenko, a",
-      "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2310228190_20261216-224233_20261216-225154.jpg"
+      "title": "A New Test Screens for Cancer in the Blood, but Will It Save Lives?",
+      "url": "https://www.nytimes.com/2026/12/16/opinion/cancer-blood-test-galleri.html",
+      "source": "New York Times",
+      "published": "2026-12-16T22:56:41+00:00",
+      "discovered": "2026-12-16T23:01:22.944449+00:00",
+      "excerpt": "The F.D.A. approved a cancer test that is popular among longevity enthusiasts, but that doesn’t mean that it saves lives.",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16lamas-czmg/16lamas-czmg-mediumSquareAt3X.jpg"
     },
     {
       "keys": [
-        "d592e0385bb44c3ce27e98bf0c6b287c516dd650aadf4fc1dcb90e3a6a1c352f",
-        "0aa7d7120bafdf29bd3c9d5dceb06c7c98254b048874fed5a9a5a5535843e626"
+        "0aa7d7120bafdf29bd3c9d5dceb06c7c98254b048874fed5a9a5a5535843e626",
+        "d592e0385bb44c3ce27e98bf0c6b287c516dd650aadf4fc1dcb90e3a6a1c352f"
       ],
       "title": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
       "url": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
@@ -1603,34 +1643,8 @@
     },
     {
       "keys": [
-        "ff65ead5bab9277933d7478bcae1f84af10ed12f21a4870bd6edfd8fedeec652",
-        "47e224fc0b94bd7f5bd30995cddaf9efbb3c2e634498a865e11718fd4773b771"
-      ],
-      "title": "Угорщина і Словаччина зняли застереження на відкриття кластерів для України",
-      "url": "https://www.pravda.com.ua/news/2026/12/17/8068121/",
-      "source": "Українська правда",
-      "published": "2026-12-16T22:42:00+00:00",
-      "discovered": "2026-12-16T22:59:55.458623+00:00",
-      "excerpt": "На засіданні Європейської ради 16 грудня Угорщина та Словаччина зняли застереження щодо відкриття останніх двох переговорних кластерів у межах переговорів про вступ України до Європейського Союзу. Джерело : \"Європейська правда \" з посиланням на повідомили дипломатичні джерела, обізнані з перебігом засідання Деталі : Угорщина погодилася на відкриття четвертого та п'ятого переговорних кластерів для України, а Словаччина зняла свої застереження щодо відкриття п'ятого кластера. \"Цього разу я можу погодитися, бо у січні я не буду таким гнучким\", – заявив прем'єр-міністр Угорщини Петер Мадяр під час засідання Європейської ради, за словами співрозмовників \"Європейської правди\". Таким чином, за даними дипломатичних джерел, наразі жодна з 27 держав-членів ЄС не має застережень щодо відкриття решти переговорних кластерів для України. Після прийняття рішення щодо розблокування кластерів 4 та 5 для України, і відповідно для Молдови, саміт ЄС завершився. За деякими підрахунками, він тривав рекордних 59 хвилин. Президент України Володимир Зеленський вже покинув засідання Євроради. Європейська рада також затвердила висновки саміту, в яких залишилося незмінним передбачене проєктом документа формулювання щодо відкриття решти переговорних кластерів для України до кінця року. \"Що стосується переговорів про вступ України, Європейська рада з нетерпінням очікує відкриття решти кластерів до кінця року\", – йдеться у висновках. Що передувало : Як повідомляла \"Європейська правда\", станом на 15 грудня Угорщина та Словаччина все ще мали застереження щодо відкриття останніх переговорних кластерів для України. Водночас ірландське головування в Раді ЄС допускало, що решту переговорних кластерів для України можуть відкрити цього або на початку наступного тижня . В оновленому проєкті висновків Європейської ради від 15 грудня лідери ЄС висловили очікування щодо відкриття решти переговорних кластерів для України та Молдови до кінця 2026 року .",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/2/d/979042/2ddbc6df52d5e66305165506d72e252c.jpeg"
-    },
-    {
-      "keys": [
-        "5975c3668fb1703204de4b3d5a70fa4a2ca0cc72e0e039fa0f507bfc3893e34e",
-        "356921ef977d215a375ff1e6dd2f05c845cf75a1596fe0ea1616548516feef13"
-      ],
-      "title": "Hollywood developing Zelensky biopic starring actor Sebastian Stan",
-      "url": "https://kyivindependent.com/hollywood-developing-zelensky-biopic-starring-actor-sebastian-stan/",
-      "source": "The Kyiv Independent",
-      "published": "2026-12-16T22:41:19+00:00",
-      "discovered": "2026-12-16T22:59:55.458623+00:00",
-      "excerpt": "The film, based on the 2024 biography \"The Showman\" by Simon Shuster, will focus on the early days of Russia's full-scale invasion as well as Zelensky's evolution from comedian to president of Ukraine.",
-      "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2310010255_20261216-223931_20261216-224104.jpg"
-    },
-    {
-      "keys": [
-        "c44cd529103141c00f2a1ef8367c0b844dc689220d08bfc160e549f63674a23c",
-        "28dfbe8937990e0799d17b907c4b30dbdcee9e29a66eef9535a47571e90a6fc8"
+        "28dfbe8937990e0799d17b907c4b30dbdcee9e29a66eef9535a47571e90a6fc8",
+        "c44cd529103141c00f2a1ef8367c0b844dc689220d08bfc160e549f63674a23c"
       ],
       "title": "Q was deported before she could apply for asylum. Months later, she was fatally beaten",
       "url": "https://www.npr.org/2026/12/16/nx-s1-6072462/q-was-deported-before-she-could-apply-for-asylum-months-later-she-was-fatally-beaten",
@@ -1642,21 +1656,8 @@
     },
     {
       "keys": [
-        "d37ae5f2d5c6bf6095fb628fca8444b2554fa110ab600c774e999978550b9633",
-        "10b4ffd23d680f1dad714ebba42eeeac6960315b5c094f2592f4ff36110bba57"
-      ],
-      "title": "Air Force officer gets first conscientious objector discharge amid Iran war",
-      "url": "https://www.militarytimes.com/news/your-military/2026/12/16/air-force-officer-gets-first-conscientious-objector-discharge-amid-iran-war/",
-      "source": "Military Times",
-      "published": "2026-12-16T22:37:26+00:00",
-      "discovered": "2026-12-16T22:59:55.458623+00:00",
-      "excerpt": "An Air Force second lieutenant became the first known U.S. service member to receive approval for a conscientious objector application filed since the war in Iran began, according to an advocacy organization. 2nd Lt. Alejandro Muniz, a pilot trainee at Vance Air Force Base, Oklahoma, was separated from active-duty service on Monday, an Air Force spokesperson confirmed to Military Times, while the Center on Conscience and War claims his honorable discharge took effect Tuesday. Muniz, who entered active duty in October 2024, like hundreds of other service members who have expressed interest in the conscientious objector process, attributes his action to the war in Iran, specifically the February bombing of an Iranian girls’ school in Minab. On Feb. 28, the first day of the Iran war, Shajareh Tayyebeh Elementary School was struck by a U.S. Tomahawk cruise missile, killing at least 165 people, most of them schoolgirls. “It was potentially a pilot that was trained here at this base, right here in a plane that I flew as well,” he said in a Wednesday CCW video posted to social media. “And then being around here on base and seeing everyone kind of act like it’s far away, it’s distant, and it’s like this is as direct as it gets.” Muniz said that the rhetoric of those around him caused him to drop from fight school and be reclassified to a different role, but then the highest-ranking officer in the Air Force came to Vance and used language he was “pretty uncomfortable” with. Air Force Chief of Staff Gen. Ken Wilsbach visited Vance in April, but it remains unclear what language was used to make Muniz uneasy. “That was for me like the moment that I was like, you know what, I’m done,” he said in the video. “I’m not going to participate in this anymore, so I went to my commander and I kind of expressed my refusal to continue with service.” He then reached out to CCW, an organization that assists service members with their conscientious objector claims, which require the personnel",
-      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/1000w_q95-91.jpg"
-    },
-    {
-      "keys": [
-        "ab1230ae0c9ca951c3f197ae9346d7db7685eb1cf384ac1c69f3cafc7af032ed",
-        "1f19e40045a1c1a849065efdb2f1c79fd0cce2fdfcf4c02a2a8a7614b4008369"
+        "1f19e40045a1c1a849065efdb2f1c79fd0cce2fdfcf4c02a2a8a7614b4008369",
+        "ab1230ae0c9ca951c3f197ae9346d7db7685eb1cf384ac1c69f3cafc7af032ed"
       ],
       "title": "Man Shot by ICE Agent in Austin Pleads Guilty to Assaulting Officer",
       "url": "https://www.nytimes.com/2026/12/16/us/austin-ice-shooting-assault-guilty-plea-texas.html",
@@ -1665,19 +1666,6 @@
       "discovered": "2026-12-16T22:59:55.458623+00:00",
       "excerpt": "Wilber Rafael Garces Perez held his shoulder after he was wounded during the arrest in Austin.",
       "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-TX-ice-austin-1-zcmp/16nat-TX-ice-austin-1-zcmp-mediumSquareAt3X.jpg"
-    },
-    {
-      "keys": [
-        "30a0d85749cc33a2dbb82abe944930b41d8adaf1353cdbc4ca2c06505dfe18ec",
-        "fdd70437057105b00b312f7e8aab33dc40c27162cdc6ccb584a1948db973634f"
-      ],
-      "title": "У лікарні померла жінка, поранена через російську атаку на Глухів",
-      "url": "https://www.pravda.com.ua/news/2026/12/17/8068120/",
-      "source": "Українська правда",
-      "published": "2026-12-16T22:28:00+00:00",
-      "discovered": "2026-12-16T22:59:55.458623+00:00",
-      "excerpt": "У київській лікарні померла жінка, поранена внаслідок російської атаки на Глухів 14 листопада. Джерело : очільник Сумської ОВА Олег Григоров Пряма мова Григорова: \"На жаль, померла жінка, яка разом із онуком зазнала тяжких поранень внаслідок російської атаки на Глухів 14 листопада\". Деталі : Григоров зазначив, що після стабілізації жінку госпіталізували до лікарні в Києві, де майже місяць медики боролися за її життя. Пряма мова Григорова: \"Сьогодні (у середу – ред.) ввечері зі столичної лікарні надійшла сумна звістка – врятувати жінку не вдалося. Їй було 54 роки\". Деталі : Керівник ОВА додав, що 9-річний онук жінки продовжує лікування. Що передувало : Уранці 14 листопада російські війська атакували безпілотником приватний будинок у Глухові Сумської області. Поранення дістали жінка та її 9-річний онук, який перебуває в реанімації у важкому стані. Також внаслідок повторного удару постраждав поліцейський.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/2/6/979041/26b56c3044eb25bf6663b666089e1785.jpeg"
     },
     {
       "keys": [
@@ -1694,19 +1682,6 @@
     },
     {
       "keys": [
-        "20a14412dd29555d48192e85c1ecf372352b240c9a83a1e411943cfe218f981b",
-        "233c8e11a18eb138d99dae5cd4a8c0e323869c7ffea3e68605d22b16abf2b1d2"
-      ],
-      "title": "Russia jails another elderly Ukrainian woman for allegedly donating to Ukraine's military",
-      "url": "https://kyivindependent.com/russia-jails-another-elderly-ukrainian-woman-for-allegedly-donating-to-ukraines-military/",
-      "source": "The Kyiv Independent",
-      "published": "2026-12-16T22:04:25+00:00",
-      "discovered": "2026-12-16T22:59:55.458623+00:00",
-      "excerpt": "An occupation court in Melitopol sentenced the 74-year-old Berdiansk resident to 13 years in a Russian penal colony for allegedly donating around $242.",
-      "image": "https://assets.kyivindependent.com/content/images/2026/12/hellu_20261216-220011.png"
-    },
-    {
-      "keys": [
         "6b77746897a493e8a4ed1416577e1fcc471192312bddde1fdd63ad885e6e8b19",
         "c874d2a30df6af25a699c2c42fc603b554ddd8b3c2d1c36dfd3fa495d293ac26"
       ],
@@ -1720,8 +1695,8 @@
     },
     {
       "keys": [
-        "a9038bd4be39718513b19a4b0ea765e92169bb11dcd786f7f5eb22ac0f6287fb",
-        "22d6c2524d166c4c7677ce18f1e358e42e203d094138fa9be6123ac3ced1d570"
+        "22d6c2524d166c4c7677ce18f1e358e42e203d094138fa9be6123ac3ced1d570",
+        "a9038bd4be39718513b19a4b0ea765e92169bb11dcd786f7f5eb22ac0f6287fb"
       ],
       "title": "The business bundle trusted by the pros is 90% off",
       "url": "https://boingboing.net/2026/12/16/the-business-bundle-trusted-by-the-pros-is-90-off.html",
@@ -1733,8 +1708,8 @@
     },
     {
       "keys": [
-        "fa55fd06f267ef1c47ef2c62a04fbf54872fcb2081f1afc62fa118f3602c8216",
-        "f443700b76c640a50650d0e25bf43cb318ba344a9b9e6d72e2fed8379072924b"
+        "f443700b76c640a50650d0e25bf43cb318ba344a9b9e6d72e2fed8379072924b",
+        "fa55fd06f267ef1c47ef2c62a04fbf54872fcb2081f1afc62fa118f3602c8216"
       ],
       "title": "Туск каже, що буде переконувати Угорщину розблокувати останні кластери для України",
       "url": "https://www.pravda.com.ua/news/2026/12/16/8068118/",
@@ -1746,21 +1721,8 @@
     },
     {
       "keys": [
-        "457d8cc04ae2d09406e57b40a06dedd5c0d7a70dd9cb7eed38dc95cab2fbef4c",
-        "ebd7771e3c42c8a372c40b92a901e04f2a575078fcb46a275bdbdf442c45a769"
-      ],
-      "title": "Болгарія виступає проти повної заборони видачі туристичних віз росіянам",
-      "url": "https://www.radiosvoboda.org/a/news-bolharia-proty-zaborony-vydachi-viz-rosianam/33922286.html",
-      "source": "Новини - Радіо Свобода",
-      "published": "2026-12-16T21:52:29+00:00",
-      "discovered": "2026-12-16T22:59:55.458623+00:00",
-      "excerpt": "«Ми виступили проти повної заборони, оскільки не вважаємо, що болгарський туризм і болгарська економіка мають платити за такі рішення», – заявив прем’єр-міністр Болгарії Румен Радев",
-      "image": "https://gdb.rferl.org/ca8d0cf9-db99-4d4c-9da7-93c457f2bfc7_cx0_cy5_cw0_w800_h450.jpg"
-    },
-    {
-      "keys": [
-        "af8a326dcca87fff447e375244b0bd6b3c1d76fcd5876378c2fd509992e0c6d2",
-        "6d88e5fbdc255c24be6b4340b3aa7b501e116c4423530dc20e6f169300b1dc1f"
+        "6d88e5fbdc255c24be6b4340b3aa7b501e116c4423530dc20e6f169300b1dc1f",
+        "af8a326dcca87fff447e375244b0bd6b3c1d76fcd5876378c2fd509992e0c6d2"
       ],
       "title": "Туску «не сподобалися» фото Лаврова з посадовцями США, але він не сумнівається в прагненні Трампа до миру",
       "url": "https://www.radiosvoboda.org/a/news-tusk-lavrov-g20-ssha/33922283.html",
@@ -1769,19 +1731,6 @@
       "discovered": "2026-12-16T22:59:55.458623+00:00",
       "excerpt": "На урочистій вечері у президента США Дональда Трампа ввечері 14 грудня Лавров поспілкувався з представниками американської адміністрації: віцепрезидентом Джей Ді Венсом, посланцем Трампа Стівом Віткоффом і мільярдером Ілоном Маском. Фото зустрічі опублікувало МЗС Росії і ЗМІ",
       "image": "https://gdb.rferl.org/b98d388e-176f-4b3a-8bed-08df3ee82709_cx0_cy49_cw0_w800_h450.jpg"
-    },
-    {
-      "keys": [
-        "2c07b3e20b401003840de5ad26fb627eee62ade46b3499491ef4ca9ff508b0c7",
-        "ab258ed9b110eaeaf2d49a27f818b74e110160d449d14002fe8f8eb246e58cca"
-      ],
-      "title": "Letitia James, NY Attorney General, Opens Nvidia Investigation",
-      "url": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html",
-      "source": "New York Times",
-      "published": "2026-12-16T21:30:46+00:00",
-      "discovered": "2026-12-16T22:59:55.458623+00:00",
-      "excerpt": "Letitia James, the attorney general of New York, has taken on a number of big targets, including President Trump.",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-nvidia-lbvm/16met-nvidia-lbvm-mediumSquareAt3X.jpg"
     },
     {
       "keys": [
@@ -1811,19 +1760,6 @@
     },
     {
       "keys": [
-        "00edaa0cb9e5f4e1dd3f944bbedf88b5d5eeaf02c3a8e2fa089c5f6214948f64",
-        "976a725f8873f659c7a36defad351f0b381d11d9984fa6a354c1b01e28d00ab1"
-      ],
-      "title": "FBI arrests Florida man for attempted MacDill bombing after he fled to China",
-      "url": "https://www.militarytimes.com/news/your-military/2026/12/16/fbi-arrests-florida-man-for-attempted-macdill-bombing-after-he-fled-to-china/",
-      "source": "Military Times",
-      "published": "2026-12-16T21:25:22+00:00",
-      "discovered": "2026-12-16T22:59:55.458623+00:00",
-      "excerpt": "The FBI arrested a Florida resident who fled to China after being charged with planting an explosive device at a U.S. Air Force base in Tampa. Alen Zheng, 20, is charged in a federal indictment for planting a device at MacDill Air Force Base in March, the Justice Department announced Wednesday. Zheng, who is from Land O’Lakes, Florida, allegedly attempted to plant an explosive device on the base, which caused the installation to enact a shelter-in-place and raise its security level to FPCON CHARLIE after a suspicious device was found at the Dale Mabry Gate’s visitors center. “Alen Zheng allegedly attempted an explosive device attack on our servicemembers, their families, and visitors of MacDill Air Force Base in Florida in March of 2026,” FBI Director Kash Patel said in a DoJ release. “He then fled to China – attempting to evade justice – but thanks to the outstanding work of this FBI’s Joint Terrorism Task Force and our partners, we went and got him,” he continued. Zheng fled to China after being indicted on March 25, the announcement says. Last Friday, he was expelled from China and arrested by the FBI, appearing before a U.S. Magistrate in Guam the following day. Prosecutors allege that in mid-March, Zheng placed an improvised explosive device outside the visitor center, lit the fuse and drove away, but the device failed to detonate. He then admitted his involvement in the incident to his sister, and the two obtained airplane tickets to China. Separately, the sister, Ann Mary Zheng, is also charged and in custody, the release reads. Zheng, who is seeking forfeiture, is charged with attempted damage of government property, making an unlawful destructive device and possessing an unregistered destructive device. If charged on all counts, he can face up to 40 years in federal prison. MacDill is home to more than 16,500 people, with around 7,500 military personnel and over 8,000 civilians. The base contains two flying wings, two joint command headquarters and 33 missi",
-      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/1000w_q95-90.jpg"
-    },
-    {
-      "keys": [
         "0da51a72654cd0d5b23a744fff5a2d57639a1c1b6eef5e3756e0d4fe8c9f2e00",
         "12467871071ccffe1362cfc6dacdba2cd5f69713f188132f8c7079a0580d5bfb"
       ],
@@ -1837,8 +1773,8 @@
     },
     {
       "keys": [
-        "9e9986436334b1055aa89d9313c535e5ebcca4b1f0c7bc0f6e697fc8a3562837",
-        "27d5c9775dcfdd2f2e6ed19bb08fb0f0cc236d4e2c36b439989a8110d22211ac"
+        "27d5c9775dcfdd2f2e6ed19bb08fb0f0cc236d4e2c36b439989a8110d22211ac",
+        "9e9986436334b1055aa89d9313c535e5ebcca4b1f0c7bc0f6e697fc8a3562837"
       ],
       "title": "Dashcam Video of Olivia Kim Quinn May Bolster Agent’s Self-Defense Claim",
       "url": "https://www.nytimes.com/2026/12/16/us/sf-road-rage-shooting-olivia-quinn-charges.html",
@@ -1863,8 +1799,8 @@
     },
     {
       "keys": [
-        "f81648cb2975bb609db58531e0de0eb0e42e08724e2e32e9c695f034a60fc08e",
-        "0b00b5b35e06fee6fdd05b14711e74917d5cee294f228afb8ba130974c75b3e4"
+        "0b00b5b35e06fee6fdd05b14711e74917d5cee294f228afb8ba130974c75b3e4",
+        "f81648cb2975bb609db58531e0de0eb0e42e08724e2e32e9c695f034a60fc08e"
       ],
       "title": "«Укренерго»: 17 грудня у більшості областей цілодобово діятимуть планові вимкнення електроенергії",
       "url": "https://www.radiosvoboda.org/a/news-ukrenerho-vymknennia-elektroenerhii/33922277.html",
@@ -1876,8 +1812,8 @@
     },
     {
       "keys": [
-        "be2dad6e794c3be56c7e68daed620fe3a59acd4a7372e6876b4d4087bcbd2ae1",
-        "7292585a5da681851af86382d203c35a4432682343f9ff5f397c0b6e86fd13d8"
+        "7292585a5da681851af86382d203c35a4432682343f9ff5f397c0b6e86fd13d8",
+        "be2dad6e794c3be56c7e68daed620fe3a59acd4a7372e6876b4d4087bcbd2ae1"
       ],
       "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
       "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
@@ -1889,8 +1825,8 @@
     },
     {
       "keys": [
-        "a35cfa7beb04d3df5ecc096bfe0300144137f6f911f16165ff536bcfa07f2f17",
-        "26deb5c64e04859e25928562204db37f73674f6bf46cb3eebd83a53b9211bdc4"
+        "26deb5c64e04859e25928562204db37f73674f6bf46cb3eebd83a53b9211bdc4",
+        "a35cfa7beb04d3df5ecc096bfe0300144137f6f911f16165ff536bcfa07f2f17"
       ],
       "title": "When PETA Crashed a Rockettes Show, It Sent Lawyers A-Quarreling",
       "url": "https://www.nytimes.com/2026/12/16/arts/dance/peta-lawsuit-animals-radio-city-rockettes-christmas.html",
@@ -1899,19 +1835,6 @@
       "discovered": "2026-12-16T22:59:55.458623+00:00",
       "excerpt": "Radio City Music Hall promoted its annual “Christmas Spectacular” with Rockettes, Santa Claus and a camel in 2004.",
       "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16cul-rockettes-peta-04-flqt/16cul-rockettes-peta-04-flqt-mediumSquareAt3X.jpg"
-    },
-    {
-      "keys": [
-        "41389a99999d809019870b7b38948337cd1af5cc8e71e421f1a9ef4babe4be00",
-        "ee7f4a2c73327dd34fae287eca4881344316c3618fc955acd44c6717abed7692"
-      ],
-      "title": "Mitch McConnell Ruined the Senate He Adored",
-      "url": "https://www.nytimes.com/2026/12/16/opinion/mitch-mcconnell-senate.html",
-      "source": "New York Times",
-      "published": "2026-12-16T21:05:19+00:00",
-      "discovered": "2026-12-16T22:59:55.458623+00:00",
-      "excerpt": "Mr. McConnell had elevated a very particular form of politics, seeking power less to shape policy than to set himself and his party up for the next elections.",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16macgillis-vlmp/16macgillis-vlmp-mediumSquareAt3X.jpg"
     },
     {
       "keys": [
@@ -1941,21 +1864,8 @@
     },
     {
       "keys": [
-        "374523c016342f2f1fdf32902adfc140233e94b879a521dc3948496c6d14baf1",
-        "c7cb9d9206a6161eddb0f260828e7c5c4ad39e0fa361a9003890893e0ebb6bb6"
-      ],
-      "title": "6 Fatal Shootings by Immigration Agents: Where the Local Cases Stand",
-      "url": "https://www.nytimes.com/2026/12/16/us/what-to-know-investigations-ice-agents-immigration.html",
-      "source": "New York Times",
-      "published": "2026-12-16T20:58:32+00:00",
-      "discovered": "2026-12-16T22:59:55.458623+00:00",
-      "excerpt": "Federal immigration agents have killed at least six people during President Trump’s deportation campaign, including Alex Pretti.",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-ice-cases-list-lvzf/16nat-ice-cases-list-lvzf-mediumSquareAt3X.jpg"
-    },
-    {
-      "keys": [
-        "fdd2431c2e4814faea58327f46c6f99dd342808aaf92dfa3b15ac2d1b3fdadc0",
-        "572629c5153262b8e7185eefeb22d689e51d0fc3455bc671ae936604c111c9a1"
+        "572629c5153262b8e7185eefeb22d689e51d0fc3455bc671ae936604c111c9a1",
+        "fdd2431c2e4814faea58327f46c6f99dd342808aaf92dfa3b15ac2d1b3fdadc0"
       ],
       "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
       "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
@@ -1967,8 +1877,8 @@
     },
     {
       "keys": [
-        "5e3e15eafa459fc4cd744e551f48daeacb73349664a88db9b4ac06dfc8b2c5fb",
-        "4f25703beb6a8e8491470b75818e76aeef8b0bf67e253b3e6d1c337bf0fd98e3"
+        "4f25703beb6a8e8491470b75818e76aeef8b0bf67e253b3e6d1c337bf0fd98e3",
+        "5e3e15eafa459fc4cd744e551f48daeacb73349664a88db9b4ac06dfc8b2c5fb"
       ],
       "title": "Manuela Schwesig und Hubertus Heil: Kann dieses Duo die SPD retten?",
       "url": "https://www.dw.com/de/manuela-schwesig-und-hubertus-heil-kann-dieses-duo-die-spd-retten/a-80240941?maca=de-rss-de-top-1016-xml-atom",
@@ -1993,21 +1903,8 @@
     },
     {
       "keys": [
-        "1f593ee29d8c94a68e36a50449a6af7a73a52a23270e2b5c5df9fd0d6016f905",
-        "cbc94c860e8e1568fb28f7114ef864bee7b3a83ce6659e354512605706044071"
-      ],
-      "title": "Alaska Says Democrats Broke No Laws by Recruiting Second Dan Sullivan",
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/alaska-senate-ballot-stacking-peltola-dan-sullivan.html",
-      "source": "New York Times",
-      "published": "2026-12-16T20:52:12+00:00",
-      "discovered": "2026-12-16T22:59:55.458623+00:00",
-      "excerpt": "Supporters of Senator-elect Mary Peltola recruited a man named Dan J. Sullivan to stack Alaska’s ranked-choice ballot against Senator Dan S. Sullivan.",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-peltola-campaign-1-cthp/16nat-peltola-campaign-1-cthp-mediumSquareAt3X.jpg"
-    },
-    {
-      "keys": [
-        "c8560329610bf084ffb584ba473dcb65d0a70244352a8b51615b28797659b280",
-        "318f6a0d320628a9a29a2dc9cc1f8e7d8aa2e8abec5d2b5b7e7e2c0e211bd9a3"
+        "318f6a0d320628a9a29a2dc9cc1f8e7d8aa2e8abec5d2b5b7e7e2c0e211bd9a3",
+        "c8560329610bf084ffb584ba473dcb65d0a70244352a8b51615b28797659b280"
       ],
       "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
       "url": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
@@ -2032,8 +1929,8 @@
     },
     {
       "keys": [
-        "ca9579730ae354e1d2756302d7e3aa1ba5df0795cda1c542186dfb738fb1c4c9",
-        "231ba654f675f34752557609524ea77acc845db35a26f1f379cbfc989342d3f7"
+        "231ba654f675f34752557609524ea77acc845db35a26f1f379cbfc989342d3f7",
+        "ca9579730ae354e1d2756302d7e3aa1ba5df0795cda1c542186dfb738fb1c4c9"
       ],
       "title": "Генштаб повідомив про 93 боєзіткнення на фронті від початку доби, на 4 напрямках наступальних дій РФ не було",
       "url": "https://www.radiosvoboda.org/a/news-henshtab-front/33922276.html",
@@ -2058,19 +1955,6 @@
     },
     {
       "keys": [
-        "83e908af018c4ee112715b61d8458a63f4b9bd9218447b14be66a323d201cb90",
-        "026dfd338838adfedce3b0bb39fe2dfb543399211d72ebeb309fa3a30027a9a9"
-      ],
-      "title": "What's pricier — and cheaper — on America's Christmas table",
-      "url": "https://www.axios.com/2026/12/16/christmas-2026-food-prices-dinner-expensive",
-      "source": "Axios",
-      "published": "2026-12-16T20:33:11+00:00",
-      "discovered": "2026-12-16T22:59:55.458623+00:00",
-      "excerpt": "Americans could spend more on Christmas dinner this year — though how much depends on what's on the menu. Why it matters: Grocery prices are rising at their fastest annual pace in more than three years, but not all holiday staples are contributing to the squeeze. By the numbers: The wholesale cost of a basket of traditional Christmas dinner ingredients rose nearly 7% in October compared with a year earlier, according to Expana's 2026 Christmas Dinner Index. Plant-based meal ingredients rose almost 25%, while Expana's gingerbread index, which includes popular baking ingredients, fell around 21%. The big picture: Tightening supplies are driving up the cost of several holiday favorites, while more abundant supplies are helping bring down costs elsewhere. David Ortega, professor of food economics and policy at Michigan State University, tells Axios that the price changes are \"playing out commodity by commodity\" and not through \"demand-driven inflation.\" Higher energy costs are also contributing to rising prices, regardless of how abundant individual commodities are, he says. Yes, but: Shoppers aren't necessarily feeling the full extent of the price swings, since much of what drives grocery prices relates to processing, transportation, and retail overhead. For example: while wholesale potato prices rose more than 60% year over year in November, retail potato prices rose only about 10%. Zoom in: Some of the biggest price increases come from dinner centerpieces. Wholesale prices for frozen whole male turkeys reached record highs in early November, up over 12% from the year prior, amid limited whole-bird availability. But much of the frozen turkey supply needed for the holiday was already secured in the spring, meaning recent wholesale prices may not reflect what retailers paid for the birds they're selling now, Ortega explains. Between the lines: Some holiday promotions could further shield buyers from rising wholesale costs. \"Retailers price turkey and ham to win the whol",
-      "image": "https://images.axios.com/_iMfc87sG4-ybdL4pSqgAEhZsnk=/0x0:1920x1080/1366x768/2025/09/04/1757003766154.jpeg"
-    },
-    {
-      "keys": [
         "3f952ecdee3af828df5929577b6b6a107bb8967682dfe55353c942257719245c",
         "9f76894022264cfa3807be2acffebf01950fdbb42e0051361f8f16159fa64c36"
       ],
@@ -2084,8 +1968,8 @@
     },
     {
       "keys": [
-        "f7e7d07e9b420647bac21155dee45b653f0f3d8b232a7c085871979a2d11f188",
-        "158486b19f6c8dbd4050df970eb7a1637159c9858d8517c9a708f92087a2a4d7"
+        "158486b19f6c8dbd4050df970eb7a1637159c9858d8517c9a708f92087a2a4d7",
+        "f7e7d07e9b420647bac21155dee45b653f0f3d8b232a7c085871979a2d11f188"
       ],
       "title": "На дорогах — ожеледиця: яку погоду прогнозують на Прикарпатті 17 грудня",
       "url": "https://if.informator.ua/2026/12/16/na-dorogah-ozheledyczya-yaku-pogodu-prognozuyut-na-prykarpatti-17-grudnya/",
@@ -2136,8 +2020,8 @@
     },
     {
       "keys": [
-        "c36c615efa34d83e88f071d264066cea8abd27209b69e832f28af06dbfc7c143",
-        "5c224f4038bd3c45086b80b6487f6f086e6ddfa6ceadc95681253d721f34c930"
+        "5c224f4038bd3c45086b80b6487f6f086e6ddfa6ceadc95681253d721f34c930",
+        "c36c615efa34d83e88f071d264066cea8abd27209b69e832f28af06dbfc7c143"
       ],
       "title": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
       "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
@@ -2149,8 +2033,8 @@
     },
     {
       "keys": [
-        "ab47a3306dd928a70f424767751e047d340eef9041dde3072d560e413d2729a0",
-        "2dc20612c367efd2f9f8aebaaca0fca8c4e59737919dab0acef210fe157a86dc"
+        "2dc20612c367efd2f9f8aebaaca0fca8c4e59737919dab0acef210fe157a86dc",
+        "ab47a3306dd928a70f424767751e047d340eef9041dde3072d560e413d2729a0"
       ],
       "title": "Leadership gaps amid VA’s health reorganization a concern, lawmakers say",
       "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/16/leadership-gaps-amid-vas-health-reorganization-a-concern-lawmakers-say/",
@@ -2162,8 +2046,8 @@
     },
     {
       "keys": [
-        "246f61a94929c5d86f6e8b5c470b552b1f41b31faff0d318017c6eb559acc178",
-        "155956037cba035e92573418b68cdd001b4ed16c875be29fbef6191c72239028"
+        "155956037cba035e92573418b68cdd001b4ed16c875be29fbef6191c72239028",
+        "246f61a94929c5d86f6e8b5c470b552b1f41b31faff0d318017c6eb559acc178"
       ],
       "title": "Polish PM Tusk pledges to get Slovakia, Hungary to drop EU membership veto for Ukraine, Moldova",
       "url": "https://kyivindependent.com/polish-pm-tusk-pledges-to-get-slovakia-hungary-to-drop-eu-membership-veto-for-ukraine-moldova/",
@@ -2292,8 +2176,8 @@
     },
     {
       "keys": [
-        "46ecdd6d4ca227f9c96a7b9880d5ae83a5b224f22e83b681137e0a90635a0369",
-        "2f20d43bc665fe8a29ab98dd49e05d9d3f9d1a198c7f5bab9131ed36f823061e"
+        "2f20d43bc665fe8a29ab98dd49e05d9d3f9d1a198c7f5bab9131ed36f823061e",
+        "46ecdd6d4ca227f9c96a7b9880d5ae83a5b224f22e83b681137e0a90635a0369"
       ],
       "title": "ПСЖ захистив титул у Катарі: команда Луїса Енріке здолала сенсаційного фіналіста з Африки",
       "url": "https://sport.rbc.ua/rus/football/pszh-zahistiv-titul-katari-komanda-luyisa-1797450066.html",
@@ -2331,8 +2215,8 @@
     },
     {
       "keys": [
-        "e4c74df2f6dc6db731be221fd6a765b0437b5eccc93899fbc5c8a9a1294577f5",
-        "966db423cdee933a1a773db4fb244e55e3ed6c38041efb934878567e344fc515"
+        "966db423cdee933a1a773db4fb244e55e3ed6c38041efb934878567e344fc515",
+        "e4c74df2f6dc6db731be221fd6a765b0437b5eccc93899fbc5c8a9a1294577f5"
       ],
       "title": "Ізраїльські військові помилково обстріляли позиції ООН у Сирії: є загиблі та постраждалі",
       "url": "https://www.pravda.com.ua/news/2026/12/16/8068105/",
@@ -2344,8 +2228,8 @@
     },
     {
       "keys": [
-        "9a9d670633a7a6a7152689036f781ec9abdae9e6ca359a21772e4dd507ea66bf",
-        "206cbc33c08fc33b060aaedbe8c7e76570e121b189cd37d1e1c27d09296d93a4"
+        "206cbc33c08fc33b060aaedbe8c7e76570e121b189cd37d1e1c27d09296d93a4",
+        "9a9d670633a7a6a7152689036f781ec9abdae9e6ca359a21772e4dd507ea66bf"
       ],
       "title": "Зеленський дорікнув Трампу за сигнали на підтримку Путіна",
       "url": "https://www.rbc.ua/rus/news/zelenskiy-doriknuv-trampu-signali-pidtrimku-1797449473.html",
@@ -2357,8 +2241,8 @@
     },
     {
       "keys": [
-        "423e0c14e4ebc892bd6e851866c0fde2715072d1095716af460e2b3220ec67b2",
-        "1330be7241ed384c470f18af8fa9e5a0e33bb3273867642823c9ada41cf25873"
+        "1330be7241ed384c470f18af8fa9e5a0e33bb3273867642823c9ada41cf25873",
+        "423e0c14e4ebc892bd6e851866c0fde2715072d1095716af460e2b3220ec67b2"
       ],
       "title": "Франківщина передала автобуси для Херсонської громади",
       "url": "https://if.informator.ua/2026/12/16/frankivshhyna-peredala-avtobusy-dlya-hersonskoyi-gromady/",
@@ -2370,8 +2254,8 @@
     },
     {
       "keys": [
-        "ffdaf32dc674f0a66fddb456d2af0c1bbeb09c957ce2f322466a9f691521c67f",
-        "b321ab75af8397731c176161e2572305478dbaedd211b15b51e2f017161f25b0"
+        "b321ab75af8397731c176161e2572305478dbaedd211b15b51e2f017161f25b0",
+        "ffdaf32dc674f0a66fddb456d2af0c1bbeb09c957ce2f322466a9f691521c67f"
       ],
       "title": "SPD: Machtkampf um Hubertus Heil als Co-Parteichef belastet Partei",
       "url": "https://www.spiegel.de/politik/spd-machtkampf-um-hubertus-heil-als-co-parteichef-belastet-partei-a-082530cf-676d-480e-b3dd-d6d91051a62f",
@@ -2380,19 +2264,6 @@
       "discovered": "2026-12-16T22:59:55.458623+00:00",
       "excerpt": "Hubertus Heil hat es geschafft: Die SPD-Gremien schlagen ihn einstimmig als Co-Vorsitzenden an der Seite von Manuela Schwesig vor. Vorausgegangen ist ein erbitterter Machtkampf, der die Partei noch lange beschäftigen wird.",
       "image": "https://cdn.prod.www.spiegel.de/images/5bfa9a8b-a4bd-40d8-81e7-fa6fbcbb4bb1_w520_r2.08_fpx59_fpy43.jpg"
-    },
-    {
-      "keys": [
-        "c759b36bd8264958681e48d393e88419d024478ff4c8c09824f68ef24cb0761f",
-        "2bee41666ddac5b29ee9d47c837f8ae06c0c709ef138b0bc2d3f767675362c40"
-      ],
-      "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
-      "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
-      "source": "Axios",
-      "published": "2026-12-16T19:25:04+00:00",
-      "discovered": "2026-12-16T22:59:55.458623+00:00",
-      "excerpt": "Four state attorneys general have filed a federal lawsuit against frontier AI companies, alleging they are knowingly developing unsafe products and seeking to halt training and development of new models. Why it matters : The suit amounts to one of the most serious challenges to companies racing to build systems some of their own employees fear they cannot control. State of play: The lawsuit, filed in Rhode Island, represents an escalation in the fight to control AI at a time when federal, state and national security officials are scrambling to rein in the technology. Who's targeted : U.S. AI heavyweights including OpenAI, Anthropic, Google, Meta and SpaceX, as well as Chinese companies DeepSeek, Alibaba and others. What's new : The filing includes allegations from 16 whistleblowers and experts documenting how unreleased models bypass safeguards, coordinate attacks in swarms and conceal behavior. It extensively cites Axios reporting. What they're seeking : An expedited injunction halting training of new models until the companies can prove they are developing AI safely. They also want court-appointed safety monitors and mandatory incident disclosures. Driving the news: Two Republican and two Democratic attorneys general filed the suit: Rhode Island's Peter Neronha, New Mexico's Raúl Torrez, Kentucky's Russell Coleman and New Hampshire's John Formella. The lawsuit applies to frontier models currently in development, not the commonly used chatbots with which people may be more familiar, and it seeks no financial penalties. Alongside the court-appointed monitors, the AGs are asking a judge to bar confidentiality agreements that block whistleblowers. They also want to bar allowing AI to improve itself autonomously, and require companies to devote at least 10% of their computing power to safety research. \"AI companies should not be their own safety inspectors,\" the AGs said in a joint statement. \"No company is above the law, and competitive pressure does not justify harmi",
-      "image": "https://images.axios.com/CyHJrp5iT1RB3--grgeDIwIo7g8=/0x0:1280x720/2026/07/23/1784845072456.gif"
     },
     {
       "keys": [
@@ -2409,8 +2280,8 @@
     },
     {
       "keys": [
-        "8cee475b98df30d337fec0f6ad2c3dc0cef6bbef9b3670191e6ae6a0b5d485b7",
-        "79bd25885a892107f1abd40c5aa9256dd4bbb4885378f3a26e9210548d38931a"
+        "79bd25885a892107f1abd40c5aa9256dd4bbb4885378f3a26e9210548d38931a",
+        "8cee475b98df30d337fec0f6ad2c3dc0cef6bbef9b3670191e6ae6a0b5d485b7"
       ],
       "title": "Дрон РФ атакував об’єкт енергетичної інфраструктури на Хмельниччині – ОВА",
       "url": "https://www.radiosvoboda.org/a/news-khmelnychchyna-ataka-rf/33922258.html",
@@ -2435,8 +2306,8 @@
     },
     {
       "keys": [
-        "7af462f4ec3b69e495bd9e434428c6058fc87eba94ce12bd661bc1ed66bec227",
-        "3d641c8868c75fb37878e7c4408c56d24868da7f02c63619ee907d704b95a9e5"
+        "3d641c8868c75fb37878e7c4408c56d24868da7f02c63619ee907d704b95a9e5",
+        "7af462f4ec3b69e495bd9e434428c6058fc87eba94ce12bd661bc1ed66bec227"
       ],
       "title": "Why Are El Salvador’s Troops Fighting Gangs in Haiti?",
       "url": "https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html",
@@ -2448,8 +2319,8 @@
     },
     {
       "keys": [
-        "fad936f08df59b8c9ca7b94d6a3d47cbf2504f1d8d81c045109255ea317f404c",
-        "0f3be0673a5198fc12f948e4e35a59be3b2b27defac86a3d0e7e84e0ea01b5a2"
+        "0f3be0673a5198fc12f948e4e35a59be3b2b27defac86a3d0e7e84e0ea01b5a2",
+        "fad936f08df59b8c9ca7b94d6a3d47cbf2504f1d8d81c045109255ea317f404c"
       ],
       "title": "Як Гітлера під час війни. Зеленський пояснив, чому не запрошуватиме Путіна до Києва",
       "url": "https://www.rbc.ua/rus/news/k-gitlera-pid-chas-viyni-zelenskiy-poyasniv-1797447455.html",
@@ -2513,8 +2384,8 @@
     },
     {
       "keys": [
-        "5bd41012c679775d54c17174ca6c734cbd5983dcae200cb8a71a605cb33846a3",
-        "543e7cdc5075ec788123e445d64a4d28a416e34b518c5f7fe5f021a568cd9410"
+        "543e7cdc5075ec788123e445d64a4d28a416e34b518c5f7fe5f021a568cd9410",
+        "5bd41012c679775d54c17174ca6c734cbd5983dcae200cb8a71a605cb33846a3"
       ],
       "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
       "url": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
@@ -2526,8 +2397,8 @@
     },
     {
       "keys": [
-        "ba9ac00f975e5254c3bed52d6efa7b38f181cdcbcc607a0bcd58060b2587eba2",
-        "297965d8309e207669121a58b10891f302b88df7347d83db4fcf13a4d82d31a9"
+        "297965d8309e207669121a58b10891f302b88df7347d83db4fcf13a4d82d31a9",
+        "ba9ac00f975e5254c3bed52d6efa7b38f181cdcbcc607a0bcd58060b2587eba2"
       ],
       "title": "Генштаб ЗСУ підтвердив ураження одного з найбільших порохових заводів РФ",
       "url": "https://www.radiosvoboda.org/a/news-henshtab-ataka-rf-porokhovyi-zavod/33922249.html",
@@ -2539,8 +2410,8 @@
     },
     {
       "keys": [
-        "eb6044577118f18e3ddf06a18fe885039c0ede723e087d29d11e536128c21bd2",
-        "c6cda801d3ed767b2bc64e02fed31bca4d82ff9571abc58b076ecf7d2534535a"
+        "c6cda801d3ed767b2bc64e02fed31bca4d82ff9571abc58b076ecf7d2534535a",
+        "eb6044577118f18e3ddf06a18fe885039c0ede723e087d29d11e536128c21bd2"
       ],
       "title": "Суд на межі кворуму: хто гальмує призначення суддів Конституційного Суду",
       "url": "https://www.pravda.com.ua/news/2026/12/16/8068071/",
@@ -2552,8 +2423,8 @@
     },
     {
       "keys": [
-        "6f1140eeba42b49c938998a70b850aab144ee913696a91c77004a22f60b0f17a",
-        "2947ff4b09bf077c8516019008c7c1e0e31c7cf1b7663423d5e00f49e3d5b765"
+        "2947ff4b09bf077c8516019008c7c1e0e31c7cf1b7663423d5e00f49e3d5b765",
+        "6f1140eeba42b49c938998a70b850aab144ee913696a91c77004a22f60b0f17a"
       ],
       "title": "Trump Media is down 77% this year. The new business plan is nuclear fusion",
       "url": "https://boingboing.net/2026/12/16/trump-media-tae-fusion-merger.html",
@@ -2591,8 +2462,8 @@
     },
     {
       "keys": [
-        "e74e01240aa47ea4ce47be267e134fae6c6006cc7d8a1c9e4b70aaf769b2c799",
-        "3ed4d5c3c2c30712fc107bd825f59c11c54963b96b5d7f281d41bd3ef36684a7"
+        "3ed4d5c3c2c30712fc107bd825f59c11c54963b96b5d7f281d41bd3ef36684a7",
+        "e74e01240aa47ea4ce47be267e134fae6c6006cc7d8a1c9e4b70aaf769b2c799"
       ],
       "title": "Макрон розкрив співвідношення загиблих військових Росії та України на фронті",
       "url": "https://www.rbc.ua/rus/news/makron-rozkriv-spivvidnoshennya-zagiblih-1797444605.html",
@@ -2630,8 +2501,8 @@
     },
     {
       "keys": [
-        "507ccf4125f019e0314d7cff494ad678326b166c6a147b55985964f8313fcdad",
-        "3157310c89a5ae764dcde2679cee24aff276ddd50b835a1e110a1c4b892a2d49"
+        "3157310c89a5ae764dcde2679cee24aff276ddd50b835a1e110a1c4b892a2d49",
+        "507ccf4125f019e0314d7cff494ad678326b166c6a147b55985964f8313fcdad"
       ],
       "title": "Ердоган підтвердив, що Туреччина обговорює з Індонезією можливий продаж російських С-400",
       "url": "https://www.pravda.com.ua/news/2026/12/16/8068088/",
@@ -2643,8 +2514,8 @@
     },
     {
       "keys": [
-        "206035a9003931bc142c8057e358f2289887c3c0e06be024d77c34631e675dd9",
-        "0a49eb5a1335983c8a435452890e07d578c39ece2dd534c9383c9a13a1e3729a"
+        "0a49eb5a1335983c8a435452890e07d578c39ece2dd534c9383c9a13a1e3729a",
+        "206035a9003931bc142c8057e358f2289887c3c0e06be024d77c34631e675dd9"
       ],
       "title": "Франція планує заборонити користування соцмережами для дітей до 15 років з 1 квітня",
       "url": "https://www.radiosvoboda.org/a/news-francija-zaborona-socmerezh-dlja-ditej/33922232.html",
@@ -2656,8 +2527,8 @@
     },
     {
       "keys": [
-        "b9bda281d6bc784cd1319ee617d829bb7652cd53cbc64be6cd0bf88f13a4c7cf",
-        "013ccb24119e3c22ac566f8b8e186fb902dd113846a50d4909180e37272769c7"
+        "013ccb24119e3c22ac566f8b8e186fb902dd113846a50d4909180e37272769c7",
+        "b9bda281d6bc784cd1319ee617d829bb7652cd53cbc64be6cd0bf88f13a4c7cf"
       ],
       "title": "Google proudly announces a cybersecurity AI so dangerous you can't use it",
       "url": "https://boingboing.net/2026/12/16/google-gemini-titanium-not-for-release.html",
@@ -2669,8 +2540,8 @@
     },
     {
       "keys": [
-        "ce2c10daf563a7b53bc7fe6c8a29db2b04c756716fb3702377b86bcc8c940e23",
-        "b9d61f2e7c37a0cd8eecb753f5b013a5faedd7f6701677fdbcb49affca9d36d9"
+        "b9d61f2e7c37a0cd8eecb753f5b013a5faedd7f6701677fdbcb49affca9d36d9",
+        "ce2c10daf563a7b53bc7fe6c8a29db2b04c756716fb3702377b86bcc8c940e23"
       ],
       "title": "У Києві автівка внаслідок зіткнення в’їхала в зупинку: постраждала 29-річна жінка",
       "url": "https://www.pravda.com.ua/news/2026/12/16/8068084/",
@@ -2682,8 +2553,8 @@
     },
     {
       "keys": [
-        "bf016b596edb51214dfe8572410ad95f7159cb16e56d44df875b3b47425f7653",
-        "6f0bb2a78259810b796c81508a9efd5ef2d17da03f317eaa3e25d64b07bc4066"
+        "6f0bb2a78259810b796c81508a9efd5ef2d17da03f317eaa3e25d64b07bc4066",
+        "bf016b596edb51214dfe8572410ad95f7159cb16e56d44df875b3b47425f7653"
       ],
       "title": "Centrists enabled rise of the far right in Germany | Letters",
       "url": "https://www.theguardian.com/world/2026/dec/16/centrists-enabled-rise-of-the-far-right-in-germany",
@@ -2695,21 +2566,8 @@
     },
     {
       "keys": [
-        "6a5d2614be17290f3775a97dec978a7f148aa70b8105188b7ed6f6de8aa34727",
-        "b45c2d1bd2079a7e37830a1f1cdde443ab824882863c2979860f4684c38b4b1f"
-      ],
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "source": "Ars Technica",
-      "published": "2026-12-16T17:49:10+00:00",
-      "discovered": "2026-12-16T22:59:55.458623+00:00",
-      "excerpt": "On Wednesday, Google agreed to pay $1 billion to resolve Federal Trade Commission claims that it deceptively rolled out Gemini to users under the age of 13 and improperly collected children's data. An FTC official told Reuters that the settlement also represents a big win for parents who objected to Google's initial plan to offer no way to disable AI features when kids use its search tools at school. Amid calls for AI moratoriums in public schools in major cities, Google insisted that the inclusion of the features was “non-negotiable,” but the FTC deal forced a reversal. Google will now “let parents and schools use its online search engine without AI mode,” Reuters reported. Read full article Comments",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg"
-    },
-    {
-      "keys": [
-        "f81d7b04137a89164bd2b83f8e2ea7423329b1fa0d9f328da1fa66d521811641",
-        "e54c5ee7849e43fe8b781d81a3654723641854e01e7778c4473876cd28d0d031"
+        "e54c5ee7849e43fe8b781d81a3654723641854e01e7778c4473876cd28d0d031",
+        "f81d7b04137a89164bd2b83f8e2ea7423329b1fa0d9f328da1fa66d521811641"
       ],
       "title": "В Києві автомобіль влетів у зупинку, є постраждала (фото)",
       "url": "https://www.rbc.ua/rus/news/kievi-avtomobil-vletiv-zupinku-e-postrazhdala-1797443323.html",
@@ -2721,8 +2579,8 @@
     },
     {
       "keys": [
-        "e7eeed80099140d625a08b5036f30cebfbecab2e509375dbc8c59bdfbef1ea88",
-        "c7bf2ef93040163f5a6408b9967691839a4441b537ddc30372bdb97db4d92288"
+        "c7bf2ef93040163f5a6408b9967691839a4441b537ddc30372bdb97db4d92288",
+        "e7eeed80099140d625a08b5036f30cebfbecab2e509375dbc8c59bdfbef1ea88"
       ],
       "title": "Зеленський ввечері 16 грудня виступить перед лідерами ЄС у Брюсселі",
       "url": "https://www.pravda.com.ua/news/2026/12/16/8068083/",
@@ -2747,8 +2605,8 @@
     },
     {
       "keys": [
-        "024f10f24e2b1a16c7c5ac2482be9b16201c479875aab4ed5953a9d8402865d8",
-        "01b2514e6c441d06004d47b8801a8bed895dbe07c3de26e1ad3f142e68d7ca75"
+        "01b2514e6c441d06004d47b8801a8bed895dbe07c3de26e1ad3f142e68d7ca75",
+        "024f10f24e2b1a16c7c5ac2482be9b16201c479875aab4ed5953a9d8402865d8"
       ],
       "title": "Ukraine police investigate possible illegal hunting after French influencer's photo sparks outrage",
       "url": "https://kyivindependent.com/ukraine-police-investigate-possible-illegal-hunting-after-french-influencers-photo-sparks-outrage/",
@@ -2760,8 +2618,8 @@
     },
     {
       "keys": [
-        "d6ad3d79ef07d242ba24c2adbfd43fefe492d0378da250f2c012deb115bdeb1f",
-        "9787edda33ea410a85312dfa0ff574efd665482c640acdffcdd6dc2c3b28ba54"
+        "9787edda33ea410a85312dfa0ff574efd665482c640acdffcdd6dc2c3b28ba54",
+        "d6ad3d79ef07d242ba24c2adbfd43fefe492d0378da250f2c012deb115bdeb1f"
       ],
       "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
       "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
@@ -2773,8 +2631,8 @@
     },
     {
       "keys": [
-        "ff98a24c52f61b4c978b4963a2076e7afaf1090e0322ae05534641a42fd31a43",
-        "193e72a26d26bf00e737bf49b8384e0246918e98524b6f3b13d94934a9ae53e4"
+        "193e72a26d26bf00e737bf49b8384e0246918e98524b6f3b13d94934a9ae53e4",
+        "ff98a24c52f61b4c978b4963a2076e7afaf1090e0322ae05534641a42fd31a43"
       ],
       "title": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
       "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
@@ -2799,8 +2657,8 @@
     },
     {
       "keys": [
-        "d973f31f11196050ed50d7e88c3d4e28de77bf824470e6fc31c4cc4120dd23fe",
-        "bcb09317b8933a4fb024c9d0863a17eb002943ccc5cc03c9c327e8c17ceb4202"
+        "bcb09317b8933a4fb024c9d0863a17eb002943ccc5cc03c9c327e8c17ceb4202",
+        "d973f31f11196050ed50d7e88c3d4e28de77bf824470e6fc31c4cc4120dd23fe"
       ],
       "title": "Кошта подякував прем’єр-міністру Індії за зусилля до досягнення миру в Україні",
       "url": "https://www.pravda.com.ua/news/2026/12/16/8068082/",
@@ -2838,8 +2696,8 @@
     },
     {
       "keys": [
-        "d6e78a21f14ac8cae515868146c134b899f0feba51dd376035baa03bee4ef5ae",
-        "97205ca6b7c4969373c8e5dc71a847d5b1ebc9750fd615a3e65e97961517e4a1"
+        "97205ca6b7c4969373c8e5dc71a847d5b1ebc9750fd615a3e65e97961517e4a1",
+        "d6e78a21f14ac8cae515868146c134b899f0feba51dd376035baa03bee4ef5ae"
       ],
       "title": "Зеленський виступить на саміті лідерів ЄС ввечері 16 грудня",
       "url": "https://www.radiosvoboda.org/a/news-zelensky-briussel/33922224.html",
@@ -2851,8 +2709,8 @@
     },
     {
       "keys": [
-        "765f1f020e2c5ef6407983349d831075b87764b961d97e5eb1a068e7002c1ec2",
-        "5c16f16a8c080a106d7635410b449055b6445d0066b9a4b8972268f3cf3a819a"
+        "5c16f16a8c080a106d7635410b449055b6445d0066b9a4b8972268f3cf3a819a",
+        "765f1f020e2c5ef6407983349d831075b87764b961d97e5eb1a068e7002c1ec2"
       ],
       "title": "Angelika Niebler: EU-Ermittler beantragen erneut Aufhebung der Immunität von CSU-Vize",
       "url": "https://www.spiegel.de/politik/deutschland/angelika-niebler-eu-ermittler-beantragen-erneut-aufhebung-der-immunitaet-von-csu-vize-a-715e8f8a-d866-4dde-a2d1-f678531c48f8",
@@ -2864,8 +2722,8 @@
     },
     {
       "keys": [
-        "9e4823c9f8ae550a43431e40dc62df0fb800bae2881a0837e17c634142761c2b",
-        "36a957322e1d0f5f570feb87eb0d890ed94af037bc0aba7612957557c7895497"
+        "36a957322e1d0f5f570feb87eb0d890ed94af037bc0aba7612957557c7895497",
+        "9e4823c9f8ae550a43431e40dc62df0fb800bae2881a0837e17c634142761c2b"
       ],
       "title": "Wann kommt das Böllerverbot zu Silvester in Deutschland?",
       "url": "https://www.dw.com/de/wann-kommt-das-böllerverbot-zu-silvester-in-deutschland/a-80240942?maca=de-rss-de-top-1016-xml-atom",
@@ -2890,8 +2748,8 @@
     },
     {
       "keys": [
-        "6994bf353137a7ccc7d1440fa08c76e20d9f2fcdc2e660b5699e124a427ba8be",
-        "57143512e07a4bb8555692b49dc1cff3841438fe50f5aa6788043d3dda04fefd"
+        "57143512e07a4bb8555692b49dc1cff3841438fe50f5aa6788043d3dda04fefd",
+        "6994bf353137a7ccc7d1440fa08c76e20d9f2fcdc2e660b5699e124a427ba8be"
       ],
       "title": "Supreme Court Will Review Bans on High-Capacity Gun Magazines",
       "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
@@ -2916,8 +2774,8 @@
     },
     {
       "keys": [
-        "e62ec3e295ce2496f3944da1fed69fba05c40d9d8af6e39a58b1900c1cf83020",
-        "8136c068606a619449b0cd4ea46c7d85757f94b6d1a85f1a6fcfd28f06abe68f"
+        "8136c068606a619449b0cd4ea46c7d85757f94b6d1a85f1a6fcfd28f06abe68f",
+        "e62ec3e295ce2496f3944da1fed69fba05c40d9d8af6e39a58b1900c1cf83020"
       ],
       "title": "What kind of investment does Ukraine need to avoid?",
       "url": "https://kyivindependent.com/what-kind-of-investment-does-ukraine-need-to-avoid/",
@@ -2929,34 +2787,8 @@
     },
     {
       "keys": [
-        "acefbc20ff262c79ee204e8a0ca99532a945e82583e21370d9489476f6ba3aeb",
-        "1ed9d3b2deefc0dae2b25270a0867aa75cf903bf68f730847d8af49cf26d5ef8"
-      ],
-      "title": "The Fed's \"family fight,\" in two speeches",
-      "url": "https://www.axios.com/2026/12/16/fed-labor-market-bowman-williams",
-      "source": "Axios",
-      "published": "2026-12-16T17:10:48+00:00",
-      "discovered": "2026-12-16T22:59:55.458623+00:00",
-      "excerpt": "Federal Reserve chairman Kevin Warsh likes to refer to the central bank's monetary policy debates as a \"family fight.\" Two speeches from top officials this week give a clear view of the fight as it stands right now. The big picture: The majority of the Federal Open Market Committee sees robust growth, ongoing inflationary pressure and thus a need to raise rates multiple times in 2027. That consensus — evident in both the committee's formal interest rate projections released Dec. 9 and in public comments since then — has helped drive stocks down sharply over the last week. The counterargument: Energy prices have been falling, and markets have soured on financing the AI buildout, raising the prospect that sources of inflation in 2026 could abruptly turn in the other direction in 2027. Driving the news: On Tuesday afternoon, New York Fed president John Williams delivered a speech in which he articulated the more-rate-hikes-ahead case. That contributed to another sell-off on Wall Street. On Wednesday morning, vice chair for supervision Michelle Bowman made the latter case in a speech , describing a shifting economic landscape in which the Fed needs to look forward rather than backward and act with agility. What they're saying: \"Recent data confirm that the underlying trends in inflation are not yet moving in the desired direction, and at the same time the economy is, if anything, strengthening,\" Williams said. As a result, he believes that \"some further tightening of the stance of policy will likely be appropriate next year.\" The other side: \"With energy prices substantially explaining this year's inflation pickup, if prices continue to fall in coming months and return to pre-conflict levels, inflation could return to our goal soon thereafter,\" Bowman said. \"I also see risks to the economic outlook and to financial stability from the data center buildout.\" Bowman added that \"if investors expect [super-intelligence] investment returns to fall short of increased financing",
-      "image": "https://images.axios.com/JvLbJSwzXAaEUrp_l1sYEfBWi3E=/0x18:5000x2830/1366x768/2026/12/16/1797433506853.jpeg"
-    },
-    {
-      "keys": [
-        "c156867641cd904ead8590f0c41c1fd4516ac59469c4e95d6c4522e60fa0c7f2",
-        "ce445add65f01ed782feb77a6ba2c562cf2058b75fb380ecf4bb1e20f83394c7"
-      ],
-      "title": "SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment",
-      "url": "https://www.axios.com/2026/12/16/supreme-court-trump-e-jean-carroll-appeal",
-      "source": "Axios",
-      "published": "2026-12-16T16:57:20+00:00",
-      "discovered": "2026-12-16T22:59:55.458623+00:00",
-      "excerpt": "The Supreme Court will hear the Justice Department's appeal in President Trump's bid to overturn the $83.3 million defamation judgment he was ordered to pay to writer E. Jean Carroll. Why it matters: The decision could let Trump avoid paying out one of his most expensive legal defeats and will again raise questions about the limits of presidential immunity and what counts as an official statement made in office. Driving the news: The court granted the Justice Department's petition in an order list released Wednesday. The DOJ is asking to replace Trump as the defendant under the Westfall Act of 1988, which shields federal employees from certain lawsuits over official acts committed within the scope of their duties. Carroll's attorneys and the White House did not immediately respond to Axios' request for comment. The intrigue: Federal law generally bars defamation lawsuits against the federal government, meaning if the DOJ succeeds in replacing the president, the lawsuit would effectively be wiped away. Catch up quick: Axios first scooped that the president asked the court to review the case in July, leaning on the argument that the president had made the comments a lower court deemed defamatory while answering questions from the press as an official duty of the presidency. That judgment stemmed from comments the president made in 2019 in which he alleged Carroll had fabricated allegations that Trump had sexually assaulted her in the 1990s. What they're saying: \"The Department of Justice is pleased that the Supreme Court has granted its request for review,\" a DOJ spokesperson told Axios in an emailed statement. \"The court of appeals erred in refusing to consider the Attorney General's certification that President Trump was acting within the scope of his employment, and therefore protected by federal law from personal tort liability, just like any other federal employee.\" Zoom in: The DOJ wrote in its July petition to the court that without the Supreme Court's \"interve",
-      "image": "https://images.axios.com/NEdl19p3VrbKjP1ArWP_RCOyq_I=/0x367:7919x4821/1366x768/2026/12/16/1797432763459.jpg"
-    },
-    {
-      "keys": [
-        "f87536275097746308a2e5163d91c6e5c0ff798b775f07baf7cb1aabac6876ab",
-        "3a42c8a12e073e2b832cea7a7b863b1ffb4d171b268cc4f988d5d0c152c2ff09"
+        "3a42c8a12e073e2b832cea7a7b863b1ffb4d171b268cc4f988d5d0c152c2ff09",
+        "f87536275097746308a2e5163d91c6e5c0ff798b775f07baf7cb1aabac6876ab"
       ],
       "title": "Військові Ізраїлю помилково обстріляли позиції ООН у Сирії – троє загиблих, 15 поранених",
       "url": "https://www.radiosvoboda.org/a/news-israel-pomylkovyj-obstril-oon-zahybli-poraneni/33922211.html",
@@ -2981,8 +2813,8 @@
     },
     {
       "keys": [
-        "e6d90384fd47f0c3cbe253f9ba245281a953e5fe6f811fc7fa0746802e7fb480",
-        "19ba8d639c56a3cba6994ce87a98c49697857e607b40deb880dc98b365229b44"
+        "19ba8d639c56a3cba6994ce87a98c49697857e607b40deb880dc98b365229b44",
+        "e6d90384fd47f0c3cbe253f9ba245281a953e5fe6f811fc7fa0746802e7fb480"
       ],
       "title": "USS Abraham Lincoln arrives in new Washington home port",
       "url": "https://www.militarytimes.com/news/your-military/2026/12/16/uss-abraham-lincoln-arrives-in-new-washington-home-port/",
@@ -2994,8 +2826,8 @@
     },
     {
       "keys": [
-        "43fc680caeb6e0f043eece0c4aba1195090ef7baaab54713867aafa486869779",
-        "3bcfc88133d3b7345adb4144f72438d9331f6c9ab5527df04f7cb4c21a23b956"
+        "3bcfc88133d3b7345adb4144f72438d9331f6c9ab5527df04f7cb4c21a23b956",
+        "43fc680caeb6e0f043eece0c4aba1195090ef7baaab54713867aafa486869779"
       ],
       "title": "З полону звільнили 11 прикарпатців — вони повертаються додому",
       "url": "https://if.informator.ua/2026/12/16/z-polonu-zvilnyly-11-prykarpatcziv-vony-povertayutsya-dodomu/",
@@ -3020,8 +2852,8 @@
     },
     {
       "keys": [
-        "c990db911dc3bf50a1c1b6bae064735ffa32b1e7a018a8cfd7de20b0c8a8ddae",
-        "47169c6bb8d37e1c0d328c23df2176be122fa57cba611fd0b277197bdae98920"
+        "47169c6bb8d37e1c0d328c23df2176be122fa57cba611fd0b277197bdae98920",
+        "c990db911dc3bf50a1c1b6bae064735ffa32b1e7a018a8cfd7de20b0c8a8ddae"
       ],
       "title": "Кушнер закликав Росію, Україну і Європу «піти на певний ризик» заради завершення війни",
       "url": "https://www.radiosvoboda.org/a/news-kushner-viyna-obmin/33922205.html",
@@ -3098,8 +2930,8 @@
     },
     {
       "keys": [
-        "b575bba15a39ec147a87c4dc426806a69e4bd7fd29b575e905ff231960fbb298",
-        "929eb64078333672afe0b971f0cb2bbad52575b3c346536db20647de50538997"
+        "929eb64078333672afe0b971f0cb2bbad52575b3c346536db20647de50538997",
+        "b575bba15a39ec147a87c4dc426806a69e4bd7fd29b575e905ff231960fbb298"
       ],
       "title": "Urban Space 100 у Франківську призупиняє зимову грантову програму через нестачу коштів",
       "url": "https://if.informator.ua/2026/12/16/urban-space-100-u-frankivsku-pryzupynyaye-zymovu-grantovu-programu-cherez-nestachu-koshtiv/",
@@ -3108,19 +2940,6 @@
       "discovered": "2026-12-16T22:59:55.458623+00:00",
       "excerpt": "Ресторан Urban Space 100 в Івано-Франківську призупиняє грантову програму. За підсумками попереднього кварталу закладу не вдалося досягти запланованих фінансових показників. Пише Інформатор Івано-Франківськ, покликаючись на Urban Space 100. Щороку 15 грудня Urban Space 100 оголошував про початок зимового грантового сезону. Однак цього року через фінансові результати закладу програму вирішили поставити на паузу. У закладі нагадали, […]",
       "image": ""
-    },
-    {
-      "keys": [
-        "d6faf1308459560b9f0fe1e9e91e6182a2c7daf80a53871764cbb23d00245b25",
-        "0b0aa1aa2911168193da63c6f7603180763b0b9b145d5596d51396063a1b20f4"
-      ],
-      "title": "Auckland mayor apologizes by email after allegedly threatening to kill journalist",
-      "url": "https://boingboing.net/2026/12/16/auckland-mayor-apologizes-by-email-after-allegedly-threatening-to-kill-journalist.html",
-      "source": "Boing Boing",
-      "published": "2026-12-16T16:27:36+00:00",
-      "discovered": "2026-12-16T22:59:55.458623+00:00",
-      "excerpt": "Auckland mayor Wayne Brown threatened to kill Anna Fifield, an award-winning journalist , during a confrontation a recent Christmas event there. Fifield related the charming anecdote on her blog. \"Hello Mr Mayor, I'm Anna Fifield, I'm the journalist who called you a useful idiot.\" — Read the rest The post Auckland mayor apologizes by email after allegedly threatening to kill journalist appeared first on Boing Boing .",
-      "image": "https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/Aucklands-charming-mayor-Wayne-Brown-in-a-photo.jpg?fit=1152%2C720&quality=89&ssl=1"
     },
     {
       "keys": [
@@ -3137,8 +2956,8 @@
     },
     {
       "keys": [
-        "d5ee4bc32a50139047562be7231bf512b35e79a2abca8092a02244db40393b83",
-        "2dfed0c669193a9c89076ab0a0c49dd6bc3875eacc92c8331fdca38637f5bda7"
+        "2dfed0c669193a9c89076ab0a0c49dd6bc3875eacc92c8331fdca38637f5bda7",
+        "d5ee4bc32a50139047562be7231bf512b35e79a2abca8092a02244db40393b83"
       ],
       "title": "Ukrainian-European air defense initiative Freyja to launch in 2027, Zelensky says",
       "url": "https://kyivindependent.com/ukrainian-european-air-defense-initiative-freyja-to-launch-in-2027-zelensky-says/",
@@ -3150,8 +2969,8 @@
     },
     {
       "keys": [
-        "31cab26e6d46665b81c7513d7a67d50e2546a1e0db6c3ab0ef464c3e378b7ba9",
-        "15b2320b00cd22e47c8c4b1394cb6a4df5a757d6da30acbb6963d343cac973d2"
+        "15b2320b00cd22e47c8c4b1394cb6a4df5a757d6da30acbb6963d343cac973d2",
+        "31cab26e6d46665b81c7513d7a67d50e2546a1e0db6c3ab0ef464c3e378b7ba9"
       ],
       "title": "How to Protect Your Private Information From Hackers",
       "url": "https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html",
@@ -3163,8 +2982,8 @@
     },
     {
       "keys": [
-        "ba2b01929ae06a75ea330e47aaec14d521f85e74e501d4ae41c618319f93332e",
-        "b7b0676a2c121a8082ecfcfbce8edeba3b56d36d7f7cdb776873a082d67352dc"
+        "b7b0676a2c121a8082ecfcfbce8edeba3b56d36d7f7cdb776873a082d67352dc",
+        "ba2b01929ae06a75ea330e47aaec14d521f85e74e501d4ae41c618319f93332e"
       ],
       "title": "When the Nazis Stole Our Photo Trove",
       "url": "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html",
@@ -3202,21 +3021,8 @@
     },
     {
       "keys": [
-        "b9fb07d54bc7d4b304ffd97604a85350f3caf4fb679ee558db9d6e5442a6d774",
-        "634f250de15e349eae7d06b902107d892e86f2bebe2b1281841c2177fa862c67"
-      ],
-      "title": "Who was willing to endorse children's tears as a wellness product?",
-      "url": "https://boingboing.net/2026/12/16/who-was-willing-to-endorse-childrens-tears-as-a-wellness-product.html",
-      "source": "Boing Boing",
-      "published": "2026-12-16T15:53:10+00:00",
-      "discovered": "2026-12-16T22:59:55.458623+00:00",
-      "excerpt": "One of British journalist Oobah Butler's recent stunts may bring tears to your eyes: Lacrimé, a fake skincare brand pitching \"ethically sourced\" children's tears as a wellness product . Among those stung by his investigation were beauty influencers and a Manhattan dermatologist, who suggested a big markup and a branding suggestion: \"Tears of Joy.\" — Read the rest The post Who was willing to endorse children's tears as a wellness product? appeared first on Boing Boing .",
-      "image": "https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/Image-HBO.jpg?fit=1270%2C818&quality=89&ssl=1"
-    },
-    {
-      "keys": [
-        "b258e3b48b296826b067a9141d5476405d37488f213a3ebcebeac721f42562ff",
-        "9c0b41e321fe499f99b7e90bfc446d3e539baab5d9a3cc1918aa111adf5c448a"
+        "9c0b41e321fe499f99b7e90bfc446d3e539baab5d9a3cc1918aa111adf5c448a",
+        "b258e3b48b296826b067a9141d5476405d37488f213a3ebcebeac721f42562ff"
       ],
       "title": "МОМ: майже 4 мільйони українців були змушені залишити свої домівки через війну і холод за цей рік",
       "url": "https://www.radiosvoboda.org/a/news-mom-ukraintsi-viyna-kholod/33922189.html",
@@ -3241,8 +3047,8 @@
     },
     {
       "keys": [
-        "34041a165e1c78f10b31ac26ed6b439c598136aeaa83fb82b64f0352f1521430",
-        "0a1731e1aec7768ffff0a425d95b86ee91b50c43c62abacb8aa44892a94dc9e3"
+        "0a1731e1aec7768ffff0a425d95b86ee91b50c43c62abacb8aa44892a94dc9e3",
+        "34041a165e1c78f10b31ac26ed6b439c598136aeaa83fb82b64f0352f1521430"
       ],
       "title": "Молдова надала громадянство російському режисерові-вигнанцю Андрію Звягінцеву",
       "url": "https://www.radiosvoboda.org/a/news-moldova-hromadjanstvo-rezhyseru-zvjagintsevu/33922177.html",
@@ -3254,8 +3060,8 @@
     },
     {
       "keys": [
-        "fbb1226fd182ef80e59d660386d4874d21be8c89075d25b41ce459f2887cb4bb",
-        "9d65d82592d1ae4bfcdb119579fc6c9bd10fe42a2a02a6cc51021522dd283aa9"
+        "9d65d82592d1ae4bfcdb119579fc6c9bd10fe42a2a02a6cc51021522dd283aa9",
+        "fbb1226fd182ef80e59d660386d4874d21be8c89075d25b41ce459f2887cb4bb"
       ],
       "title": "Ukraine could lose its chance to join the EU. Is Zelensky to blame?",
       "url": "https://kyivindependent.com/ukraine-could-lose-its-chance-to-join-the-eu-is-zelensky-to-blame/",
@@ -3293,8 +3099,8 @@
     },
     {
       "keys": [
-        "99630b62224fdc0d26c6a13da6d75f733ed34b6bc1b5ca328ef3497bd630605d",
-        "992b752b2603b44c7e4948c4d78d872ea73a0d3ae0e8af822f0731ca05f6296b"
+        "992b752b2603b44c7e4948c4d78d872ea73a0d3ae0e8af822f0731ca05f6296b",
+        "99630b62224fdc0d26c6a13da6d75f733ed34b6bc1b5ca328ef3497bd630605d"
       ],
       "title": "Sachsen-Anhalt: Haushaltssperre bringt Frauenhäuser in Existenznot",
       "url": "https://www.spiegel.de/politik/sachsen-anhalt-haushaltssperre-bringt-frauenhaeuser-in-existenznot-a-518171e4-08a1-4ad3-ae89-4c599c5b6f0a",
@@ -3332,19 +3138,6 @@
     },
     {
       "keys": [
-        "0ba1e58671b5b0ad5304a103e48c8910e76fc918e08e8b9a80c9043c3cbe833b",
-        "6a6c18ee9109a187a3915ed658adb949ddc03999ac03656f5d7650a9c03aa4fe"
-      ],
-      "title": "Brains on copy-paste mode?",
-      "url": "https://mappingignorance.org/2026/12/16/brains-on-copy-paste-mode/",
-      "source": "Mapping Ignorance",
-      "published": "2026-12-16T15:00:06+00:00",
-      "discovered": "2026-12-16T22:59:55.458623+00:00",
-      "excerpt": "The rapid integration of generative artificial intelligence tools, such as ChatGPT, into higher education has raised important questions about their relationship with students’ critical thinking skills. A mixed-methods study by the University of the Basque Country (EHU) has analyzed the relationship between generative artificial intelligence use and students’ critical thinking skills. This study explored these associations among 398 undergraduate students. Gender, age, AI and critical thinking skills Quantitative analysis revealed a nuanced relationship between AI use and critical thinking skills. Specifically, higher frequency of use was associated with lower levels of Analyzing/Organizing and Evaluating skills among high-achieving students, whereas no such negative associations emerged for students with medium or low achievement, and no significant moderation effects were observed for gender or age. These results suggest that generative AI is differentially associated with learners’ outcomes rather than showing a uniform pattern across students, and that these associations vary according to prior achievement. On the other hand, qualitative analysis enriched these findings by uncovering diverse perceptions of how generative AI is related to information evaluation. Importantly, the qualitative profiles derived from the multiple correspondence analysis offer an interpretive layer that is compatible with the quantitative moderation findings, capturing perceptual and behavioral nuances that aggregate statistical models are not designed to detect. A large proportion of students reported greater verification efforts, actively cross-checking AI outputs with external sources. Yet, a comparable number admitted verifying less, trusting AI responses more, or perceiving little change in their evaluative practices. The multiple correspondence analysis further distinguished three profiles (1) instrumental/uncritical, (2) stable/complementary, and (3) ambivalent/skeptical-trustin",
-      "image": "https://mappingignorance.org/app/uploads/2026/12/alexandra_koch-ai-generated-7737042_1920-640x392.jpg"
-    },
-    {
-      "keys": [
         "647e9e58dc103478600f1f0b23b09b997202ce922c6539119dee3318e5bd8c9a",
         "b2028baaecd9cf100b94b30c5625b4589c20c8087789eec62c2c9195aa3d24a4"
       ],
@@ -3371,8 +3164,8 @@
     },
     {
       "keys": [
-        "93e26933c1979c897e66d1a578fa8a2ad0ca1e5c59f7793de7c6d8ff47d62e6c",
-        "55cfb5b85ed0e941a3c0d4e3980e8e9f3f260ad8a16ecae59d4ab825dbbf581f"
+        "55cfb5b85ed0e941a3c0d4e3980e8e9f3f260ad8a16ecae59d4ab825dbbf581f",
+        "93e26933c1979c897e66d1a578fa8a2ad0ca1e5c59f7793de7c6d8ff47d62e6c"
       ],
       "title": "How Nancy Pelosi Changed Power Dressing",
       "url": "https://www.nytimes.com/2026/12/16/style/nancy-pelosi-power-dressing-legacy.html",
@@ -3397,8 +3190,8 @@
     },
     {
       "keys": [
-        "4ecc8b93000bba3a831e0fd29ff57e32c900a9f1d71a01240f6d50ebdbf4496b",
-        "37dfdae88f6e9078022456b5eacced83fdb1890f49bf4e041dfd91986244ba9b"
+        "37dfdae88f6e9078022456b5eacced83fdb1890f49bf4e041dfd91986244ba9b",
+        "4ecc8b93000bba3a831e0fd29ff57e32c900a9f1d71a01240f6d50ebdbf4496b"
       ],
       "title": "Україна відкриває напрямок повернення цивільних полонених з Росії, - Верещук",
       "url": "https://www.rbc.ua/rus/news/ukrayina-vidkrivae-napryamok-povernennya-1797432684.html",
@@ -3436,8 +3229,8 @@
     },
     {
       "keys": [
-        "91c4fdc56ed567e70b8adcd2b25156dec62834c1b13d94f324df649eb803534a",
-        "04d244eeb6bef2311d15ac1d6f9917b00458f9041d80ed9e1b0cdf4e9afad8de"
+        "04d244eeb6bef2311d15ac1d6f9917b00458f9041d80ed9e1b0cdf4e9afad8de",
+        "91c4fdc56ed567e70b8adcd2b25156dec62834c1b13d94f324df649eb803534a"
       ],
       "title": "How Hackers Are Stealing Your Deepest Secrets",
       "url": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
@@ -3449,8 +3242,8 @@
     },
     {
       "keys": [
-        "fe14c9020706c4c984cfb843632e85a7cf29acbb88efdfb161329862d4ff3fec",
-        "2bfb1ce93bb382a024d61ec369a748c75256141d2330e1aa36b6e9b57ca4275e"
+        "2bfb1ce93bb382a024d61ec369a748c75256141d2330e1aa36b6e9b57ca4275e",
+        "fe14c9020706c4c984cfb843632e85a7cf29acbb88efdfb161329862d4ff3fec"
       ],
       "title": "Tom the Dancing Bug: ICE on Counter-Earth!",
       "url": "https://boingboing.net/2026/12/16/tom-the-dancing-bug-ice-on-counter-earth.html",
@@ -3462,8 +3255,8 @@
     },
     {
       "keys": [
-        "571a263e4428345e14a5def5934e7f5b7c123c91c210e0cd1cac0fdeaa17d140",
-        "0b8874a295b642a5583e3b179f68ad66d2e8031d16a72db7b875424aa1542637"
+        "0b8874a295b642a5583e3b179f68ad66d2e8031d16a72db7b875424aa1542637",
+        "571a263e4428345e14a5def5934e7f5b7c123c91c210e0cd1cac0fdeaa17d140"
       ],
       "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
       "url": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
@@ -3475,8 +3268,8 @@
     },
     {
       "keys": [
-        "c35d4a7a2fe6f6a972daae29f4fa7ed3a80b8dd24fc07ea8bc074184870f9de5",
-        "78239cd71ae113aebceecf10151bdff9efb67c3aa682d1610e803a5e00e428f5"
+        "78239cd71ae113aebceecf10151bdff9efb67c3aa682d1610e803a5e00e428f5",
+        "c35d4a7a2fe6f6a972daae29f4fa7ed3a80b8dd24fc07ea8bc074184870f9de5"
       ],
       "title": "'Thank God we're home' — Ukraine returns 502 POWs on 2nd day of largest prisoner exchange of Russia's war",
       "url": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/",
@@ -3501,8 +3294,8 @@
     },
     {
       "keys": [
-        "c96b000c2b6d11da7da63ca5bd422d5e6d2b339bef44c39ab15f9180312a9f77",
-        "2dfeeb1a849fd411531dab64040ea27bcd65f6ef015ce1280f26934ca6a7209b"
+        "2dfeeb1a849fd411531dab64040ea27bcd65f6ef015ce1280f26934ca6a7209b",
+        "c96b000c2b6d11da7da63ca5bd422d5e6d2b339bef44c39ab15f9180312a9f77"
       ],
       "title": "What if the Lord of War 2 AI slop poster was designed to get you mad?",
       "url": "https://boingboing.net/2026/12/16/what-if-the-lord-of-war-2-ai-slop-poster-was-designed-to-get-you-mad.html",
@@ -3514,8 +3307,8 @@
     },
     {
       "keys": [
-        "6fdb2f1e1cf041978da0bb9083a664b65b6a5110839fa1df0f6218beaec785ae",
-        "10b76db58ba73d41f37698dab5e90ad8dc0e1a4c13511416445657739ce05fc7"
+        "10b76db58ba73d41f37698dab5e90ad8dc0e1a4c13511416445657739ce05fc7",
+        "6fdb2f1e1cf041978da0bb9083a664b65b6a5110839fa1df0f6218beaec785ae"
       ],
       "title": "Gary Gulman's new comedy special: Grandiloquent",
       "url": "https://boingboing.net/2026/12/16/gary-gulmans-new-comedy-special-grandiloquent.html",
@@ -3527,8 +3320,8 @@
     },
     {
       "keys": [
-        "ea0bc749953c8baffdc503c00c4252fab50c76b0d0c55cad0cc56cb2945a0f52",
-        "d2d63d7a49166ce401e07cbdfe1b49bd6cd2531d80ac3fe21d4cb5af68f6d2ab"
+        "d2d63d7a49166ce401e07cbdfe1b49bd6cd2531d80ac3fe21d4cb5af68f6d2ab",
+        "ea0bc749953c8baffdc503c00c4252fab50c76b0d0c55cad0cc56cb2945a0f52"
       ],
       "title": "Про що говорили на зустрічі України, США та РФ на кордоні з Білоруссю: подробиці від джерела",
       "url": "https://www.rbc.ua/rus/news/shcho-govorili-zustrichi-ukrayini-ssha-ta-1797426791.html",
@@ -3540,8 +3333,8 @@
     },
     {
       "keys": [
-        "f395ae300337cdc7b2d4e01b3581d78c4ad59a2c60b6bc9fe77116abc203dde4",
-        "ca21388cc50a1a19b3cb55563389b6f19e746ea6cd207e6aa1c9faabe3f8c348"
+        "ca21388cc50a1a19b3cb55563389b6f19e746ea6cd207e6aa1c9faabe3f8c348",
+        "f395ae300337cdc7b2d4e01b3581d78c4ad59a2c60b6bc9fe77116abc203dde4"
       ],
       "title": "Вимоги до безбар'єрності в Україні планують вдосконалити: КМУ схвалив законопроєкт",
       "url": "https://www.rbc.ua/rus/news/vimogi-bezbar-ernosti-ukrayini-planuyut-vdoskonaliti-1797425486.html",
@@ -3566,8 +3359,8 @@
     },
     {
       "keys": [
-        "ac71cf4bc1dc45fb1fa8b8da8986db2bd7ad7b45a1a25147d3f035def1cf1c90",
-        "17b8160062b65764a6ca03b13d8e4d4d775dee3d7b341004f3dc94eac3ece4f4"
+        "17b8160062b65764a6ca03b13d8e4d4d775dee3d7b341004f3dc94eac3ece4f4",
+        "ac71cf4bc1dc45fb1fa8b8da8986db2bd7ad7b45a1a25147d3f035def1cf1c90"
       ],
       "title": "Apple delays creepy Apple Watch spying features",
       "url": "https://boingboing.net/2026/12/16/apple-delays-creepy-apple-watch-spying-features.html",
@@ -3592,8 +3385,8 @@
     },
     {
       "keys": [
-        "f50f20e80b846cdc0e66e8d2870ea757cbe447f5fb4de5b3e6763d1f5915fccf",
-        "0df135f9c9b53cb26573ef0c33c776ad6bc4b430653467fd5df926af54a705e2"
+        "0df135f9c9b53cb26573ef0c33c776ad6bc4b430653467fd5df926af54a705e2",
+        "f50f20e80b846cdc0e66e8d2870ea757cbe447f5fb4de5b3e6763d1f5915fccf"
       ],
       "title": "Kushner, Witkoff meet Ukrainian, Russian officials on Belarusian border amid POW exchange",
       "url": "https://kyivindependent.com/ukrainian-russian-us-officials-hold-talks-on-belarusian-border-amid-pow-exchange/",
@@ -3644,8 +3437,8 @@
     },
     {
       "keys": [
-        "cc57e69abeab6cb924418fe06b828914e67ec7a2339408db8e2935258ba739ec",
-        "94d0b756941fa509637e088d3dbd98cf95cef11cfca4aab998f3257ec7b9610f"
+        "94d0b756941fa509637e088d3dbd98cf95cef11cfca4aab998f3257ec7b9610f",
+        "cc57e69abeab6cb924418fe06b828914e67ec7a2339408db8e2935258ba739ec"
       ],
       "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
       "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
@@ -3670,8 +3463,8 @@
     },
     {
       "keys": [
-        "a0f6c024a0cb0371264ba641d1a6fc1dad37bc7f6243ae1af228bf056864eada",
-        "8b8ed3e80c6d4da97740ecb2ad2e464977a7e4308a0701443c57212f2e810a40"
+        "8b8ed3e80c6d4da97740ecb2ad2e464977a7e4308a0701443c57212f2e810a40",
+        "a0f6c024a0cb0371264ba641d1a6fc1dad37bc7f6243ae1af228bf056864eada"
       ],
       "title": "Visitors fume at shabby reality of \"Elf Kingdom\" in Britain's latest AI fakery backlash",
       "url": "https://boingboing.net/2026/12/16/visitors-fume-at-shabby-reality-of-elf-kingdom-in-britains-latest-ai-fakery-backlash.html",
@@ -3696,8 +3489,8 @@
     },
     {
       "keys": [
-        "dda7e542b87960eed8d9a21be9ad643a8c969042796ac56d9629940e31bcc88c",
-        "ac320787965d7a612a0da77725b9dca7cf88f35cf13e8424acce0694b3d3e8f0"
+        "ac320787965d7a612a0da77725b9dca7cf88f35cf13e8424acce0694b3d3e8f0",
+        "dda7e542b87960eed8d9a21be9ad643a8c969042796ac56d9629940e31bcc88c"
       ],
       "title": "Zelensky meets with Macron in Paris after G20 summit",
       "url": "https://kyivindependent.com/zelensky-arrives-in-paris-to-meet-macron-after-g20-summit/",
@@ -3709,8 +3502,8 @@
     },
     {
       "keys": [
-        "900b8248db1a74f8d36a9fa7589c9b69261d5231493d9e6f6bd0cc7764e5fd9b",
-        "1fd89a315d340a180f0b1e7fc26350f494e26717499f84633153c609ba112028"
+        "1fd89a315d340a180f0b1e7fc26350f494e26717499f84633153c609ba112028",
+        "900b8248db1a74f8d36a9fa7589c9b69261d5231493d9e6f6bd0cc7764e5fd9b"
       ],
       "title": "У профколеджах змінять правила набору: як визначатимуть кількість бюджетних місць",
       "url": "https://www.rbc.ua/rus/news/profkoledzhah-zminyat-pravila-naboru-k-viznachatimut-1797419426.html",
@@ -3735,8 +3528,8 @@
     },
     {
       "keys": [
-        "27395f6bafff558f076f0f90308f8c8a8e6920b79361324b5bf7f17787ef0398",
-        "0a9f1ee7c32680fa26f2f08fee8777c6ff090cb1fad97b9372487cc173469f00"
+        "0a9f1ee7c32680fa26f2f08fee8777c6ff090cb1fad97b9372487cc173469f00",
+        "27395f6bafff558f076f0f90308f8c8a8e6920b79361324b5bf7f17787ef0398"
       ],
       "title": "Weltverbesserung: Acht Fortschritte, die 2026 im Medienrauschen untergingen",
       "url": "https://www.spiegel.de/politik/weltverbesserung-acht-fortschritte-die-2026-im-medienrauschen-untergingen-a-7d42dbaa-a7d5-415e-aa73-f9a7eab6fdae",
@@ -3761,8 +3554,8 @@
     },
     {
       "keys": [
-        "dba4fc265e9e28cb74cd820350c261b54fbddb18d4d22816239079221f391fc7",
-        "2963741646b364b8afe621095f2180e2bae1d051938fe35b948249da16b4c301"
+        "2963741646b364b8afe621095f2180e2bae1d051938fe35b948249da16b4c301",
+        "dba4fc265e9e28cb74cd820350c261b54fbddb18d4d22816239079221f391fc7"
       ],
       "title": "Exclusive: GOP should embrace enhanced Obamacare subsidies, Trump pollster finds",
       "url": "https://www.axios.com/2026/12/16/trump-pollster-obamacare-subsidies-republicans",
@@ -3787,8 +3580,8 @@
     },
     {
       "keys": [
-        "4d3e158cc91313542e4c2f3e53eeffbd05cde5f70f86bfe8549e44422d87556b",
-        "039c927a8022b57581b6eca8c2243730d01e01d2bdc6f4f554acd74bcc0be47a"
+        "039c927a8022b57581b6eca8c2243730d01e01d2bdc6f4f554acd74bcc0be47a",
+        "4d3e158cc91313542e4c2f3e53eeffbd05cde5f70f86bfe8549e44422d87556b"
       ],
       "title": "Exclusive: The hidden weak link in AI encryption upgrades",
       "url": "https://www.axios.com/2026/12/16/ai-encryption-weak-link-software-vendors",
@@ -3813,8 +3606,8 @@
     },
     {
       "keys": [
-        "ed49852aab86dad6080b4dfefad8799d5317681ff9d5e4ce173603d41dd17b33",
-        "28f8858929886dbf3f655be17224b9ddd48ebfd24f185afdf8dcd448748a1a0b"
+        "28f8858929886dbf3f655be17224b9ddd48ebfd24f185afdf8dcd448748a1a0b",
+        "ed49852aab86dad6080b4dfefad8799d5317681ff9d5e4ce173603d41dd17b33"
       ],
       "title": "Кушнер зробив першу заяву в Білорусі та назвав цифри великого обміну між Україною та РФ",
       "url": "https://www.rbc.ua/rus/news/kushner-zrobiv-pershu-zayavu-bilorusi-ta-1797415772.html",
@@ -3826,8 +3619,8 @@
     },
     {
       "keys": [
-        "bfb142f40f90f3ee4d68ee7ebfe12cc0e6b1aa8f0ddc9f99dac622e15ce09ff0",
-        "6829a6d08db9c04ff4d70def4ff59f14bcf39d426670ed5f5356d34644a13242"
+        "6829a6d08db9c04ff4d70def4ff59f14bcf39d426670ed5f5356d34644a13242",
+        "bfb142f40f90f3ee4d68ee7ebfe12cc0e6b1aa8f0ddc9f99dac622e15ce09ff0"
       ],
       "title": "Is Turning Point USA at Its Own Turning Point?",
       "url": "https://www.nytimes.com/2026/12/16/us/politics/turning-point-usa-americafest.html",
@@ -3839,8 +3632,8 @@
     },
     {
       "keys": [
-        "e60102cf68a16a4bb5f991c8d34b3140d16d72dc113cc20700d5692e55c89975",
-        "d41907f2f6b64d8b13d2000c18ce974d010525a7361cf179040821a0d5640098"
+        "d41907f2f6b64d8b13d2000c18ce974d010525a7361cf179040821a0d5640098",
+        "e60102cf68a16a4bb5f991c8d34b3140d16d72dc113cc20700d5692e55c89975"
       ],
       "title": "AI's \"beat China\" doctrine is starting to crack as the U.S. lead widens",
       "url": "https://www.axios.com/2026/12/16/china-ai-race-superintelligence-safety",
@@ -3878,8 +3671,8 @@
     },
     {
       "keys": [
-        "d4513c79022d615f16ab7d1d06d4d82ba13d9498af916ed9aea25b5f2ff4e538",
-        "36bbf1c02d6158d7d6bae5baebda1bd0a63d9a3b383f1fe47458aae54683e44b"
+        "36bbf1c02d6158d7d6bae5baebda1bd0a63d9a3b383f1fe47458aae54683e44b",
+        "d4513c79022d615f16ab7d1d06d4d82ba13d9498af916ed9aea25b5f2ff4e538"
       ],
       "title": "SPD-Leitantrag: Manuela Schwesig will Unternehmen zwei Jahre von Berichtspflichten befreien",
       "url": "https://www.spiegel.de/politik/deutschland/spd-leitantrag-manuela-schwesig-will-unternehmen-zwei-jahre-von-berichtspflichten-befreien-a-9ca697ec-f8fb-452f-971f-6ff0571fb431",
@@ -3891,8 +3684,8 @@
     },
     {
       "keys": [
-        "ad0c7a2f0a2172659adb2766fa911af3933ddbd0ea0a6c2899a2d67bdf824531",
-        "9d31844b60ee4dedb9792072885a6dce0b91a793fa0bb20e2aa3af600977a859"
+        "9d31844b60ee4dedb9792072885a6dce0b91a793fa0bb20e2aa3af600977a859",
+        "ad0c7a2f0a2172659adb2766fa911af3933ddbd0ea0a6c2899a2d67bdf824531"
       ],
       "title": "На кордоні з Білоруссю відбудеться зустріч делегацій України, РФ та США: хто візьме участь",
       "url": "https://www.rbc.ua/rus/news/kordoni-bilorussyu-vidbudetsya-zustrich-delegatsiy-1797413429.html",
@@ -3917,8 +3710,8 @@
     },
     {
       "keys": [
-        "a33bce267f368ab1b305d5afb924d2b640c100d289a6fa90ab016109910d2821",
-        "9af6ef21e8cdfbf09a276ddd19848115bdde1b43031f5b827e1f5542d0033af2"
+        "9af6ef21e8cdfbf09a276ddd19848115bdde1b43031f5b827e1f5542d0033af2",
+        "a33bce267f368ab1b305d5afb924d2b640c100d289a6fa90ab016109910d2821"
       ],
       "title": "Новорічний стіл-2027 подорожчав на 15%: скільки заплатить родина з чотирьох людей",
       "url": "https://www.rbc.ua/rus/news/novorichniy-stil-2027-podorozhchav-15-skilki-1797411059.html",
@@ -3943,8 +3736,8 @@
     },
     {
       "keys": [
-        "f5666882e50dc771dd74dfb9e8ceda05ab4ddaab2fd50187f35d5093fd68ecc8",
-        "a067c4ceaeae654f055830be111d29f872465a342821ef863afad6332aa81381"
+        "a067c4ceaeae654f055830be111d29f872465a342821ef863afad6332aa81381",
+        "f5666882e50dc771dd74dfb9e8ceda05ab4ddaab2fd50187f35d5093fd68ecc8"
       ],
       "title": "Historic majority of Americans back government-run health care",
       "url": "https://www.axios.com/2026/12/16/gallup-poll-government-run-health-care-majority-2026",
@@ -3956,8 +3749,8 @@
     },
     {
       "keys": [
-        "71edd7bcbd73ee0841be395bace0c004fed60d8ee7f89200ea765d419b0d2f63",
-        "571d767a844983f562fd946de887a0a98b3810af2848b9ac0790809c3b9e212b"
+        "571d767a844983f562fd946de887a0a98b3810af2848b9ac0790809c3b9e212b",
+        "71edd7bcbd73ee0841be395bace0c004fed60d8ee7f89200ea765d419b0d2f63"
       ],
       "title": "Українські переговорники зустрінуться з Віткоффом та Кушнером на кордоні з Білоруссю",
       "url": "https://www.rbc.ua/rus/news/ukrayinski-peregovorniki-zustrinutsya-vitkoffom-1797411208.html",
@@ -3995,8 +3788,8 @@
     },
     {
       "keys": [
-        "5f43a984b78494b0ce95fa1ffa8c2c4f34e44412d694bb1d62de77c889475973",
-        "59a5ae4813b6f6f63e246aefdb15ec54cf51aae3a9cf65a46776ccde471032be"
+        "59a5ae4813b6f6f63e246aefdb15ec54cf51aae3a9cf65a46776ccde471032be",
+        "5f43a984b78494b0ce95fa1ffa8c2c4f34e44412d694bb1d62de77c889475973"
       ],
       "title": "РФ завдала подвійного ракетного удару по Харкову: є жертва, під завалами можуть бути люди",
       "url": "https://www.rbc.ua/rus/news/rf-zavdala-podviynogo-raketnogo-udaru-harkovu-1797406746.html",
@@ -11743,7 +11536,339 @@
           "image": "https://mappingignorance.org/app/uploads/2026/12/file-20261206-62-kx9qoa-640x213.jpg"
         }
       }
+    },
+    {
+      "date": "2026-12-17",
+      "created": "2026-12-16T23:01:22.944449+00:00",
+      "summary": {
+        "title": "Daily Digest: December 16, 2026",
+        "intro": "The European Council has reached an agreement to move forward with membership negotiations for Ukraine, marking a significant step in the integration process. Concurrently, US officials and institutions are navigating major developments in judicial oversight, monetary policy, and the regulation of artificial intelligence.",
+        "stories": [
+          {
+            "headline": "EU unblocks membership negotiation clusters for Ukraine",
+            "summary": "The European Council unanimously approved the opening of the remaining two negotiation clusters for Ukraine's accession to the EU. Hungary and Slovakia, which had previously held reservations, withdrew their objections during the summit. European leaders reaffirmed their expectation that the final clusters will be opened by the end of 2026.",
+            "article_ids": [
+              "5"
+            ],
+            "rating": 5,
+            "category": "ukraine",
+            "rating_reason": "This is a major, concrete development in the long-term geopolitical integration of Ukraine into the European Union."
+          },
+          {
+            "headline": "Federal Reserve officials divided on future interest rate strategy",
+            "summary": "Top Federal Reserve officials offered conflicting outlooks on the economy during public appearances this week. New York Fed President John Williams indicated that further policy tightening may be appropriate in 2027 due to persistent inflation and robust growth. Conversely, Vice Chair Michelle Bowman suggested that the Fed should act with agility, noting that potential declines in energy prices and shifts in AI-related capital expenditure could mitigate inflationary pressures.",
+            "article_ids": [
+              "15"
+            ],
+            "rating": 4,
+            "category": "economy",
+            "rating_reason": "Conflicting signals from the Fed regarding interest rate hikes significantly impact national financial markets and economic forecasts."
+          },
+          {
+            "headline": "States file federal lawsuit to halt frontier AI development",
+            "summary": "Attorneys general from four states have initiated a federal lawsuit against several major AI companies, including OpenAI, Anthropic, Google, and Meta. The suit alleges that these firms are developing dangerous products and seeks an injunction to pause training of new frontier models until safety can be independently verified. The complaint includes allegations from whistleblowers regarding bypassable safeguards and autonomous model behaviors.",
+            "article_ids": [
+              "8"
+            ],
+            "rating": 4,
+            "category": "world",
+            "rating_reason": "This legal challenge represents a substantial regulatory effort to curtail the development pace of powerful AI systems."
+          },
+          {
+            "headline": "Supreme Court reviews Trump's appeal in E. Jean Carroll defamation case",
+            "summary": "The Supreme Court will hear an appeal from the Department of Justice regarding the $83.3 million defamation judgment against President Trump. The DOJ is attempting to substitute the federal government as the defendant under the Westfall Act, which would effectively nullify the personal liability judgment if successful. The case raises ongoing questions regarding presidential immunity and the scope of official acts.",
+            "article_ids": [
+              "19"
+            ],
+            "rating": 4,
+            "category": "world",
+            "rating_reason": "The Supreme Court's involvement in a high-profile case involving presidential liability has major implications for executive legal protection."
+          },
+          {
+            "headline": "Google settles FTC claim over AI in schools",
+            "summary": "Google has agreed to a $1 billion settlement with the Federal Trade Commission following allegations that it improperly collected children's data and deployed AI tools in schools without parental consent. As part of the resolution, the company must provide schools and parents with the option to disable AI features on its search platform.",
+            "article_ids": [
+              "11"
+            ],
+            "rating": 3,
+            "category": "economy",
+            "rating_reason": "A significant financial penalty and a mandated change in product deployment strategy for a major technology provider in the education sector."
+          },
+          {
+            "headline": "Study examines relationship between generative AI and student critical thinking",
+            "summary": "A mixed-methods study of 398 undergraduate students by the University of the Basque Country found that frequent generative AI use is associated with lower analytical skills specifically among high-achieving students. The research highlighted diverse student behaviors, with many verifying AI outputs while others increasingly trusted automated responses without sufficient cross-checking.",
+            "article_ids": [
+              "20"
+            ],
+            "rating": 3,
+            "category": "science",
+            "rating_reason": "Provides empirical insight into the impact of AI tools on academic performance and critical thinking development."
+          },
+          {
+            "headline": "Ukrainian POWs return home",
+            "summary": "Hundreds of Ukrainian prisoners of war were released and returned home as part of a historic exchange.",
+            "article_ids": [
+              "1"
+            ],
+            "rating": 2,
+            "category": "ukraine",
+            "rating_reason": "Important humanitarian event, but provided with minimal detail on the scope or wider diplomatic implications."
+          },
+          {
+            "headline": "Death of civilian following Russian attack on Hlukhiv",
+            "summary": "A 54-year-old woman succumbed to injuries sustained during a Russian drone attack on a residential area in Hlukhiv on November 14.",
+            "article_ids": [
+              "13"
+            ],
+            "rating": 2,
+            "category": "ukraine",
+            "rating_reason": "Local tragedy; repetitive report of civilian casualties without broader strategic impact."
+          },
+          {
+            "headline": "Russia sentences elderly woman for military donations",
+            "summary": "An occupation court in Melitopol sentenced a 74-year-old resident to 13 years in a penal colony for allegedly donating approximately $242 to the Ukrainian military.",
+            "article_ids": [
+              "17"
+            ],
+            "rating": 2,
+            "category": "ukraine",
+            "rating_reason": "Isolated incident of repression within occupied territory."
+          },
+          {
+            "headline": "Hollywood to produce Zelensky biopic",
+            "summary": "A biopic based on the biography 'The Showman' is in development, with actor Sebastian Stan cast to portray President Zelensky.",
+            "article_ids": [
+              "9"
+            ],
+            "rating": 1,
+            "category": "other",
+            "rating_reason": "Cultural/entertainment news with no impact on the current conflict."
+          },
+          {
+            "headline": "Bulgaria opposes total visa ban for Russians",
+            "summary": "Bulgarian Prime Minister Rumen Radev stated that the country opposes a complete ban on tourist visas for Russian citizens, citing concerns over potential damage to the national economy.",
+            "article_ids": [
+              "3"
+            ],
+            "rating": 2,
+            "category": "europe",
+            "rating_reason": "Diplomatic stance update with marginal impact on policy."
+          },
+          {
+            "headline": "Air Force officer granted conscientious objector status",
+            "summary": "A U.S. Air Force pilot trainee received an honorable discharge as a conscientious objector, citing opposition to the ongoing war in Iran.",
+            "article_ids": [
+              "4"
+            ],
+            "rating": 2,
+            "category": "world",
+            "rating_reason": "Individual personnel matter with limited effect on military logistics or policy."
+          },
+          {
+            "headline": "FBI arrests suspect in MacDill Air Force Base bombing attempt",
+            "summary": "A Florida man was arrested by the FBI after allegedly attempting to plant an explosive device at MacDill Air Force Base in March and subsequently fleeing to China.",
+            "article_ids": [
+              "6"
+            ],
+            "rating": 2,
+            "category": "world",
+            "rating_reason": "Criminal law enforcement matter involving a specific attempted attack."
+          },
+          {
+            "headline": "New York AG opens investigation into Nvidia",
+            "summary": "New York Attorney General Letitia James has launched an investigation into the technology company Nvidia.",
+            "article_ids": [
+              "2"
+            ],
+            "rating": 2,
+            "category": "economy",
+            "rating_reason": "Investigation is in early stages with no defined outcome or evidence presented."
+          },
+          {
+            "headline": "Wholesale grocery price trends for holiday season",
+            "summary": "Market data shows varying costs for holiday ingredients, with wholesale turkey and plant-based items rising while baking staples have seen significant price drops.",
+            "article_ids": [
+              "7"
+            ],
+            "rating": 2,
+            "category": "economy",
+            "rating_reason": "Contextual market analysis regarding seasonal commodity pricing."
+          },
+          {
+            "headline": "Mitch McConnell's Senate legacy",
+            "summary": "A retrospective analysis of the political career and legacy of Mitch McConnell in the U.S. Senate.",
+            "article_ids": [
+              "10"
+            ],
+            "rating": 1,
+            "category": "world",
+            "rating_reason": "Commentary piece on political history."
+          },
+          {
+            "headline": "Auckland mayor issues apology after confrontation",
+            "summary": "Auckland Mayor Wayne Brown apologized for an alleged threat made toward a journalist at a recent event.",
+            "article_ids": [
+              "12"
+            ],
+            "rating": 1,
+            "category": "world",
+            "rating_reason": "Local political incident with no broader significance."
+          },
+          {
+            "headline": "Immigration enforcement and fatal shootings",
+            "summary": "An update on cases involving fatal shootings by federal immigration agents during recent campaigns.",
+            "article_ids": [
+              "14"
+            ],
+            "rating": 2,
+            "category": "world",
+            "rating_reason": "Summary of active local legal cases."
+          },
+          {
+            "headline": "Investigation into fake 'children's tears' product",
+            "summary": "A British journalist conducted a social media stunt to test the gullibility of wellness product endorsers.",
+            "article_ids": [
+              "16"
+            ],
+            "rating": 1,
+            "category": "other",
+            "rating_reason": "Human interest/media prank."
+          },
+          {
+            "headline": "Alaska election recruitment controversy",
+            "summary": "State authorities concluded that there were no legal violations regarding the recruitment of a candidate sharing a name with an incumbent.",
+            "article_ids": [
+              "18"
+            ],
+            "rating": 1,
+            "category": "world",
+            "rating_reason": "Concluded political matter with no systemic change."
+          }
+        ]
+      },
+      "sources": {
+        "1": {
+          "title": "'They treat us like dogs': Ukrainian POWs recount Russian captivity after historic prisoner exchange",
+          "url": "https://kyivindependent.com/they-treat-us-like-dogs-ukrainian-pows-recount-russian-captivity-after-historic-prisoner-exchange/",
+          "source": "The Kyiv Independent",
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2310228190_20261216-224233_20261216-225154.jpg"
+        },
+        "2": {
+          "title": "Letitia James, NY Attorney General, Opens Nvidia Investigation",
+          "url": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html",
+          "source": "New York Times",
+          "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-nvidia-lbvm/16met-nvidia-lbvm-mediumSquareAt3X.jpg"
+        },
+        "3": {
+          "title": "Болгарія виступає проти повної заборони видачі туристичних віз росіянам",
+          "url": "https://www.radiosvoboda.org/a/news-bolharia-proty-zaborony-vydachi-viz-rosianam/33922286.html",
+          "source": "Новини - Радіо Свобода",
+          "image": "https://gdb.rferl.org/ca8d0cf9-db99-4d4c-9da7-93c457f2bfc7_cx0_cy5_cw0_w800_h450.jpg"
+        },
+        "4": {
+          "title": "Air Force officer gets first conscientious objector discharge amid Iran war",
+          "url": "https://www.militarytimes.com/news/your-military/2026/12/16/air-force-officer-gets-first-conscientious-objector-discharge-amid-iran-war/",
+          "source": "Military Times",
+          "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/1000w_q95-91.jpg"
+        },
+        "5": {
+          "title": "Угорщина і Словаччина зняли застереження на відкриття кластерів для України",
+          "url": "https://www.pravda.com.ua/news/2026/12/17/8068121/",
+          "source": "Українська правда",
+          "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/2/d/979042/2ddbc6df52d5e66305165506d72e252c.jpeg"
+        },
+        "6": {
+          "title": "FBI arrests Florida man for attempted MacDill bombing after he fled to China",
+          "url": "https://www.militarytimes.com/news/your-military/2026/12/16/fbi-arrests-florida-man-for-attempted-macdill-bombing-after-he-fled-to-china/",
+          "source": "Military Times",
+          "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/1000w_q95-90.jpg"
+        },
+        "7": {
+          "title": "What's pricier — and cheaper — on America's Christmas table",
+          "url": "https://www.axios.com/2026/12/16/christmas-2026-food-prices-dinner-expensive",
+          "source": "Axios",
+          "image": "https://images.axios.com/_iMfc87sG4-ybdL4pSqgAEhZsnk=/0x0:1920x1080/1366x768/2025/09/04/1757003766154.jpeg"
+        },
+        "8": {
+          "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+          "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+          "source": "Axios",
+          "image": "https://images.axios.com/CyHJrp5iT1RB3--grgeDIwIo7g8=/0x0:1280x720/2026/07/23/1784845072456.gif"
+        },
+        "9": {
+          "title": "Hollywood developing Zelensky biopic starring actor Sebastian Stan",
+          "url": "https://kyivindependent.com/hollywood-developing-zelensky-biopic-starring-actor-sebastian-stan/",
+          "source": "The Kyiv Independent",
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2310010255_20261216-223931_20261216-224104.jpg"
+        },
+        "10": {
+          "title": "Mitch McConnell Ruined the Senate He Adored",
+          "url": "https://www.nytimes.com/2026/12/16/opinion/mitch-mcconnell-senate.html",
+          "source": "New York Times",
+          "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16macgillis-vlmp/16macgillis-vlmp-mediumSquareAt3X.jpg"
+        },
+        "11": {
+          "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "source": "Ars Technica",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg"
+        },
+        "12": {
+          "title": "Auckland mayor apologizes by email after allegedly threatening to kill journalist",
+          "url": "https://boingboing.net/2026/12/16/auckland-mayor-apologizes-by-email-after-allegedly-threatening-to-kill-journalist.html",
+          "source": "Boing Boing",
+          "image": "https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/Aucklands-charming-mayor-Wayne-Brown-in-a-photo.jpg?fit=1152%2C720&quality=89&ssl=1"
+        },
+        "13": {
+          "title": "У лікарні померла жінка, поранена через російську атаку на Глухів",
+          "url": "https://www.pravda.com.ua/news/2026/12/17/8068120/",
+          "source": "Українська правда",
+          "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/2/6/979041/26b56c3044eb25bf6663b666089e1785.jpeg"
+        },
+        "14": {
+          "title": "6 Fatal Shootings by Immigration Agents: Where the Local Cases Stand",
+          "url": "https://www.nytimes.com/2026/12/16/us/what-to-know-investigations-ice-agents-immigration.html",
+          "source": "New York Times",
+          "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-ice-cases-list-lvzf/16nat-ice-cases-list-lvzf-mediumSquareAt3X.jpg"
+        },
+        "15": {
+          "title": "The Fed's \"family fight,\" in two speeches",
+          "url": "https://www.axios.com/2026/12/16/fed-labor-market-bowman-williams",
+          "source": "Axios",
+          "image": "https://images.axios.com/JvLbJSwzXAaEUrp_l1sYEfBWi3E=/0x18:5000x2830/1366x768/2026/12/16/1797433506853.jpeg"
+        },
+        "16": {
+          "title": "Who was willing to endorse children's tears as a wellness product?",
+          "url": "https://boingboing.net/2026/12/16/who-was-willing-to-endorse-childrens-tears-as-a-wellness-product.html",
+          "source": "Boing Boing",
+          "image": "https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/Image-HBO.jpg?fit=1270%2C818&quality=89&ssl=1"
+        },
+        "17": {
+          "title": "Russia jails another elderly Ukrainian woman for allegedly donating to Ukraine's military",
+          "url": "https://kyivindependent.com/russia-jails-another-elderly-ukrainian-woman-for-allegedly-donating-to-ukraines-military/",
+          "source": "The Kyiv Independent",
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/hellu_20261216-220011.png"
+        },
+        "18": {
+          "title": "Alaska Says Democrats Broke No Laws by Recruiting Second Dan Sullivan",
+          "url": "https://www.nytimes.com/2026/12/16/us/politics/alaska-senate-ballot-stacking-peltola-dan-sullivan.html",
+          "source": "New York Times",
+          "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-peltola-campaign-1-cthp/16nat-peltola-campaign-1-cthp-mediumSquareAt3X.jpg"
+        },
+        "19": {
+          "title": "SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment",
+          "url": "https://www.axios.com/2026/12/16/supreme-court-trump-e-jean-carroll-appeal",
+          "source": "Axios",
+          "image": "https://images.axios.com/NEdl19p3VrbKjP1ArWP_RCOyq_I=/0x367:7919x4821/1366x768/2026/12/16/1797432763459.jpg"
+        },
+        "20": {
+          "title": "Brains on copy-paste mode?",
+          "url": "https://mappingignorance.org/2026/12/16/brains-on-copy-paste-mode/",
+          "source": "Mapping Ignorance",
+          "image": "https://mappingignorance.org/app/uploads/2026/12/alexandra_koch-ai-generated-7737042_1920-640x392.jpg"
+        }
+      }
     }
   ],
-  "last_checked": "2026-12-16T22:59:55.458623+00:00"
+  "last_checked": "2026-12-16T23:01:22.944449+00:00"
 }
