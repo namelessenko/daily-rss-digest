@@ -1617,8 +1617,8 @@
   "pending": [
     {
       "keys": [
-        "b4f15d68f5475af6c6b92f431166cf47334c2f81a51bd6e12fcf4b83ef62f73a",
-        "693c0e2952deac38a0e357642708410351e89a91f90cf8a6109b6120b1533efd"
+        "693c0e2952deac38a0e357642708410351e89a91f90cf8a6109b6120b1533efd",
+        "b4f15d68f5475af6c6b92f431166cf47334c2f81a51bd6e12fcf4b83ef62f73a"
       ],
       "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
       "url": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
@@ -11883,5 +11883,5 @@
       }
     }
   ],
-  "last_checked": "2026-12-16T23:02:43.281812+00:00"
+  "last_checked": "2026-12-16T23:03:41.845661+00:00"
 }
