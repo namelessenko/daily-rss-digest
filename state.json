@@ -1617,6 +1617,19 @@
   "pending": [
     {
       "keys": [
+        "b4f15d68f5475af6c6b92f431166cf47334c2f81a51bd6e12fcf4b83ef62f73a",
+        "693c0e2952deac38a0e357642708410351e89a91f90cf8a6109b6120b1533efd"
+      ],
+      "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
+      "source": "News : NPR",
+      "published": "2026-12-16T22:57:06+00:00",
+      "discovered": "2026-12-16T23:02:43.281812+00:00",
+      "excerpt": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20 languages. (Image credit: Lindsey Wasson)",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7139x4760+0+0/resize/7139x4760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7a%2F21%2F73a9fa3a461ba29b21c5aa18d2e9%2Fap24310816226718.jpg"
+    },
+    {
+      "keys": [
         "0c4527cc9fb152ef97faea2afc43186b4f1701af1453958b7218bd5f5fe82746",
         "f48a2861f1b11b4a0e75005ab61adf806d304f7a85266c3eb0aef7e8f8d631ac"
       ],
@@ -11870,5 +11883,5 @@
       }
     }
   ],
-  "last_checked": "2026-12-16T23:01:22.944449+00:00"
+  "last_checked": "2026-12-16T23:02:43.281812+00:00"
 }
